@@ -1,0 +1,21 @@
+{
+  "out": "/mnt/data/work/T123_campaign/t1c_runs/F_I1B_b06_m4",
+  "family": "teacher",
+  "m": 4,
+  "n": 2048,
+  "noise": 0.0,
+  "hetero": false,
+  "teacher_depth": 1,
+  "teacher_id": 0,
+  "seed": 42,
+  "data_seed": 610000001,
+  "eval_seed": 710000001,
+  "initial": "16",
+  "posterior": "reference",
+  "scale": 2048,
+  "epsilon": 0.15,
+  "steps": 8000,
+  "mc": 256,
+  "stop_after": -1,
+  "resume": null
+}

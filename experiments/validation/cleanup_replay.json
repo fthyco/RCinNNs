@@ -1,0 +1,76 @@
+{
+  "run_id": 46939802730,
+  "workflow_commit": "a29914464cb4a4e8f80abed7fab0a61ae659a662",
+  "parity": {
+    "stable_commit": "0d3e2209b52415d43683db46e3bf47ad5fa60f4d",
+    "experiment_commit": "aba1f0663f4d1bd6e94b67f2e2f39d0988a04319",
+    "exact_fields": {
+      "trace": true,
+      "train": true,
+      "state_hash": true,
+      "optimizer_hash": true,
+      "archive_hash": true,
+      "hashes": true,
+      "work": true,
+      "proposal_work": true,
+      "constraint_trace": true,
+      "mc_counters": true
+    },
+    "matched_fields": 10,
+    "total_fields": 10,
+    "risk_violations": {
+      "stable": [
+        0,
+        0
+      ],
+      "experiment": [
+        0,
+        0
+      ]
+    },
+    "train_conditional_nll": 0.10172540398640192,
+    "widths": [
+      16,
+      14,
+      19
+    ]
+  },
+  "source_integrity": {
+    "stable": 22,
+    "experiment": 73,
+    "Ts": 73
+  },
+  "risk_repair": "3/3 per checkout",
+  "screen_smoke": "2/2 per checkout",
+  "historical_reference": {
+    "numerical_checkpoints": "20/20 per checkout",
+    "proposal_decisions": "19/19 per checkout",
+    "ranking": "38/38 per checkout",
+    "risk_checks": 8019,
+    "bitwise_fields": "4/10 per checkout"
+  },
+  "experiment_smoke": {
+    "syntax": "pass",
+    "manifest_references": "pass",
+    "G1": "pass",
+    "E10": "pass",
+    "AWN_inference": "pass"
+  },
+  "artifacts": [
+    {
+      "id": 15640171630,
+      "name": "cleanup-parity",
+      "digest": "sha256:710810f5243f73991a525babbe59ca6f8508132537cb1762acf15f8c97398f5b",
+      "expired": false,
+      "expires_at": "2027-03-02T18:25:06Z"
+    },
+    {
+      "id": 15638848367,
+      "name": "experimental-smoke",
+      "digest": "sha256:1ee5f2b992ec4ecc7a3140d9bdb086ffd3d60b4ff7f1fb2dd31eaf8445c9e85e",
+      "expired": false,
+      "expires_at": "2027-03-02T18:25:06Z"
+    }
+  ],
+  "limitations": "Single seed, same runner, two 8000-update replays. Smoke checks are not new full scientific experiments. Historical byte-level differences remain. No full rerun of T1–T3 or all other campaigns."
+}

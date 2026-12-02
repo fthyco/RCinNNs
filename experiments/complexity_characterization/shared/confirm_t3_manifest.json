@@ -1,0 +1,762 @@
+[
+  {
+    "id": "C3_b01_retain",
+    "block": 1,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 200000001,
+      "seed": 42,
+      "eval_seed": 300000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b01_restart",
+    "block": 1,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 200000001,
+      "seed": 42,
+      "eval_seed": 300000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b01_frozen",
+    "block": 1,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 200000001,
+      "seed": 42,
+      "eval_seed": 300000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b01_fixed_warm",
+    "block": 1,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 200000001,
+      "seed": 42,
+      "eval_seed": 300000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "8",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b02_retain",
+    "block": 2,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 202000001,
+      "seed": 42,
+      "eval_seed": 302000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b02_restart",
+    "block": 2,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 202000001,
+      "seed": 42,
+      "eval_seed": 302000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b02_frozen",
+    "block": 2,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 202000001,
+      "seed": 42,
+      "eval_seed": 302000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b02_fixed_warm",
+    "block": 2,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 202000001,
+      "seed": 42,
+      "eval_seed": 302000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "16",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b03_retain",
+    "block": 3,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 204000001,
+      "seed": 123,
+      "eval_seed": 304000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b03_restart",
+    "block": 3,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 204000001,
+      "seed": 123,
+      "eval_seed": 304000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b03_frozen",
+    "block": 3,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 204000001,
+      "seed": 123,
+      "eval_seed": 304000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b03_fixed_warm",
+    "block": 3,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 204000001,
+      "seed": 123,
+      "eval_seed": 304000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "8",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b04_retain",
+    "block": 4,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 206000001,
+      "seed": 123,
+      "eval_seed": 306000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b04_restart",
+    "block": 4,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 206000001,
+      "seed": 123,
+      "eval_seed": 306000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b04_frozen",
+    "block": 4,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 206000001,
+      "seed": 123,
+      "eval_seed": 306000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b04_fixed_warm",
+    "block": 4,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 206000001,
+      "seed": 123,
+      "eval_seed": 306000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "16",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b05_retain",
+    "block": 5,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 208000001,
+      "seed": 456,
+      "eval_seed": 308000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b05_restart",
+    "block": 5,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 208000001,
+      "seed": 456,
+      "eval_seed": 308000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b05_frozen",
+    "block": 5,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 208000001,
+      "seed": 456,
+      "eval_seed": 308000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b05_fixed_warm",
+    "block": 5,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 208000001,
+      "seed": 456,
+      "eval_seed": 308000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "8",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b06_retain",
+    "block": 6,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 210000001,
+      "seed": 456,
+      "eval_seed": 310000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b06_restart",
+    "block": 6,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 210000001,
+      "seed": 456,
+      "eval_seed": 310000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b06_frozen",
+    "block": 6,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 210000001,
+      "seed": 456,
+      "eval_seed": 310000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b06_fixed_warm",
+    "block": 6,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 210000001,
+      "seed": 456,
+      "eval_seed": 310000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "16",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b07_retain",
+    "block": 7,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 212000001,
+      "seed": 789,
+      "eval_seed": 312000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b07_restart",
+    "block": 7,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 212000001,
+      "seed": 789,
+      "eval_seed": 312000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b07_frozen",
+    "block": 7,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 212000001,
+      "seed": 789,
+      "eval_seed": 312000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b07_fixed_warm",
+    "block": 7,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 212000001,
+      "seed": 789,
+      "eval_seed": 312000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "8",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b08_retain",
+    "block": 8,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 214000001,
+      "seed": 789,
+      "eval_seed": 314000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b08_restart",
+    "block": 8,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 214000001,
+      "seed": 789,
+      "eval_seed": 314000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b08_frozen",
+    "block": 8,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 214000001,
+      "seed": 789,
+      "eval_seed": 314000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b08_fixed_warm",
+    "block": 8,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 214000001,
+      "seed": 789,
+      "eval_seed": 314000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "16",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b09_retain",
+    "block": 9,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 216000001,
+      "seed": 1000,
+      "eval_seed": 316000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b09_restart",
+    "block": 9,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 216000001,
+      "seed": 1000,
+      "eval_seed": 316000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b09_frozen",
+    "block": 9,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 216000001,
+      "seed": 1000,
+      "eval_seed": 316000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b09_fixed_warm",
+    "block": 9,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 216000001,
+      "seed": 1000,
+      "eval_seed": 316000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "8",
+      "n": 8192,
+      "m": 1,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b10_retain",
+    "block": 10,
+    "arm": "retain",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 218000001,
+      "seed": 1000,
+      "eval_seed": 318000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "retain"
+    }
+  },
+  {
+    "id": "C3_b10_restart",
+    "block": 10,
+    "arm": "restart",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 218000001,
+      "seed": 1000,
+      "eval_seed": 318000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "restart"
+    }
+  },
+  {
+    "id": "C3_b10_frozen",
+    "block": 10,
+    "arm": "frozen",
+    "script": "experiments/priority_investigations/round6/sequential_t123.py",
+    "config": {
+      "data_seed": 218000001,
+      "seed": 1000,
+      "eval_seed": 318000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "sequential_arm": "frozen_structure"
+    }
+  },
+  {
+    "id": "C3_b10_fixed_warm",
+    "block": 10,
+    "arm": "fixed_warm",
+    "script": "experiments/priority_investigations/round6/fixed_sequential_confirm.py",
+    "config": {
+      "data_seed": 218000001,
+      "seed": 1000,
+      "eval_seed": 318000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "16",
+      "n": 8192,
+      "m": 2,
+      "scale": 2048,
+      "baseline_arm": "retain"
+    }
+  }
+]

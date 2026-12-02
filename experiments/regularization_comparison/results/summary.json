@@ -1,0 +1,126 @@
+{
+  "phase": "E09",
+  "protocol_commit": "732f3ab350e8f6682511f6b0269873b40a7b3f3a",
+  "stable_commit": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "seed": 42,
+  "steps": 8000,
+  "rows": [
+    {
+      "mode": "adaptive",
+      "train_nll": 0.6373895377525505,
+      "val_nll": 0.645087195511297,
+      "accuracy": 0.55875,
+      "kl": 157.81831627911632,
+      "widths": [
+        4,
+        5,
+        7
+      ],
+      "expected_connections": 22.947452000887,
+      "physical_connections": 70,
+      "forward_proxy": 343031296,
+      "feasible": false,
+      "accepted": 1,
+      "ranks": 38,
+      "risk_checks": 8019,
+      "max_risk": 0.00046885513022976166,
+      "risk_violations": 0,
+      "aux_draws": 0,
+      "final_lambda": 100.00000000000004,
+      "sha256": "d5d387ca9910c1b0d27a082640ae9aa004d278a7773be321832d047bd103c8bf",
+      "wall": 44.877405164000265
+    },
+    {
+      "mode": "1",
+      "train_nll": 0.6816866304511155,
+      "val_nll": 0.6881870259155325,
+      "accuracy": 0.54125,
+      "kl": 42.894401232059,
+      "widths": [
+        5,
+        5,
+        5
+      ],
+      "expected_connections": 14.762328939253717,
+      "physical_connections": 65,
+      "forward_proxy": 342643456,
+      "feasible": false,
+      "accepted": 0,
+      "ranks": 38,
+      "risk_checks": 8019,
+      "max_risk": 0.00005501233806415318,
+      "risk_violations": 0,
+      "aux_draws": 0,
+      "final_lambda": 1,
+      "sha256": "f5295a2c3825d887a902dbbae09afd5bcceab253c9b207210abc8c4ca20fe0a5",
+      "wall": 42.874411811000755
+    },
+    {
+      "mode": "10",
+      "train_nll": 0.6337998739297476,
+      "val_nll": 0.6420227424092657,
+      "accuracy": 0.56625,
+      "kl": 125.10878338809788,
+      "widths": [
+        5,
+        5,
+        4
+      ],
+      "expected_connections": 18.09030293571492,
+      "physical_connections": 59,
+      "forward_proxy": 301151232,
+      "feasible": false,
+      "accepted": 0,
+      "ranks": 38,
+      "risk_checks": 8019,
+      "max_risk": 0.000050721709524359504,
+      "risk_violations": 0,
+      "aux_draws": 0,
+      "final_lambda": 10,
+      "sha256": "ebe969aaff8a097b3c53b08a4d667c0a969791cf3a68b7995f2d32f5859acfea",
+      "wall": 43.527902324000024
+    },
+    {
+      "mode": "100",
+      "train_nll": 0.6719369172540135,
+      "val_nll": 0.683315469548333,
+      "accuracy": 0.53375,
+      "kl": 97.9505175474174,
+      "widths": [
+        4,
+        5,
+        4
+      ],
+      "expected_connections": 14.208304845411563,
+      "physical_connections": 52,
+      "forward_proxy": 254573056,
+      "feasible": false,
+      "accepted": 0,
+      "ranks": 38,
+      "risk_checks": 8019,
+      "max_risk": 0.000050316712583264867,
+      "risk_violations": 0,
+      "aux_draws": 0,
+      "final_lambda": 100,
+      "sha256": "fad6eedffa99791e262b251f1456e6ab5f3bc565de255c973f62b592fec5c0c3",
+      "wall": 44.10826037199968
+    }
+  ],
+  "data_hashes": {
+    "train_sha256": "aa16e2cc6616a1d5c07c53621e8d1c2ed8b089cfc485fa8c0ae6516dd0c66c06",
+    "validation_sha256": "1f1caf3a322114f3125fd8596efd1f142e070b81c08c46aabbc17e448771ebd7",
+    "evaluation_sha256": "3a3502d4b7dfbf749aa15a8d17906c91618b889e0efdb12a93d44285961d0545"
+  },
+  "completed": 4,
+  "new_updates": 32000,
+  "source_verification": "73/73; risk tests 3/3",
+  "status": "coverage_complete_shared_policy",
+  "archive": "DIVA_E09_penalized_seed42.zip",
+  "archive_sha256": "8317466fd1449016a826cc401a58796d57121300ca337b12b7d9c4d6a3000744",
+  "limitations": [
+    "Single development split and seed; no test scoring.",
+    "Target-independent reserve policy and no auxiliary gradient are common to all four conditions; original stable uses a different exploration policy.",
+    "Not a tuned penalty comparison; no claim adaptive objective dominates fixed penalties.",
+    "All four arms fail target; not evidence of inherent impossibility of pure penalized training."
+  ]
+}

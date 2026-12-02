@@ -1,0 +1,31 @@
+{
+  "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+  "awn_prior_scale": 100.0,
+  "steps": 8000,
+  "cadence": 400,
+  "seed": 456,
+  "data_seed": 14001003,
+  "targets": [
+    0.15,
+    0.3,
+    0.5
+  ],
+  "tolerance": 0.015,
+  "split_sizes": [
+    2048,
+    1024,
+    4096
+  ],
+  "hashes": {
+    "train_sha256": "46a12de2cba789dbbb1a67cfad5efb087cd98ab64ca307a4c3475655f5083395",
+    "validation_sha256": "6345a6919b92de3eb144e309598552eb7c537a0fee38a6f04a23b35c5779290a",
+    "evaluation_sha256": "24ff9db2980d473e56645912333e41923bbb5786b7cb51d5851c425c65864da5"
+  },
+  "torch": "2.12.1+cu130",
+  "numpy": "2.4.6",
+  "python": "3.14.4",
+  "stable_training_target": 0.15,
+  "runner_sha256": "6e4cebbbb7ab5f104055c6f8587d9f4cde7364e1b19472591cec0c85dd40939c",
+  "checkout": "27af681ed3a61050b1fc596b64caab08a4f3a633"
+}

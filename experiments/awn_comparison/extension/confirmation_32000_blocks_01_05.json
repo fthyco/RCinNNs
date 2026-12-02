@@ -1,0 +1,1117 @@
+{
+  "run_id": 46926616745,
+  "records": [
+    {
+      "protocol": {
+        "phase": "confirm",
+        "data_seed": 14003001,
+        "model_seed": 8101,
+        "steps": 32000,
+        "hashes": {
+          "train_sha256": "8f6320a9cf1046705aa1573b916757e1a7f8d9000578869c0ee2ef1080e9018b",
+          "validation_sha256": "00da6f87e5fd826c0bb97fe13a5e2d793d5c18d16c8f92cef645047072f13745",
+          "evaluation_sha256": "0cd276f735b76374b8e42d8feeb2551f9ec3796755a9685ea030b9ff9e66bce4"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "status": "completed",
+      "results": {
+        "0.15": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 30400,
+              "nll": 0.13837077771970574,
+              "widths": [
+                15,
+                10,
+                14
+              ],
+              "connections": 334,
+              "hidden_connections": 320
+            },
+            "test": {
+              "nll": 0.14064707241999458,
+              "accuracy": 0.900634765625,
+              "conditional_nll": 0.14555095211635313,
+              "brier": 0.04705207504326758,
+              "ece10": 0.02659700679446767,
+              "balanced_accuracy": 0.900634765625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 14000,
+              "nll": 0.03783169137751957,
+              "widths": [
+                137,
+                150,
+                120
+              ],
+              "connections": 39064,
+              "hidden_connections": 38824
+            },
+            "test": {
+              "nll": 0.040346596082659704,
+              "accuracy": 0.9970703125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.15,
+            "validation_matched": false
+          }
+        },
+        "0.3": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 30400,
+              "nll": 0.13837077771970574,
+              "widths": [
+                15,
+                10,
+                14
+              ],
+              "connections": 334,
+              "hidden_connections": 320
+            },
+            "test": {
+              "nll": 0.14064707241999458,
+              "accuracy": 0.900634765625,
+              "conditional_nll": 0.14555095211635313,
+              "brier": 0.04705207504326758,
+              "ece10": 0.02659700679446767,
+              "balanced_accuracy": 0.900634765625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 14000,
+              "nll": 0.03783169137751957,
+              "widths": [
+                137,
+                150,
+                120
+              ],
+              "connections": 39064,
+              "hidden_connections": 38824
+            },
+            "test": {
+              "nll": 0.040346596082659704,
+              "accuracy": 0.9970703125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.3,
+            "validation_matched": false
+          }
+        },
+        "0.5": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 30400,
+              "nll": 0.13837077771970574,
+              "widths": [
+                15,
+                10,
+                14
+              ],
+              "connections": 334,
+              "hidden_connections": 320
+            },
+            "test": {
+              "nll": 0.14064707241999458,
+              "accuracy": 0.900634765625,
+              "conditional_nll": 0.14555095211635313,
+              "brier": 0.04705207504326758,
+              "ece10": 0.02659700679446767,
+              "balanced_accuracy": 0.900634765625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 14000,
+              "nll": 0.03783169137751957,
+              "widths": [
+                137,
+                150,
+                120
+              ],
+              "connections": 39064,
+              "hidden_connections": 38824
+            },
+            "test": {
+              "nll": 0.040346596082659704,
+              "accuracy": 0.9970703125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.5,
+            "validation_matched": false
+          }
+        }
+      },
+      "endpoints": {
+        "a100_leaky_relu": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.006073937297751573,
+            "widths": [
+              137,
+              152,
+              128
+            ],
+            "connections": 40810,
+            "hidden_connections": 40554
+          },
+          "test": {
+            "nll": 0.0059064733916869205,
+            "accuracy": 0.998046875
+          }
+        },
+        "r15": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.13602108992682008,
+            "widths": [
+              16,
+              13,
+              18
+            ],
+            "connections": 492,
+            "hidden_connections": 474
+          },
+          "test": {
+            "nll": 0.13734185637118893,
+            "accuracy": 0.91748046875,
+            "conditional_nll": 0.14143610159985504,
+            "brier": 0.046081845281340766,
+            "ece10": 0.014930375057487368,
+            "balanced_accuracy": 0.91748046875
+          }
+        }
+      },
+      "job_id": 143626491274
+    },
+    {
+      "protocol": {
+        "phase": "confirm",
+        "data_seed": 14003002,
+        "model_seed": 8102,
+        "steps": 32000,
+        "hashes": {
+          "train_sha256": "bc87008f29b3372d99a9902c06412fcacac10bddf24f0b03d41563916aa3ccce",
+          "validation_sha256": "047e9297fcdcf971e2f44b5c42f165859e9e6ce2cd55ecea2767e319121cef8f",
+          "evaluation_sha256": "490f859abfa59376c5cc81dbc02d6565be5902f030966902c2a83980823480dc"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "status": "completed",
+      "results": {
+        "0.15": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 26800,
+              "nll": 0.1401160543995154,
+              "widths": [
+                21,
+                12,
+                25
+              ],
+              "connections": 619,
+              "hidden_connections": 594
+            },
+            "test": {
+              "nll": 0.1456264445574709,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.15861488631037457,
+              "brier": 0.04764703839356828,
+              "ece10": 0.022947869154152457,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 31600,
+              "nll": 0.004403925895937135,
+              "widths": [
+                199,
+                178,
+                95
+              ],
+              "connections": 52920,
+              "hidden_connections": 52730
+            },
+            "test": {
+              "nll": 0.004858236132132509,
+              "accuracy": 0.999267578125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.15,
+            "validation_matched": true,
+            "diva_step": 20800,
+            "awn_step": 11200,
+            "rcl_test": {
+              "nll": 0.16012351978095185,
+              "accuracy": 0.90380859375,
+              "conditional_nll": 0.164234786823886,
+              "brier": 0.05487762266503678,
+              "ece10": 0.019397387200025745,
+              "balanced_accuracy": 0.90380859375
+            },
+            "awn_test": {
+              "nll": 0.15443745101317743,
+              "accuracy": 0.974609375
+            },
+            "rcl_connections": 2573,
+            "awn_connections": 66528,
+            "test_matched": true
+          }
+        },
+        "0.3": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 26800,
+              "nll": 0.1401160543995154,
+              "widths": [
+                21,
+                12,
+                25
+              ],
+              "connections": 619,
+              "hidden_connections": 594
+            },
+            "test": {
+              "nll": 0.1456264445574709,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.15861488631037457,
+              "brier": 0.04764703839356828,
+              "ece10": 0.022947869154152457,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 31600,
+              "nll": 0.004403925895937135,
+              "widths": [
+                199,
+                178,
+                95
+              ],
+              "connections": 52920,
+              "hidden_connections": 52730
+            },
+            "test": {
+              "nll": 0.004858236132132509,
+              "accuracy": 0.999267578125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.3,
+            "validation_matched": false
+          }
+        },
+        "0.5": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 26800,
+              "nll": 0.1401160543995154,
+              "widths": [
+                21,
+                12,
+                25
+              ],
+              "connections": 619,
+              "hidden_connections": 594
+            },
+            "test": {
+              "nll": 0.1456264445574709,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.15861488631037457,
+              "brier": 0.04764703839356828,
+              "ece10": 0.022947869154152457,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 31600,
+              "nll": 0.004403925895937135,
+              "widths": [
+                199,
+                178,
+                95
+              ],
+              "connections": 52920,
+              "hidden_connections": 52730
+            },
+            "test": {
+              "nll": 0.004858236132132509,
+              "accuracy": 0.999267578125
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.5,
+            "validation_matched": false
+          }
+        }
+      },
+      "endpoints": {
+        "a100_leaky_relu": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.003545338343121143,
+            "widths": [
+              200,
+              179,
+              94
+            ],
+            "connections": 53214,
+            "hidden_connections": 53026
+          },
+          "test": {
+            "nll": 0.00408072004357172,
+            "accuracy": 0.999267578125
+          }
+        },
+        "r15": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.12477105533293975,
+            "widths": [
+              23,
+              12,
+              27
+            ],
+            "connections": 673,
+            "hidden_connections": 646
+          },
+          "test": {
+            "nll": 0.13473719520793956,
+            "accuracy": 0.92138671875,
+            "conditional_nll": 0.14282701544293933,
+            "brier": 0.04357228057242813,
+            "ece10": 0.02581243296366266,
+            "balanced_accuracy": 0.92138671875
+          }
+        }
+      },
+      "job_id": 143626491277
+    },
+    {
+      "protocol": {
+        "phase": "confirm",
+        "data_seed": 14003003,
+        "model_seed": 8103,
+        "steps": 32000,
+        "hashes": {
+          "train_sha256": "a1405dbfb70836e41452f00d263c69807c945a4958dcd3acec80c7a7f5fd3a75",
+          "validation_sha256": "c0e3c04b2732f51654d18382ac1cfa1fad9d0446f94aabff4ccee97e9ef244d5",
+          "evaluation_sha256": "64d6245164bd395b22e81208dc6acaed0e1edab9748792b8ebae4a40298ed40a"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "status": "completed",
+      "results": {
+        "0.15": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 13200,
+              "nll": 0.14320848901141583,
+              "widths": [
+                10,
+                18,
+                26
+              ],
+              "connections": 694,
+              "hidden_connections": 668
+            },
+            "test": {
+              "nll": 0.12552872801570272,
+              "accuracy": 0.947265625,
+              "conditional_nll": 0.13161685620821179,
+              "brier": 0.03929674162055051,
+              "ece10": 0.01518559969352249,
+              "balanced_accuracy": 0.947265625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 10800,
+              "nll": 0.10208570088149084,
+              "widths": [
+                145,
+                124,
+                69
+              ],
+              "connections": 26964,
+              "hidden_connections": 26826
+            },
+            "test": {
+              "nll": 0.10830000578230682,
+              "accuracy": 0.962890625
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.15,
+            "validation_matched": true,
+            "diva_step": 29600,
+            "awn_step": 9600,
+            "rcl_test": {
+              "nll": 0.14055016673062712,
+              "accuracy": 0.94775390625,
+              "conditional_nll": 0.1572117921239559,
+              "brier": 0.04063783951361187,
+              "ece10": 0.03319425149735867,
+              "balanced_accuracy": 0.94775390625
+            },
+            "awn_test": {
+              "nll": 0.1499732422940903,
+              "accuracy": 0.957763671875
+            },
+            "rcl_connections": 689,
+            "awn_connections": 28638,
+            "test_matched": true
+          }
+        },
+        "0.3": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 31600,
+              "nll": 0.1567738073524601,
+              "widths": [
+                10,
+                18,
+                24
+              ],
+              "connections": 656,
+              "hidden_connections": 632
+            },
+            "test": {
+              "nll": 0.13888384056451325,
+              "accuracy": 0.94677734375,
+              "conditional_nll": 0.15800455327001622,
+              "brier": 0.04057600822066402,
+              "ece10": 0.027985825212508343,
+              "balanced_accuracy": 0.94677734375
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 10800,
+              "nll": 0.10208570088149084,
+              "widths": [
+                145,
+                124,
+                69
+              ],
+              "connections": 26964,
+              "hidden_connections": 26826
+            },
+            "test": {
+              "nll": 0.10830000578230682,
+              "accuracy": 0.962890625
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.3,
+            "validation_matched": true,
+            "diva_step": 3200,
+            "awn_step": 7600,
+            "rcl_test": {
+              "nll": 0.30944384063535096,
+              "accuracy": 0.831787109375,
+              "conditional_nll": 0.3121790668065488,
+              "brier": 0.10343544457187373,
+              "ece10": 0.03890597104156851,
+              "balanced_accuracy": 0.831787109375
+            },
+            "awn_test": {
+              "nll": 0.2849882104619587,
+              "accuracy": 0.88525390625
+            },
+            "rcl_connections": 1051,
+            "awn_connections": 29541,
+            "test_matched": false
+          }
+        },
+        "0.5": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 2400,
+              "nll": 0.4608501241308931,
+              "widths": [
+                13,
+                16,
+                14
+              ],
+              "connections": 472,
+              "hidden_connections": 458
+            },
+            "test": {
+              "nll": 0.4656167836732199,
+              "accuracy": 0.70361328125,
+              "conditional_nll": 0.46858394117531393,
+              "brier": 0.1590977408792431,
+              "ece10": 0.06541242707402767,
+              "balanced_accuracy": 0.70361328125
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 10800,
+              "nll": 0.10208570088149084,
+              "widths": [
+                145,
+                124,
+                69
+              ],
+              "connections": 26964,
+              "hidden_connections": 26826
+            },
+            "test": {
+              "nll": 0.10830000578230682,
+              "accuracy": 0.962890625
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.5,
+            "validation_matched": false
+          }
+        }
+      },
+      "endpoints": {
+        "a100_leaky_relu": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.009576954421956512,
+            "widths": [
+              138,
+              130,
+              87
+            ],
+            "connections": 29700,
+            "hidden_connections": 29526
+          },
+          "test": {
+            "nll": 0.005126551414332895,
+            "accuracy": 0.999267578125
+          }
+        },
+        "r15": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.15560331103660846,
+            "widths": [
+              13,
+              23,
+              26
+            ],
+            "connections": 949,
+            "hidden_connections": 923
+          },
+          "test": {
+            "nll": 0.13689387754676746,
+            "accuracy": 0.948974609375,
+            "conditional_nll": 0.15404646589099943,
+            "brier": 0.03990337169937932,
+            "ece10": 0.029026361553039216,
+            "balanced_accuracy": 0.948974609375
+          }
+        }
+      },
+      "job_id": 143626491424
+    },
+    {
+      "protocol": {
+        "phase": "confirm",
+        "data_seed": 14003004,
+        "model_seed": 8104,
+        "steps": 32000,
+        "hashes": {
+          "train_sha256": "28364fa770a5080375431b9daee0d52b4e947128c08fce18c0dc441b41524a40",
+          "validation_sha256": "3c54527807bff63801e81e5e1a2b6c626bc0fa3e946f823b25b1158707ea5036",
+          "evaluation_sha256": "0edfaca79423a828a33c5c1271545e9e546740e0accd68e5aafdeacf074c72c8"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "status": "completed",
+      "results": {
+        "0.15": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 14800,
+              "nll": 0.14962627626825603,
+              "widths": [
+                9,
+                13,
+                13
+              ],
+              "connections": 317,
+              "hidden_connections": 304
+            },
+            "test": {
+              "nll": 0.15437224853196835,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.18290742574730956,
+              "brier": 0.049324234294714164,
+              "ece10": 0.032685368436946666,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 21200,
+              "nll": 0.024146074039426355,
+              "widths": [
+                155,
+                71,
+                88
+              ],
+              "connections": 17739,
+              "hidden_connections": 17563
+            },
+            "test": {
+              "nll": 0.019895402802330785,
+              "accuracy": 0.99609375
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.15,
+            "validation_matched": true,
+            "diva_step": 10800,
+            "awn_step": 9600,
+            "rcl_test": {
+              "nll": 0.15796503037093135,
+              "accuracy": 0.907470703125,
+              "conditional_nll": 0.163035700123641,
+              "brier": 0.05147817852249911,
+              "ece10": 0.03386302320034622,
+              "balanced_accuracy": 0.907470703125
+            },
+            "awn_test": {
+              "nll": 0.16513338270022004,
+              "accuracy": 0.956787109375
+            },
+            "rcl_connections": 369,
+            "awn_connections": 23652,
+            "test_matched": false
+          }
+        },
+        "0.3": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 14800,
+              "nll": 0.14962627626825603,
+              "widths": [
+                9,
+                13,
+                13
+              ],
+              "connections": 317,
+              "hidden_connections": 304
+            },
+            "test": {
+              "nll": 0.15437224853196835,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.18290742574730956,
+              "brier": 0.049324234294714164,
+              "ece10": 0.032685368436946666,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 21200,
+              "nll": 0.024146074039426355,
+              "widths": [
+                155,
+                71,
+                88
+              ],
+              "connections": 17739,
+              "hidden_connections": 17563
+            },
+            "test": {
+              "nll": 0.019895402802330785,
+              "accuracy": 0.99609375
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.3,
+            "validation_matched": false
+          }
+        },
+        "0.5": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 14800,
+              "nll": 0.14962627626825603,
+              "widths": [
+                9,
+                13,
+                13
+              ],
+              "connections": 317,
+              "hidden_connections": 304
+            },
+            "test": {
+              "nll": 0.15437224853196835,
+              "accuracy": 0.918701171875,
+              "conditional_nll": 0.18290742574730956,
+              "brier": 0.049324234294714164,
+              "ece10": 0.032685368436946666,
+              "balanced_accuracy": 0.918701171875
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 21200,
+              "nll": 0.024146074039426355,
+              "widths": [
+                155,
+                71,
+                88
+              ],
+              "connections": 17739,
+              "hidden_connections": 17563
+            },
+            "test": {
+              "nll": 0.019895402802330785,
+              "accuracy": 0.99609375
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.5,
+            "validation_matched": false
+          }
+        }
+      },
+      "endpoints": {
+        "a100_leaky_relu": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.007036328657372844,
+            "widths": [
+              143,
+              83,
+              93
+            ],
+            "connections": 20060,
+            "hidden_connections": 19874
+          },
+          "test": {
+            "nll": 0.009050492614955089,
+            "accuracy": 0.99755859375
+          }
+        },
+        "r15": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.12364077701813352,
+            "widths": [
+              9,
+              14,
+              17
+            ],
+            "connections": 399,
+            "hidden_connections": 382
+          },
+          "test": {
+            "nll": 0.1373646480327721,
+            "accuracy": 0.940673828125,
+            "conditional_nll": 0.15195257490532502,
+            "brier": 0.04154289290279116,
+            "ece10": 0.03859942069672414,
+            "balanced_accuracy": 0.940673828125
+          }
+        }
+      },
+      "job_id": 143626491290
+    },
+    {
+      "protocol": {
+        "phase": "confirm",
+        "data_seed": 14003005,
+        "model_seed": 8105,
+        "steps": 32000,
+        "hashes": {
+          "train_sha256": "09862b1b9d42766e63b8c890e62026a16eb8d455235e6540a3e9c8e76e656241",
+          "validation_sha256": "d9ed87958905d85b7ae35a205054cf3b32cadc44dc895d47784f33ddb2b4d86a",
+          "evaluation_sha256": "c74ca8e3d31133afcf073f1156d933dce6c0f1c9b0533b83d9d047720c58bfe0"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "status": "completed",
+      "results": {
+        "0.15": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 29600,
+              "nll": 0.14161020996724835,
+              "widths": [
+                21,
+                14,
+                12
+              ],
+              "connections": 516,
+              "hidden_connections": 504
+            },
+            "test": {
+              "nll": 0.1429931961357547,
+              "accuracy": 0.923828125,
+              "conditional_nll": 0.15957843421671117,
+              "brier": 0.045806674110701315,
+              "ece10": 0.01863100986891212,
+              "balanced_accuracy": 0.923828125
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 11200,
+              "nll": 0.034735237403172525,
+              "widths": [
+                242,
+                78,
+                57
+              ],
+              "connections": 23920,
+              "hidden_connections": 23806
+            },
+            "test": {
+              "nll": 0.03416792377128499,
+              "accuracy": 0.998046875
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.15,
+            "validation_matched": true,
+            "diva_step": 13600,
+            "awn_step": 8800,
+            "rcl_test": {
+              "nll": 0.16352154688711024,
+              "accuracy": 0.8837890625,
+              "conditional_nll": 0.1737077419486216,
+              "brier": 0.0545119770140953,
+              "ece10": 0.04262697158343546,
+              "balanced_accuracy": 0.8837890625
+            },
+            "awn_test": {
+              "nll": 0.16390338396063414,
+              "accuracy": 0.947998046875
+            },
+            "rcl_connections": 985,
+            "awn_connections": 26095,
+            "test_matched": true
+          }
+        },
+        "0.3": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 26400,
+              "nll": 0.15608164564396484,
+              "widths": [
+                20,
+                14,
+                11
+              ],
+              "connections": 485,
+              "hidden_connections": 474
+            },
+            "test": {
+              "nll": 0.15395841367119387,
+              "accuracy": 0.892822265625,
+              "conditional_nll": 0.16460286671823662,
+              "brier": 0.05033473346633764,
+              "ece10": 0.04321816829250304,
+              "balanced_accuracy": 0.892822265625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 11200,
+              "nll": 0.034735237403172525,
+              "widths": [
+                242,
+                78,
+                57
+              ],
+              "connections": 23920,
+              "hidden_connections": 23806
+            },
+            "test": {
+              "nll": 0.03416792377128499,
+              "accuracy": 0.998046875
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.3,
+            "validation_matched": false
+          }
+        },
+        "0.5": {
+          "rcl": {
+            "config": "r15",
+            "checkpoint": {
+              "step": 26400,
+              "nll": 0.15608164564396484,
+              "widths": [
+                20,
+                14,
+                11
+              ],
+              "connections": 485,
+              "hidden_connections": 474
+            },
+            "test": {
+              "nll": 0.15395841367119387,
+              "accuracy": 0.892822265625,
+              "conditional_nll": 0.16460286671823662,
+              "brier": 0.05033473346633764,
+              "ece10": 0.04321816829250304,
+              "balanced_accuracy": 0.892822265625
+            }
+          },
+          "awn": {
+            "config": "a100_leaky_relu",
+            "checkpoint": {
+              "step": 11200,
+              "nll": 0.034735237403172525,
+              "widths": [
+                242,
+                78,
+                57
+              ],
+              "connections": 23920,
+              "hidden_connections": 23806
+            },
+            "test": {
+              "nll": 0.03416792377128499,
+              "accuracy": 0.998046875
+            }
+          },
+          "success": false,
+          "strict": {
+            "target": 0.5,
+            "validation_matched": true,
+            "diva_step": 2800,
+            "awn_step": 4800,
+            "rcl_test": {
+              "nll": 0.4906477924052903,
+              "accuracy": 0.674072265625,
+              "conditional_nll": 0.49537706899745726,
+              "brier": 0.17214465825341577,
+              "ece10": 0.03243853125293063,
+              "balanced_accuracy": 0.674072265625
+            },
+            "awn_test": {
+              "nll": 0.4765293460282153,
+              "accuracy": 0.751220703125
+            },
+            "rcl_connections": 325,
+            "awn_connections": 51910,
+            "test_matched": false
+          }
+        }
+      },
+      "endpoints": {
+        "a100_leaky_relu": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.0043465907890104065,
+            "widths": [
+              213,
+              92,
+              89
+            ],
+            "connections": 28388,
+            "hidden_connections": 28210
+          },
+          "test": {
+            "nll": 0.004650608267495583,
+            "accuracy": 0.998779296875
+          }
+        },
+        "r15": {
+          "checkpoint": {
+            "step": 32000,
+            "nll": 0.14844778235617093,
+            "widths": [
+              24,
+              20,
+              18
+            ],
+            "connections": 906,
+            "hidden_connections": 888
+          },
+          "test": {
+            "nll": 0.14659915784190924,
+            "accuracy": 0.925537109375,
+            "conditional_nll": 0.15820094838980991,
+            "brier": 0.046708157886635376,
+            "ece10": 0.03467216285820937,
+            "balanced_accuracy": 0.925537109375
+          }
+        }
+      },
+      "job_id": 143626491340
+    }
+  ]
+}

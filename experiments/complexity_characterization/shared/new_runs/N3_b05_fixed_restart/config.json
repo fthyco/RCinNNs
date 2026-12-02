@@ -1,0 +1,22 @@
+{
+  "out": "/mnt/data/work/T123_campaign/new_runs/N3_b05_fixed_restart",
+  "family": "oscillatory",
+  "m": 1,
+  "n": 8192,
+  "noise": 0.0,
+  "hetero": false,
+  "teacher_depth": 1,
+  "teacher_id": 0,
+  "seed": 456,
+  "data_seed": 208000001,
+  "eval_seed": 308000001,
+  "initial": "8",
+  "posterior": "reference",
+  "scale": 2048,
+  "epsilon": 0.15,
+  "steps": 8000,
+  "mc": 256,
+  "stop_after": -1,
+  "resume": null,
+  "baseline_arm": "restart"
+}

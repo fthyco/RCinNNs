@@ -1,0 +1,7 @@
+# T3 corrective audit
+
+- Explicit 8192-observation maximum dataset, slice nested prefixes, assert tensor equality to separately regenerated prefix. Keep validation and evaluation fixed. Data, model and evaluation seeds are independent; internal training RNG salts remain the frozen deterministic schedules.
+- In the fixed-s experimental arm only, use s in the 8/8 training objective including auxiliary weight exposure and in certified94 pairwise scale. Actual N remains the length of the dataset for minibatch and proposal sampling. Guard exact source anchors and source hashes. Log lambda, s, lambda*s separately.
+- Test Native vs Fixed at N=s=2048 with actual runtime proposal substitution enabled: 17/17 fields exact over 1200 updates, including proposal decisions and counters. No claim of a new stable algorithm.
+- Prior N=128 native/fixed and N=2048 results retained; corrective N=8192 fixed-s=2048 run completed. New evaluation RNG differs from historical, so matched evaluation is required for inference; no evidence-only causal claim from historical figures alone.
+- Registry includes 7 sizes × three targets × two scales plus limited N/s factorial. Equal updates also equal main training examples at B=32, but not passes. Equal-pass and compute-matched analyses, informativeness/covariate-shift control, sequential acquisition with retained state and independent replication are not implemented/executed.

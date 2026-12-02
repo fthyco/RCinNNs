@@ -1,0 +1,3226 @@
+[
+  {
+    "aliases": [
+      "T1_m1",
+      "T4_m1_w2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_m2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_m4",
+      "T4_m4_w2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_m8"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_m16"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_checker1"
+    ],
+    "config": {
+      "family": "checkerboard",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_checker2"
+    ],
+    "config": {
+      "family": "checkerboard",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_checker4"
+    ],
+    "config": {
+      "family": "checkerboard",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_checker8"
+    ],
+    "config": {
+      "family": "checkerboard",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_2_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_2_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_2_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_4_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_4_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_4_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_8_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_8_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_8_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_16_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_16_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_16_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_32_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_32_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher1_32_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 1,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_2_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_2_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_2_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 2,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_4_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_4_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_4_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_8_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_8_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_8_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 8,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_16_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_16_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_16_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_32_0"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 0
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_32_1"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 1
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T1_teacher3_32_2"
+    ],
+    "config": {
+      "family": "teacher",
+      "m": 32,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "teacher_depth": 3,
+      "teacher_id": 2
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0_raw",
+      "T2_m1_r0_oracle15",
+      "T5_m1_r0_eps0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0_oracle05",
+      "T5_m1_r0_eps0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.05,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.02_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.02,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.02_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.02,
+      "epsilon": 0.14803911327973196,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.02_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.02,
+      "epsilon": 0.24803911327973197,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.05_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.05,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.05_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.05,
+      "epsilon": 0.24851524334587255,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.05_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.05,
+      "epsilon": 0.3485152433458726,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.1_raw",
+      "T5_m1_r0.1_eps0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.1_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.3750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.1_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.2_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.2_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.5504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.2_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.6504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.3_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.3,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.3_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.3,
+      "epsilon": 0.6608643020548934,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m1_r0.3_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.3,
+      "epsilon": 0.7608643020548934,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "blocked"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0_raw",
+      "T2_m4_r0_oracle15",
+      "T5_m4_r0_eps0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0_oracle05",
+      "T5_m4_r0_eps0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.05,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.1_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.1_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.3750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.1_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.2_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.2_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.5504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m4_r0.2_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.6504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0_raw",
+      "T2_m16_r0_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.05,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.1_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.1_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.3750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.1_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.2_raw"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.2_oracle05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.5504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_m16_r0.2_oracle15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 16,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.6504024235381879,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.1_oracle0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.2125414866957241,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.1_oracle0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.3125414866957241,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.2_oracle0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.3002012117690939,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.2_oracle0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.2,
+      "epsilon": 0.40020121176909396,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.3_oracle0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.3,
+      "epsilon": 0.3554321510274467,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T2_hetero0.3_oracle0.15"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.3,
+      "epsilon": 0.4554321510274467,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "hetero": true
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N128_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N128_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N256_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 256,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N256_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 256,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N512_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 512,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N512_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 512,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N1024_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 1024,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N1024_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 1024,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N2048_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N2048_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N4096_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 4096,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N4096_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 4096,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N8192_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0_N8192_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N128_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 128,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N128_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 128,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N256_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 256,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N256_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 256,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N512_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 512,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N512_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 512,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N1024_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 1024,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N1024_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 1024,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N2048_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N2048_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N4096_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 4096,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N4096_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 4096,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N8192_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 8192,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m4_r0_N8192_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 8192,
+      "noise": 0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N128_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N128_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N256_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 256,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N256_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 256,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N512_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 512,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N512_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 512,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N1024_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 1024,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N1024_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 1024,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N2048_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N2048_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N4096_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 4096,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N4096_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 4096,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N8192_sNone"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": null
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_m1_r0.1_N8192_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0.1,
+      "epsilon": 0.4750829733914482,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N128_s128"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 128
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N128_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N128_s8192"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 128,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 8192
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N2048_s128"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 128
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N2048_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N2048_s8192"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 8192
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N8192_s128"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 128
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N8192_s2048"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 2048
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T3_factorial_N8192_s8192"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 8192,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159,
+      "scale": 8192
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_w4"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "4",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_w8"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "8",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_w16"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "16",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_w32"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "32",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_w64"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "64",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_low"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "low",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_medium"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "medium",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m1_high"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "high",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_w4"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "4",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_w8"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "8",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_w16"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "16",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_w32"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "32",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_w64"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "64",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_low"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "low",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_medium"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "medium",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_m4_high"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "96",
+      "posterior": "high",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_asym_2,16,32"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "2,16,32",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_asym_32,16,2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "32,16,2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_asym_8,32,8"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "8,32,8",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_asym_32,8,32"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "32,8,32",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T4_asym_16,16,16"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0.0,
+      "epsilon": 0.15,
+      "initial": "16,16,16",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0_eps0.1"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.1,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0_eps0.2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.2,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0_eps0.3"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.3,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0_eps0.5"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.5,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m4_r0_eps0.1"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.1,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m4_r0_eps0.2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.2,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m4_r0_eps0.3"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.3,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m4_r0_eps0.5"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 4,
+      "n": 2048,
+      "noise": 0,
+      "epsilon": 0.5,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0.1_eps0.05"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.05,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0.1_eps0.1"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.1,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0.1_eps0.2"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.2,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0.1_eps0.3"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.3,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  },
+  {
+    "aliases": [
+      "T5_m1_r0.1_eps0.5"
+    ],
+    "config": {
+      "family": "oscillatory",
+      "m": 1,
+      "n": 2048,
+      "noise": 0.1,
+      "epsilon": 0.5,
+      "initial": "2",
+      "posterior": "reference",
+      "steps": 8000,
+      "mc": 1024,
+      "seed": 42,
+      "data_seed": 314159
+    },
+    "status": "not_executed"
+  }
+]

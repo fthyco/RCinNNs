@@ -1,0 +1,49 @@
+{
+  "task": "WineCultivarBinary",
+  "seed": 42,
+  "method": "LogisticRegression",
+  "steps": null,
+  "hashes": {
+    "train_sha256": "ce4b84e73d9d5d25da8c2865e6f4bd33fb7fb38c3d434229138d215405435018",
+    "validation_sha256": "6890c8405631924b8ccc8f4adccb77c67f7f15b24b0fcff31d0beff451be0fb1",
+    "evaluation_sha256": "191245f096679e8fe69cffdd61088549ea1502326ed440b6739d7acac34bccba"
+  },
+  "input_dim": 13,
+  "counts": [
+    127,
+    15
+  ],
+  "validation": {
+    "nll": 0.05129287503972259,
+    "accuracy": 1.0,
+    "conditional_nll": 0.05129287503972259,
+    "brier": 0.00451687582739014,
+    "ece10": 0.04883670442651056,
+    "balanced_accuracy": 1.0,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "n": 15,
+    "positives": 5
+  },
+  "train": {
+    "nll": 0.03467129163428268,
+    "accuracy": 1.0,
+    "conditional_nll": 0.03467129163428268,
+    "brier": 0.004758959815155431,
+    "ece10": 0.03185528237253624,
+    "balanced_accuracy": 1.0,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "n": 127,
+    "positives": 42
+  },
+  "connections": 13,
+  "biases": 1,
+  "iterations": 11,
+  "cpu": 0.007860961,
+  "C": 1.0
+}

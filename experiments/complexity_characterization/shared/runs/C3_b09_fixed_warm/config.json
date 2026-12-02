@@ -1,0 +1,22 @@
+{
+  "out": "/mnt/data/T123_campaign/runs/C3_b09_fixed_warm",
+  "family": "oscillatory",
+  "m": 1,
+  "n": 8192,
+  "noise": 0.0,
+  "hetero": false,
+  "teacher_depth": 1,
+  "teacher_id": 0,
+  "seed": 1000,
+  "data_seed": 216000001,
+  "eval_seed": 316000001,
+  "initial": "8",
+  "posterior": "reference",
+  "scale": 2048,
+  "epsilon": 0.15,
+  "steps": 8000,
+  "mc": 256,
+  "stop_after": -1,
+  "resume": null,
+  "baseline_arm": "retain"
+}

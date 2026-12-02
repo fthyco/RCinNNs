@@ -1,0 +1,186 @@
+{
+  "phase": "P4.1",
+  "protocol_commit": "a9baa9489a3615dc78df4395d873329a21224030",
+  "source_commit": "8df9abfd24418e738287977438cbea203e71636a",
+  "planned": 15,
+  "completed": 2,
+  "failed": 1,
+  "unstarted": 12,
+  "completed_updates": 32000,
+  "rows": [
+    {
+      "epsilon": 0.05,
+      "seed": 42,
+      "status": "completed",
+      "steps": 16000,
+      "old_train_nll": 0.13173006306996274,
+      "train_nll": 0.06766709317574446,
+      "feasible": false,
+      "old_val_accuracy": 0.92625,
+      "val_accuracy": 0.945,
+      "old_val_nll": 0.1363652470872477,
+      "val_nll": 0.07730222547898577,
+      "old_total_kl": 2874.831447540295,
+      "total_kl": 2688.296856120191,
+      "structural_kl": 16.21686702665464,
+      "weight_kl": 2672.0799890935364,
+      "old_expected_connections": 1359.36295960407,
+      "expected_connections": 1609.1207409240637,
+      "old_physical_connections": 1943,
+      "physical_connections": 2479,
+      "widths": [
+        61,
+        25,
+        32
+      ],
+      "dual": 100,
+      "dual_saturated": 40,
+      "risk_checks": 16039,
+      "risk_violations": 0,
+      "rank_count": 78,
+      "max_regret": 0,
+      "forward_proxy": 23866304768,
+      "old_forward_proxy": 7428171392,
+      "prefix_equal": true,
+      "endpoint_8000_equal": true,
+      "intervention_at_8000": false,
+      "raw_sha256": "7c0403f198fd861c08f63364f9c6f896b91530b4ba0edf7553b9468a028b1cf1"
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 42,
+      "status": "failed",
+      "failure": "representation_infeasible",
+      "failure_step": 12188,
+      "cap_risk": 0.029301675899575663,
+      "attempted_widths": [
+        96,
+        26,
+        24
+      ],
+      "last_checkpoint": 12000,
+      "last_checkpoint_widths": [
+        80,
+        24,
+        24
+      ],
+      "last_checkpoint_train_nll": 0.11424570616403307,
+      "last_checkpoint_val_accuracy": 0.9075,
+      "last_checkpoint_val_nll": 0.12527392290105518,
+      "last_checkpoint_kl": [
+        15.21689358618613,
+        4.719185007567732,
+        2892.5215077414236
+      ],
+      "last_checkpoint_expected_connections": 1881.6860778152725,
+      "last_checkpoint_physical_connections": 2680,
+      "prefix_equal": true,
+      "intervention_at_8000": true,
+      "rank_count_partial": 58,
+      "max_regret_partial": 0,
+      "partial_sha256": "74b930e64f519911b106d7cac6518437903dc83107acb5e4584526657c64c0f0"
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 42,
+      "status": "completed",
+      "steps": 16000,
+      "old_train_nll": 0.10172540398175561,
+      "train_nll": 0.07926168714400618,
+      "feasible": true,
+      "old_val_accuracy": 0.955,
+      "val_accuracy": 0.97875,
+      "old_val_nll": 0.10439438528946786,
+      "val_nll": 0.07532347416454144,
+      "old_total_kl": 1366.6555727755112,
+      "total_kl": 1022.0625054329242,
+      "structural_kl": 14.006589979328556,
+      "weight_kl": 1008.0559154535956,
+      "old_expected_connections": 480.2716159240262,
+      "expected_connections": 444.0837945608956,
+      "old_physical_connections": 541,
+      "physical_connections": 457,
+      "widths": [
+        15,
+        12,
+        19
+      ],
+      "dual": 1,
+      "dual_saturated": 10,
+      "risk_checks": 16039,
+      "risk_violations": 0,
+      "rank_count": 78,
+      "max_regret": 0,
+      "forward_proxy": 5661340928,
+      "old_forward_proxy": 2815188608,
+      "prefix_equal": true,
+      "endpoint_8000_equal": true,
+      "intervention_at_8000": false,
+      "raw_sha256": "17a708992486c337a4c6739cea4df58a6578f32b55c232eb7149025486e227c0"
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 123,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 123,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 123,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 456,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 456,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 456,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 789,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 789,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 789,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 1000,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 1000,
+      "status": "unstarted"
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 1000,
+      "status": "unstarted"
+    }
+  ],
+  "test_scored": false,
+  "raw_package": "ICML_P41_budget_seed42.zip",
+  "raw_package_sha256": "571fcd8d08512150d1212a9a70d1281bf1605561972d153727ce3f4bb3c4209b",
+  "full_summary_sha256": "e3de0ba88c35a171a103553804b155e2e7ef0077820ea6cb571c8712fb5fa93b"
+}

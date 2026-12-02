@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {
+      "target": 0.15,
+      "validation_matched": false
+    },
+    {
+      "target": 0.3,
+      "validation_matched": false
+    },
+    {
+      "target": 0.5,
+      "validation_matched": false
+    }
+  ],
+  "diva_run_seconds": 5.166445486000157,
+  "awn_run_seconds": 1.9040376520024438
+}

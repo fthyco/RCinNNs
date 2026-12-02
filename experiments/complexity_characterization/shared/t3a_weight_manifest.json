@@ -1,0 +1,422 @@
+[
+  {
+    "id": "I3Q_b01_m1_redundant_boundary_weighted",
+    "block": 1,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 42,
+      "data_seed": 1000000001,
+      "eval_seed": 1100000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b01_m2_redundant_boundary_weighted",
+    "block": 1,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 42,
+      "data_seed": 1000000001,
+      "eval_seed": 1100000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b02_m1_redundant_boundary_weighted",
+    "block": 2,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 123,
+      "data_seed": 1002000001,
+      "eval_seed": 1102000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b02_m2_redundant_boundary_weighted",
+    "block": 2,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 123,
+      "data_seed": 1002000001,
+      "eval_seed": 1102000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b03_m1_redundant_boundary_weighted",
+    "block": 3,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 456,
+      "data_seed": 1004000001,
+      "eval_seed": 1104000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b03_m2_redundant_boundary_weighted",
+    "block": 3,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 456,
+      "data_seed": 1004000001,
+      "eval_seed": 1104000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b04_m1_redundant_boundary_weighted",
+    "block": 4,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 789,
+      "data_seed": 1006000001,
+      "eval_seed": 1106000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b04_m2_redundant_boundary_weighted",
+    "block": 4,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 789,
+      "data_seed": 1006000001,
+      "eval_seed": 1106000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b05_m1_redundant_boundary_weighted",
+    "block": 5,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 1000,
+      "data_seed": 1008000001,
+      "eval_seed": 1108000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b05_m2_redundant_boundary_weighted",
+    "block": 5,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 1000,
+      "data_seed": 1008000001,
+      "eval_seed": 1108000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b06_m1_redundant_boundary_weighted",
+    "block": 6,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 42,
+      "data_seed": 1010000001,
+      "eval_seed": 1110000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b06_m2_redundant_boundary_weighted",
+    "block": 6,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 42,
+      "data_seed": 1010000001,
+      "eval_seed": 1110000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b07_m1_redundant_boundary_weighted",
+    "block": 7,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 123,
+      "data_seed": 1012000001,
+      "eval_seed": 1112000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b07_m2_redundant_boundary_weighted",
+    "block": 7,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 123,
+      "data_seed": 1012000001,
+      "eval_seed": 1112000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b08_m1_redundant_boundary_weighted",
+    "block": 8,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 456,
+      "data_seed": 1014000001,
+      "eval_seed": 1114000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b08_m2_redundant_boundary_weighted",
+    "block": 8,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 456,
+      "data_seed": 1014000001,
+      "eval_seed": 1114000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b09_m1_redundant_boundary_weighted",
+    "block": 9,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 789,
+      "data_seed": 1016000001,
+      "eval_seed": 1116000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b09_m2_redundant_boundary_weighted",
+    "block": 9,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 789,
+      "data_seed": 1016000001,
+      "eval_seed": 1116000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b10_m1_redundant_boundary_weighted",
+    "block": 10,
+    "m": 1,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 1000,
+      "data_seed": 1018000001,
+      "eval_seed": 1118000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 1,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  },
+  {
+    "id": "I3Q_b10_m2_redundant_boundary_weighted",
+    "block": 10,
+    "m": 2,
+    "group": "T3A_WEIGHT",
+    "arm": "redundant_boundary_weighted",
+    "script": "experiments/priority_investigations/round6/quality_weight_control.py",
+    "config": {
+      "seed": 1000,
+      "data_seed": 1018000001,
+      "eval_seed": 1118000001,
+      "n": 2048,
+      "steps": 8000,
+      "mc": 256,
+      "epsilon": 0.15,
+      "initial": "2",
+      "m": 2,
+      "scale": 2048,
+      "quality": "redundant_boundary_weighted"
+    }
+  }
+]

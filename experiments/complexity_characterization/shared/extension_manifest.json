@@ -1,0 +1,253 @@
+[
+  {
+    "id": "T2_ext_raw",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "noise": 0.1,
+      "policy": "raw"
+    }
+  },
+  {
+    "id": "T2_ext_oracle",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "noise": 0.1,
+      "policy": "oracle"
+    }
+  },
+  {
+    "id": "T2_ext_estimated",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "noise": 0.1,
+      "policy": "estimated"
+    }
+  },
+  {
+    "id": "T2_entropy_homogeneous",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "profile": "homogeneous",
+      "entropy_target": 0.15,
+      "policy": "oracle",
+      "kappa": 0.05
+    }
+  },
+  {
+    "id": "T2_entropy_heterogeneous",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "profile": "heterogeneous",
+      "entropy_target": 0.15,
+      "policy": "oracle",
+      "kappa": 0.05
+    }
+  },
+  {
+    "id": "T2_entropy_localized",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "profile": "localized",
+      "entropy_target": 0.15,
+      "policy": "oracle",
+      "kappa": 0.05
+    }
+  },
+  {
+    "id": "T2_entropy_boundary",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "profile": "boundary",
+      "entropy_target": 0.15,
+      "policy": "oracle",
+      "kappa": 0.05
+    }
+  },
+  {
+    "id": "T2_entropy_away",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "profile": "away",
+      "entropy_target": 0.15,
+      "policy": "oracle",
+      "kappa": 0.05
+    }
+  },
+  {
+    "id": "T1_checkerboard_m1",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "family": "checkerboard",
+      "scale": 2048
+    }
+  },
+  {
+    "id": "T1_checkerboard_m2",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 2,
+      "family": "checkerboard",
+      "scale": 2048
+    }
+  },
+  {
+    "id": "T1_checkerboard_m4",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 4,
+      "family": "checkerboard",
+      "scale": 2048
+    }
+  },
+  {
+    "id": "T1_teacher_m1",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 1,
+      "family": "teacher",
+      "scale": 2048,
+      "teacher_nested": true
+    }
+  },
+  {
+    "id": "T1_teacher_m2",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 2,
+      "family": "teacher",
+      "scale": 2048,
+      "teacher_nested": true
+    }
+  },
+  {
+    "id": "T1_teacher_m4",
+    "script": "experiments/representational_complexity/t123_extended.py",
+    "config": {
+      "data_seed": 50000001,
+      "seed": 789,
+      "eval_seed": 51000001,
+      "mc": 256,
+      "steps": 8000,
+      "epsilon": 0.15,
+      "initial": "2",
+      "n": 2048,
+      "m": 4,
+      "family": "teacher",
+      "scale": 2048,
+      "teacher_nested": true
+    }
+  }
+]

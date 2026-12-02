@@ -1,0 +1,54 @@
+{
+  "task": "Digits9Rare",
+  "seed": 42,
+  "method": "logistic",
+  "hashes": {
+    "train_sha256": "1a29a52825c7cd9855bdcc418360a222d850b873a72d3e1afe2a530b90602d98",
+    "validation_sha256": "bacb244e2daf92f4f168d4cb241a87843622bf6d0d3aea7d10d228cc5160a7ff",
+    "evaluation_sha256": "0419e1a8075f1a88ede725dd04a662a36ceb344e03eafdab2cc0e965845348e2"
+  },
+  "train": {
+    "accuracy": 0.9961330239752514,
+    "nll": 0.025216242361737792,
+    "conditional_nll": 0.025216242361737792,
+    "brier": 0.010238240540677394,
+    "ece": 0.014083624261573318,
+    "balanced_accuracy": 0.9841854620014552,
+    "macro_f1": 0.9891989514712982,
+    "n": 1293,
+    "counts": [
+      1163,
+      130
+    ],
+    "auroc": 0.9989681857265693,
+    "average_precision": 0.9952022210783253,
+    "positive_recall": 0.9692307692307692
+  },
+  "trace": [
+    {
+      "validation": {
+        "accuracy": 0.9930555555555556,
+        "nll": 0.038860574428030516,
+        "conditional_nll": 0.038860574428030516,
+        "brier": 0.019757461441211807,
+        "ece": 0.015240101030620248,
+        "balanced_accuracy": 0.9642857142857143,
+        "macro_f1": 0.9795657726692208,
+        "n": 144,
+        "counts": [
+          130,
+          14
+        ],
+        "auroc": 0.9972527472527473,
+        "average_precision": 0.981203007518797,
+        "positive_recall": 0.9285714285714286
+      }
+    }
+  ],
+  "connections": 64,
+  "cpu": 0.016208299000002313,
+  "counts": [
+    1293,
+    144
+  ]
+}

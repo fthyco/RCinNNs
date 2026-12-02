@@ -1,0 +1,18 @@
+{
+  "family": "teacher",
+  "m": 1,
+  "n": 2048,
+  "noise": 0.0,
+  "hetero": false,
+  "teacher_depth": 1,
+  "teacher_id": 0,
+  "seed": 456,
+  "data_seed": 604000001,
+  "eval_seed": 704000001,
+  "initial": "2",
+  "posterior": "reference",
+  "scale": 2048,
+  "epsilon": 0.15,
+  "steps": 8000,
+  "mc": 256
+}

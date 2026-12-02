@@ -1,0 +1,2009 @@
+{
+  "run_id": 46922804068,
+  "records": [
+    {
+      "config": "a100_relu6",
+      "method": "awn",
+      "value": 100,
+      "activation": "relu6",
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6774757517805374,
+          "widths": [
+            248,
+            248,
+            277
+          ],
+          "connections": 131250,
+          "hidden_connections": 130696
+        },
+        {
+          "step": 800,
+          "nll": 0.6607257535788787,
+          "widths": [
+            248,
+            243,
+            266
+          ],
+          "connections": 125930,
+          "hidden_connections": 125398
+        },
+        {
+          "step": 1200,
+          "nll": 0.678211709867396,
+          "widths": [
+            232,
+            236,
+            247
+          ],
+          "connections": 114002,
+          "hidden_connections": 113508
+        },
+        {
+          "step": 1600,
+          "nll": 0.6477569560369624,
+          "widths": [
+            229,
+            217,
+            195
+          ],
+          "connections": 92856,
+          "hidden_connections": 92466
+        },
+        {
+          "step": 2000,
+          "nll": 0.6413868830404619,
+          "widths": [
+            230,
+            204,
+            164
+          ],
+          "connections": 81164,
+          "hidden_connections": 80836
+        },
+        {
+          "step": 2400,
+          "nll": 0.6017031289557789,
+          "widths": [
+            214,
+            192,
+            113
+          ],
+          "connections": 63438,
+          "hidden_connections": 63212
+        },
+        {
+          "step": 2800,
+          "nll": 0.5752742199390916,
+          "widths": [
+            223,
+            180,
+            86
+          ],
+          "connections": 56238,
+          "hidden_connections": 56066
+        },
+        {
+          "step": 3200,
+          "nll": 0.5468571803225787,
+          "widths": [
+            221,
+            161,
+            77
+          ],
+          "connections": 48574,
+          "hidden_connections": 48420
+        },
+        {
+          "step": 3600,
+          "nll": 0.48916597368681064,
+          "widths": [
+            220,
+            140,
+            72
+          ],
+          "connections": 41464,
+          "hidden_connections": 41320
+        },
+        {
+          "step": 4000,
+          "nll": 0.45862008533569404,
+          "widths": [
+            221,
+            120,
+            70
+          ],
+          "connections": 35502,
+          "hidden_connections": 35362
+        },
+        {
+          "step": 4400,
+          "nll": 0.42717146935650185,
+          "widths": [
+            227,
+            103,
+            70
+          ],
+          "connections": 31185,
+          "hidden_connections": 31045
+        },
+        {
+          "step": 4800,
+          "nll": 0.3621405686293799,
+          "widths": [
+            237,
+            90,
+            74
+          ],
+          "connections": 28612,
+          "hidden_connections": 28464
+        },
+        {
+          "step": 5200,
+          "nll": 0.32996712690835095,
+          "widths": [
+            234,
+            84,
+            82
+          ],
+          "connections": 27176,
+          "hidden_connections": 27012
+        },
+        {
+          "step": 5600,
+          "nll": 0.2722146894088216,
+          "widths": [
+            230,
+            82,
+            81
+          ],
+          "connections": 26124,
+          "hidden_connections": 25962
+        },
+        {
+          "step": 6000,
+          "nll": 0.24482677089084312,
+          "widths": [
+            233,
+            80,
+            80
+          ],
+          "connections": 25666,
+          "hidden_connections": 25506
+        },
+        {
+          "step": 6400,
+          "nll": 0.21296196431541922,
+          "widths": [
+            229,
+            82,
+            81
+          ],
+          "connections": 26040,
+          "hidden_connections": 25878
+        },
+        {
+          "step": 6800,
+          "nll": 0.17898990033833465,
+          "widths": [
+            219,
+            84,
+            79
+          ],
+          "connections": 25628,
+          "hidden_connections": 25470
+        },
+        {
+          "step": 7200,
+          "nll": 0.15903033432461158,
+          "widths": [
+            215,
+            84,
+            80
+          ],
+          "connections": 25370,
+          "hidden_connections": 25210
+        },
+        {
+          "step": 7600,
+          "nll": 0.12891467018567074,
+          "widths": [
+            212,
+            88,
+            78
+          ],
+          "connections": 26100,
+          "hidden_connections": 25944
+        },
+        {
+          "step": 8000,
+          "nll": 0.10952675651565617,
+          "widths": [
+            211,
+            91,
+            78
+          ],
+          "connections": 26877,
+          "hidden_connections": 26721
+        }
+      ],
+      "risk": null,
+      "wall_seconds": 32.477690867999996,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002001,
+        "model_seed": 314,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "ba9c39769fed1221dc09640573d182fb6564836e75b45356ba461ef3330b53a2",
+          "validation_sha256": "920c4d3b4cdfc9f1428429e4422d629e8250b2058e371e8003414b9f34cea854",
+          "evaluation_sha256": "b82aac9e1c4945014d1c930b08a857200f3009e699906e394d1cdebfb038b8e5"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874275
+    },
+    {
+      "config": "r15",
+      "method": "rcl",
+      "value": 0.15,
+      "activation": null,
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6876345803602011,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 800,
+          "nll": 0.6873742572009831,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1200,
+          "nll": 0.6893487560665001,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1600,
+          "nll": 0.6903547296129985,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "connections": 152,
+          "hidden_connections": 144
+        },
+        {
+          "step": 2000,
+          "nll": 0.6799493610559817,
+          "widths": [
+            12,
+            10,
+            10
+          ],
+          "connections": 254,
+          "hidden_connections": 244
+        },
+        {
+          "step": 2400,
+          "nll": 0.6721851725690396,
+          "widths": [
+            14,
+            13,
+            10
+          ],
+          "connections": 350,
+          "hidden_connections": 340
+        },
+        {
+          "step": 2800,
+          "nll": 0.587498312249586,
+          "widths": [
+            18,
+            13,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 3200,
+          "nll": 0.5259129677476074,
+          "widths": [
+            19,
+            14,
+            11
+          ],
+          "connections": 469,
+          "hidden_connections": 458
+        },
+        {
+          "step": 3600,
+          "nll": 0.34484009560724516,
+          "widths": [
+            23,
+            16,
+            13
+          ],
+          "connections": 635,
+          "hidden_connections": 622
+        },
+        {
+          "step": 4000,
+          "nll": 0.276380488765933,
+          "widths": [
+            24,
+            22,
+            17
+          ],
+          "connections": 967,
+          "hidden_connections": 950
+        },
+        {
+          "step": 4400,
+          "nll": 0.17283090493710418,
+          "widths": [
+            22,
+            18,
+            15
+          ],
+          "connections": 725,
+          "hidden_connections": 710
+        },
+        {
+          "step": 4800,
+          "nll": 0.15845092859777127,
+          "widths": [
+            18,
+            20,
+            18
+          ],
+          "connections": 774,
+          "hidden_connections": 756
+        },
+        {
+          "step": 5200,
+          "nll": 0.15531037105532453,
+          "widths": [
+            16,
+            18,
+            16
+          ],
+          "connections": 624,
+          "hidden_connections": 608
+        },
+        {
+          "step": 5600,
+          "nll": 0.15193289758271336,
+          "widths": [
+            16,
+            17,
+            18
+          ],
+          "connections": 628,
+          "hidden_connections": 610
+        },
+        {
+          "step": 6000,
+          "nll": 0.14434701379107268,
+          "widths": [
+            22,
+            23,
+            23
+          ],
+          "connections": 1102,
+          "hidden_connections": 1079
+        },
+        {
+          "step": 6400,
+          "nll": 0.13968845292635124,
+          "widths": [
+            16,
+            17,
+            18
+          ],
+          "connections": 628,
+          "hidden_connections": 610
+        },
+        {
+          "step": 6800,
+          "nll": 0.13825279465539841,
+          "widths": [
+            17,
+            18,
+            19
+          ],
+          "connections": 701,
+          "hidden_connections": 682
+        },
+        {
+          "step": 7200,
+          "nll": 0.13844173933425782,
+          "widths": [
+            12,
+            16,
+            17
+          ],
+          "connections": 505,
+          "hidden_connections": 488
+        },
+        {
+          "step": 7600,
+          "nll": 0.1399161663511812,
+          "widths": [
+            12,
+            17,
+            16
+          ],
+          "connections": 516,
+          "hidden_connections": 500
+        },
+        {
+          "step": 8000,
+          "nll": 0.13885908857252055,
+          "widths": [
+            12,
+            17,
+            17
+          ],
+          "connections": 534,
+          "hidden_connections": 517
+        }
+      ],
+      "risk": {
+        "step_checks": 8019,
+        "step_violations": 0,
+        "max_risk": 0.006174405000706762
+      },
+      "wall_seconds": 73.812611157,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002001,
+        "model_seed": 314,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "ba9c39769fed1221dc09640573d182fb6564836e75b45356ba461ef3330b53a2",
+          "validation_sha256": "920c4d3b4cdfc9f1428429e4422d629e8250b2058e371e8003414b9f34cea854",
+          "evaluation_sha256": "b82aac9e1c4945014d1c930b08a857200f3009e699906e394d1cdebfb038b8e5"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874802
+    },
+    {
+      "config": "a100_relu6",
+      "method": "awn",
+      "value": 100,
+      "activation": "relu6",
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6656974479878814,
+          "widths": [
+            252,
+            267,
+            283
+          ],
+          "connections": 143915,
+          "hidden_connections": 143349
+        },
+        {
+          "step": 800,
+          "nll": 0.6762523806498082,
+          "widths": [
+            242,
+            254,
+            255
+          ],
+          "connections": 127232,
+          "hidden_connections": 126722
+        },
+        {
+          "step": 1200,
+          "nll": 0.6583056090219982,
+          "widths": [
+            235,
+            235,
+            246
+          ],
+          "connections": 113997,
+          "hidden_connections": 113505
+        },
+        {
+          "step": 1600,
+          "nll": 0.6556310302190181,
+          "widths": [
+            210,
+            210,
+            215
+          ],
+          "connections": 90100,
+          "hidden_connections": 89670
+        },
+        {
+          "step": 2000,
+          "nll": 0.6646419448244193,
+          "widths": [
+            208,
+            205,
+            210
+          ],
+          "connections": 86526,
+          "hidden_connections": 86106
+        },
+        {
+          "step": 2400,
+          "nll": 0.6327519540246211,
+          "widths": [
+            204,
+            197,
+            191
+          ],
+          "connections": 78605,
+          "hidden_connections": 78223
+        },
+        {
+          "step": 2800,
+          "nll": 0.6007303494771422,
+          "widths": [
+            206,
+            176,
+            186
+          ],
+          "connections": 69776,
+          "hidden_connections": 69404
+        },
+        {
+          "step": 3200,
+          "nll": 0.6123669532113183,
+          "widths": [
+            212,
+            158,
+            145
+          ],
+          "connections": 57120,
+          "hidden_connections": 56830
+        },
+        {
+          "step": 3600,
+          "nll": 0.5297909021364854,
+          "widths": [
+            212,
+            152,
+            129
+          ],
+          "connections": 52514,
+          "hidden_connections": 52256
+        },
+        {
+          "step": 4000,
+          "nll": 0.5277204654525443,
+          "widths": [
+            213,
+            140,
+            120
+          ],
+          "connections": 47286,
+          "hidden_connections": 47046
+        },
+        {
+          "step": 4400,
+          "nll": 0.5015691478296732,
+          "widths": [
+            206,
+            129,
+            122
+          ],
+          "connections": 42968,
+          "hidden_connections": 42724
+        },
+        {
+          "step": 4800,
+          "nll": 0.45596682013530865,
+          "widths": [
+            211,
+            128,
+            123
+          ],
+          "connections": 43420,
+          "hidden_connections": 43174
+        },
+        {
+          "step": 5200,
+          "nll": 0.44152286548697306,
+          "widths": [
+            209,
+            119,
+            125
+          ],
+          "connections": 40414,
+          "hidden_connections": 40164
+        },
+        {
+          "step": 5600,
+          "nll": 0.42471156415318245,
+          "widths": [
+            216,
+            115,
+            123
+          ],
+          "connections": 39663,
+          "hidden_connections": 39417
+        },
+        {
+          "step": 6000,
+          "nll": 0.3756879687096933,
+          "widths": [
+            200,
+            115,
+            121
+          ],
+          "connections": 37557,
+          "hidden_connections": 37315
+        },
+        {
+          "step": 6400,
+          "nll": 0.35364811307259447,
+          "widths": [
+            206,
+            109,
+            123
+          ],
+          "connections": 36519,
+          "hidden_connections": 36273
+        },
+        {
+          "step": 6800,
+          "nll": 0.3331284727533762,
+          "widths": [
+            203,
+            105,
+            126
+          ],
+          "connections": 35203,
+          "hidden_connections": 34951
+        },
+        {
+          "step": 7200,
+          "nll": 0.2989288274248442,
+          "widths": [
+            201,
+            104,
+            123
+          ],
+          "connections": 34344,
+          "hidden_connections": 34098
+        },
+        {
+          "step": 7600,
+          "nll": 0.2971089031903931,
+          "widths": [
+            203,
+            105,
+            125
+          ],
+          "connections": 35096,
+          "hidden_connections": 34846
+        },
+        {
+          "step": 8000,
+          "nll": 0.2512358004456941,
+          "widths": [
+            206,
+            107,
+            123
+          ],
+          "connections": 35861,
+          "hidden_connections": 35615
+        }
+      ],
+      "risk": null,
+      "wall_seconds": 21.89671246200001,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002002,
+        "model_seed": 2718,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "d733ceea001bc46a57831a14ab7f329e63e647329440d26c84ec40ba2f6b0afb",
+          "validation_sha256": "74626242ce5b1ec53e71c78d59051ef13769ebb77eda55d0b4a7d7d5559a6008",
+          "evaluation_sha256": "154bbb496b4312b33847741de703e930ac8ebc632e4d59192c83d6f511374cb1"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874828
+    },
+    {
+      "config": "r30",
+      "method": "rcl",
+      "value": 0.3,
+      "activation": null,
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6876232917941292,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 800,
+          "nll": 0.6873642591493249,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1200,
+          "nll": 0.6893917799578683,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1600,
+          "nll": 0.6914141139788904,
+          "widths": [
+            8,
+            7,
+            7
+          ],
+          "connections": 128,
+          "hidden_connections": 121
+        },
+        {
+          "step": 2000,
+          "nll": 0.6829863067522232,
+          "widths": [
+            9,
+            8,
+            8
+          ],
+          "connections": 162,
+          "hidden_connections": 154
+        },
+        {
+          "step": 2400,
+          "nll": 0.6670020398160094,
+          "widths": [
+            12,
+            10,
+            10
+          ],
+          "connections": 254,
+          "hidden_connections": 244
+        },
+        {
+          "step": 2800,
+          "nll": 0.567285765021971,
+          "widths": [
+            14,
+            9,
+            8
+          ],
+          "connections": 234,
+          "hidden_connections": 226
+        },
+        {
+          "step": 3200,
+          "nll": 0.5087128624435002,
+          "widths": [
+            20,
+            13,
+            11
+          ],
+          "connections": 454,
+          "hidden_connections": 443
+        },
+        {
+          "step": 3600,
+          "nll": 0.2776982593745005,
+          "widths": [
+            18,
+            15,
+            13
+          ],
+          "connections": 514,
+          "hidden_connections": 501
+        },
+        {
+          "step": 4000,
+          "nll": 0.2544442722651593,
+          "widths": [
+            17,
+            14,
+            13
+          ],
+          "connections": 467,
+          "hidden_connections": 454
+        },
+        {
+          "step": 4400,
+          "nll": 0.24710437728679094,
+          "widths": [
+            17,
+            14,
+            13
+          ],
+          "connections": 467,
+          "hidden_connections": 454
+        },
+        {
+          "step": 4800,
+          "nll": 0.22554020432628702,
+          "widths": [
+            13,
+            14,
+            16
+          ],
+          "connections": 448,
+          "hidden_connections": 432
+        },
+        {
+          "step": 5200,
+          "nll": 0.23220948187803894,
+          "widths": [
+            10,
+            11,
+            14
+          ],
+          "connections": 298,
+          "hidden_connections": 284
+        },
+        {
+          "step": 5600,
+          "nll": 0.2283440866452277,
+          "widths": [
+            10,
+            10,
+            14
+          ],
+          "connections": 274,
+          "hidden_connections": 260
+        },
+        {
+          "step": 6000,
+          "nll": 0.22487467673115802,
+          "widths": [
+            10,
+            10,
+            13
+          ],
+          "connections": 263,
+          "hidden_connections": 250
+        },
+        {
+          "step": 6400,
+          "nll": 0.22394703698071222,
+          "widths": [
+            10,
+            10,
+            14
+          ],
+          "connections": 274,
+          "hidden_connections": 260
+        },
+        {
+          "step": 6800,
+          "nll": 0.2205276629657401,
+          "widths": [
+            9,
+            9,
+            13
+          ],
+          "connections": 229,
+          "hidden_connections": 216
+        },
+        {
+          "step": 7200,
+          "nll": 0.219643361050877,
+          "widths": [
+            9,
+            10,
+            13
+          ],
+          "connections": 251,
+          "hidden_connections": 238
+        },
+        {
+          "step": 7600,
+          "nll": 0.21810145783943521,
+          "widths": [
+            9,
+            9,
+            15
+          ],
+          "connections": 249,
+          "hidden_connections": 234
+        },
+        {
+          "step": 8000,
+          "nll": 0.21722827264296846,
+          "widths": [
+            9,
+            10,
+            14
+          ],
+          "connections": 262,
+          "hidden_connections": 248
+        }
+      ],
+      "risk": {
+        "step_checks": 8019,
+        "step_violations": 0,
+        "max_risk": 0.008097567299320763
+      },
+      "wall_seconds": 40.314764022000006,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002001,
+        "model_seed": 314,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "ba9c39769fed1221dc09640573d182fb6564836e75b45356ba461ef3330b53a2",
+          "validation_sha256": "920c4d3b4cdfc9f1428429e4422d629e8250b2058e371e8003414b9f34cea854",
+          "evaluation_sha256": "b82aac9e1c4945014d1c930b08a857200f3009e699906e394d1cdebfb038b8e5"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874844
+    },
+    {
+      "config": "r30",
+      "method": "rcl",
+      "value": 0.3,
+      "activation": null,
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6834295262478572,
+          "widths": [
+            8,
+            7,
+            7
+          ],
+          "connections": 128,
+          "hidden_connections": 121
+        },
+        {
+          "step": 800,
+          "nll": 0.6819342347953742,
+          "widths": [
+            8,
+            7,
+            7
+          ],
+          "connections": 128,
+          "hidden_connections": 121
+        },
+        {
+          "step": 1200,
+          "nll": 0.6811441718072773,
+          "widths": [
+            9,
+            7,
+            8
+          ],
+          "connections": 145,
+          "hidden_connections": 137
+        },
+        {
+          "step": 1600,
+          "nll": 0.6725457034468851,
+          "widths": [
+            13,
+            7,
+            8
+          ],
+          "connections": 181,
+          "hidden_connections": 173
+        },
+        {
+          "step": 2000,
+          "nll": 0.6525855116570025,
+          "widths": [
+            14,
+            10,
+            9
+          ],
+          "connections": 267,
+          "hidden_connections": 258
+        },
+        {
+          "step": 2400,
+          "nll": 0.5158508036249968,
+          "widths": [
+            17,
+            14,
+            10
+          ],
+          "connections": 422,
+          "hidden_connections": 412
+        },
+        {
+          "step": 2800,
+          "nll": 0.4178975737519845,
+          "widths": [
+            17,
+            15,
+            11
+          ],
+          "connections": 465,
+          "hidden_connections": 454
+        },
+        {
+          "step": 3200,
+          "nll": 0.35814162003234484,
+          "widths": [
+            24,
+            22,
+            14
+          ],
+          "connections": 898,
+          "hidden_connections": 884
+        },
+        {
+          "step": 3600,
+          "nll": 0.3297929308999362,
+          "widths": [
+            20,
+            18,
+            12
+          ],
+          "connections": 628,
+          "hidden_connections": 616
+        },
+        {
+          "step": 4000,
+          "nll": 0.30477763670460073,
+          "widths": [
+            14,
+            21,
+            11
+          ],
+          "connections": 564,
+          "hidden_connections": 553
+        },
+        {
+          "step": 4400,
+          "nll": 0.2644012057519739,
+          "widths": [
+            12,
+            20,
+            10
+          ],
+          "connections": 474,
+          "hidden_connections": 464
+        },
+        {
+          "step": 4800,
+          "nll": 0.24830066641824405,
+          "widths": [
+            11,
+            19,
+            10
+          ],
+          "connections": 431,
+          "hidden_connections": 421
+        },
+        {
+          "step": 5200,
+          "nll": 0.2439119496875705,
+          "widths": [
+            12,
+            18,
+            10
+          ],
+          "connections": 430,
+          "hidden_connections": 420
+        },
+        {
+          "step": 5600,
+          "nll": 0.24339728668717295,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 6000,
+          "nll": 0.24353148311944744,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 6400,
+          "nll": 0.2438213098415727,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 6800,
+          "nll": 0.24417765152947785,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 7200,
+          "nll": 0.24386779987520477,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 7600,
+          "nll": 0.24489580095426267,
+          "widths": [
+            11,
+            18,
+            10
+          ],
+          "connections": 410,
+          "hidden_connections": 400
+        },
+        {
+          "step": 8000,
+          "nll": 0.2460427298266218,
+          "widths": [
+            10,
+            18,
+            10
+          ],
+          "connections": 390,
+          "hidden_connections": 380
+        }
+      ],
+      "risk": {
+        "step_checks": 8019,
+        "step_violations": 0,
+        "max_risk": 0.007372211185413757
+      },
+      "wall_seconds": 47.64126121600002,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002002,
+        "model_seed": 2718,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "d733ceea001bc46a57831a14ab7f329e63e647329440d26c84ec40ba2f6b0afb",
+          "validation_sha256": "74626242ce5b1ec53e71c78d59051ef13769ebb77eda55d0b4a7d7d5559a6008",
+          "evaluation_sha256": "154bbb496b4312b33847741de703e930ac8ebc632e4d59192c83d6f511374cb1"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874916
+    },
+    {
+      "config": "r15",
+      "method": "rcl",
+      "value": 0.15,
+      "activation": null,
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6833913026747109,
+          "widths": [
+            8,
+            7,
+            7
+          ],
+          "connections": 128,
+          "hidden_connections": 121
+        },
+        {
+          "step": 800,
+          "nll": 0.6820257046324508,
+          "widths": [
+            8,
+            7,
+            7
+          ],
+          "connections": 128,
+          "hidden_connections": 121
+        },
+        {
+          "step": 1200,
+          "nll": 0.6814174674421548,
+          "widths": [
+            9,
+            7,
+            7
+          ],
+          "connections": 137,
+          "hidden_connections": 130
+        },
+        {
+          "step": 1600,
+          "nll": 0.6751678242227366,
+          "widths": [
+            13,
+            8,
+            7
+          ],
+          "connections": 193,
+          "hidden_connections": 186
+        },
+        {
+          "step": 2000,
+          "nll": 0.6518145687829806,
+          "widths": [
+            13,
+            8,
+            7
+          ],
+          "connections": 193,
+          "hidden_connections": 186
+        },
+        {
+          "step": 2400,
+          "nll": 0.5662886249544812,
+          "widths": [
+            18,
+            15,
+            8
+          ],
+          "connections": 434,
+          "hidden_connections": 426
+        },
+        {
+          "step": 2800,
+          "nll": 0.4598742600458715,
+          "widths": [
+            20,
+            13,
+            9
+          ],
+          "connections": 426,
+          "hidden_connections": 417
+        },
+        {
+          "step": 3200,
+          "nll": 0.36268447985192653,
+          "widths": [
+            24,
+            17,
+            12
+          ],
+          "connections": 672,
+          "hidden_connections": 660
+        },
+        {
+          "step": 3600,
+          "nll": 0.33581864475881473,
+          "widths": [
+            21,
+            14,
+            11
+          ],
+          "connections": 501,
+          "hidden_connections": 490
+        },
+        {
+          "step": 4000,
+          "nll": 0.2610661648939543,
+          "widths": [
+            21,
+            18,
+            13
+          ],
+          "connections": 667,
+          "hidden_connections": 654
+        },
+        {
+          "step": 4400,
+          "nll": 0.18676291564560943,
+          "widths": [
+            21,
+            20,
+            14
+          ],
+          "connections": 756,
+          "hidden_connections": 742
+        },
+        {
+          "step": 4800,
+          "nll": 0.1506677659892906,
+          "widths": [
+            24,
+            24,
+            19
+          ],
+          "connections": 1099,
+          "hidden_connections": 1080
+        },
+        {
+          "step": 5200,
+          "nll": 0.13711745718244453,
+          "widths": [
+            21,
+            21,
+            14
+          ],
+          "connections": 791,
+          "hidden_connections": 777
+        },
+        {
+          "step": 5600,
+          "nll": 0.30794331961990395,
+          "widths": [
+            28,
+            27,
+            22
+          ],
+          "connections": 1428,
+          "hidden_connections": 1406
+        },
+        {
+          "step": 6000,
+          "nll": 0.13071416327897642,
+          "widths": [
+            23,
+            24,
+            23
+          ],
+          "connections": 1173,
+          "hidden_connections": 1150
+        },
+        {
+          "step": 6400,
+          "nll": 0.12865653784382106,
+          "widths": [
+            23,
+            24,
+            19
+          ],
+          "connections": 1073,
+          "hidden_connections": 1054
+        },
+        {
+          "step": 6800,
+          "nll": 0.12307350816342985,
+          "widths": [
+            14,
+            20,
+            16
+          ],
+          "connections": 644,
+          "hidden_connections": 628
+        },
+        {
+          "step": 7200,
+          "nll": 0.1161388770457325,
+          "widths": [
+            16,
+            19,
+            17
+          ],
+          "connections": 676,
+          "hidden_connections": 659
+        },
+        {
+          "step": 7600,
+          "nll": 0.10048638875955548,
+          "widths": [
+            16,
+            18,
+            20
+          ],
+          "connections": 700,
+          "hidden_connections": 680
+        },
+        {
+          "step": 8000,
+          "nll": 0.09765571915826868,
+          "widths": [
+            16,
+            18,
+            20
+          ],
+          "connections": 700,
+          "hidden_connections": 680
+        }
+      ],
+      "risk": {
+        "step_checks": 8019,
+        "step_violations": 0,
+        "max_risk": 0.0062001930415690465
+      },
+      "wall_seconds": 80.71697658300002,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002002,
+        "model_seed": 2718,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "d733ceea001bc46a57831a14ab7f329e63e647329440d26c84ec40ba2f6b0afb",
+          "validation_sha256": "74626242ce5b1ec53e71c78d59051ef13769ebb77eda55d0b4a7d7d5559a6008",
+          "evaluation_sha256": "154bbb496b4312b33847741de703e930ac8ebc632e4d59192c83d6f511374cb1"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874938
+    },
+    {
+      "config": "r50",
+      "method": "rcl",
+      "value": 0.5,
+      "activation": null,
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6888581619424253,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 800,
+          "nll": 0.6873596888791251,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1200,
+          "nll": 0.688980383295884,
+          "widths": [
+            7,
+            7,
+            7
+          ],
+          "connections": 119,
+          "hidden_connections": 112
+        },
+        {
+          "step": 1600,
+          "nll": 0.6904352357664503,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "connections": 152,
+          "hidden_connections": 144
+        },
+        {
+          "step": 2000,
+          "nll": 0.6810742130432914,
+          "widths": [
+            10,
+            9,
+            10
+          ],
+          "connections": 210,
+          "hidden_connections": 200
+        },
+        {
+          "step": 2400,
+          "nll": 0.6782627417797233,
+          "widths": [
+            12,
+            10,
+            12
+          ],
+          "connections": 276,
+          "hidden_connections": 264
+        },
+        {
+          "step": 2800,
+          "nll": 0.6341867996740171,
+          "widths": [
+            13,
+            9,
+            9
+          ],
+          "connections": 233,
+          "hidden_connections": 224
+        },
+        {
+          "step": 3200,
+          "nll": 0.5803345584734552,
+          "widths": [
+            14,
+            10,
+            10
+          ],
+          "connections": 278,
+          "hidden_connections": 268
+        },
+        {
+          "step": 3600,
+          "nll": 0.4558799899774434,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 4000,
+          "nll": 0.3740869683817026,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 4400,
+          "nll": 0.36535871113953433,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 4800,
+          "nll": 0.3629535935788099,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 5200,
+          "nll": 0.3616763279368693,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 5600,
+          "nll": 0.35829250529453294,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 6000,
+          "nll": 0.355239415902762,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 6400,
+          "nll": 0.35126916664308405,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 6800,
+          "nll": 0.3474130813756804,
+          "widths": [
+            11,
+            11,
+            10
+          ],
+          "connections": 263,
+          "hidden_connections": 253
+        },
+        {
+          "step": 7200,
+          "nll": 0.3454646765624742,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 7600,
+          "nll": 0.3415968671540242,
+          "widths": [
+            12,
+            11,
+            10
+          ],
+          "connections": 276,
+          "hidden_connections": 266
+        },
+        {
+          "step": 8000,
+          "nll": 0.3403991768583426,
+          "widths": [
+            12,
+            10,
+            10
+          ],
+          "connections": 254,
+          "hidden_connections": 244
+        }
+      ],
+      "risk": {
+        "step_checks": 8019,
+        "step_violations": 0,
+        "max_risk": 0.006341814581100613
+      },
+      "wall_seconds": 33.50668204,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002001,
+        "model_seed": 314,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "ba9c39769fed1221dc09640573d182fb6564836e75b45356ba461ef3330b53a2",
+          "validation_sha256": "920c4d3b4cdfc9f1428429e4422d629e8250b2058e371e8003414b9f34cea854",
+          "evaluation_sha256": "b82aac9e1c4945014d1c930b08a857200f3009e699906e394d1cdebfb038b8e5"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874993
+    },
+    {
+      "config": "a100_relu",
+      "method": "awn",
+      "value": 100,
+      "activation": "relu",
+      "rows": [
+        {
+          "step": 400,
+          "nll": 0.6776025555972421,
+          "widths": [
+            252,
+            241,
+            286
+          ],
+          "connections": 130734,
+          "hidden_connections": 130162
+        },
+        {
+          "step": 800,
+          "nll": 0.6624337280963957,
+          "widths": [
+            239,
+            249,
+            285
+          ],
+          "connections": 131524,
+          "hidden_connections": 130954
+        },
+        {
+          "step": 1200,
+          "nll": 0.6865809344883167,
+          "widths": [
+            235,
+            242,
+            282
+          ],
+          "connections": 126148,
+          "hidden_connections": 125584
+        },
+        {
+          "step": 1600,
+          "nll": 0.6565727541464318,
+          "widths": [
+            228,
+            241,
+            248
+          ],
+          "connections": 115668,
+          "hidden_connections": 115172
+        },
+        {
+          "step": 2000,
+          "nll": 0.6620380819298577,
+          "widths": [
+            221,
+            233,
+            222
+          ],
+          "connections": 104105,
+          "hidden_connections": 103661
+        },
+        {
+          "step": 2400,
+          "nll": 0.6370490572859034,
+          "widths": [
+            213,
+            213,
+            175
+          ],
+          "connections": 83420,
+          "hidden_connections": 83070
+        },
+        {
+          "step": 2800,
+          "nll": 0.6097423674026163,
+          "widths": [
+            219,
+            204,
+            152
+          ],
+          "connections": 76426,
+          "hidden_connections": 76122
+        },
+        {
+          "step": 3200,
+          "nll": 0.6063541389299945,
+          "widths": [
+            219,
+            191,
+            134
+          ],
+          "connections": 68129,
+          "hidden_connections": 67861
+        },
+        {
+          "step": 3600,
+          "nll": 0.5386420023397668,
+          "widths": [
+            215,
+            180,
+            123
+          ],
+          "connections": 61516,
+          "hidden_connections": 61270
+        },
+        {
+          "step": 4000,
+          "nll": 0.5048960010154667,
+          "widths": [
+            216,
+            166,
+            114
+          ],
+          "connections": 55440,
+          "hidden_connections": 55212
+        },
+        {
+          "step": 4400,
+          "nll": 0.5073815663088672,
+          "widths": [
+            223,
+            151,
+            113
+          ],
+          "connections": 51408,
+          "hidden_connections": 51182
+        },
+        {
+          "step": 4800,
+          "nll": 0.428694536247829,
+          "widths": [
+            219,
+            140,
+            113
+          ],
+          "connections": 47144,
+          "hidden_connections": 46918
+        },
+        {
+          "step": 5200,
+          "nll": 0.39698634975897334,
+          "widths": [
+            221,
+            124,
+            115
+          ],
+          "connections": 42336,
+          "hidden_connections": 42106
+        },
+        {
+          "step": 5600,
+          "nll": 0.35682631097933115,
+          "widths": [
+            215,
+            114,
+            111
+          ],
+          "connections": 37816,
+          "hidden_connections": 37594
+        },
+        {
+          "step": 6000,
+          "nll": 0.30522356400994455,
+          "widths": [
+            214,
+            108,
+            107
+          ],
+          "connections": 35310,
+          "hidden_connections": 35096
+        },
+        {
+          "step": 6400,
+          "nll": 0.27496444155394306,
+          "widths": [
+            209,
+            102,
+            102
+          ],
+          "connections": 32344,
+          "hidden_connections": 32140
+        },
+        {
+          "step": 6800,
+          "nll": 0.24904804520332105,
+          "widths": [
+            202,
+            96,
+            96
+          ],
+          "connections": 29204,
+          "hidden_connections": 29012
+        },
+        {
+          "step": 7200,
+          "nll": 0.2215087899381189,
+          "widths": [
+            202,
+            96,
+            93
+          ],
+          "connections": 28910,
+          "hidden_connections": 28724
+        },
+        {
+          "step": 7600,
+          "nll": 0.1820633752049978,
+          "widths": [
+            195,
+            94,
+            92
+          ],
+          "connections": 27552,
+          "hidden_connections": 27368
+        },
+        {
+          "step": 8000,
+          "nll": 0.1528470911037881,
+          "widths": [
+            193,
+            94,
+            89
+          ],
+          "connections": 27072,
+          "hidden_connections": 26894
+        }
+      ],
+      "risk": null,
+      "wall_seconds": 22.610351882000003,
+      "protocol": {
+        "phase": "development",
+        "data_seed": 14002001,
+        "model_seed": 314,
+        "steps": 8000,
+        "hashes": {
+          "train_sha256": "ba9c39769fed1221dc09640573d182fb6564836e75b45356ba461ef3330b53a2",
+          "validation_sha256": "920c4d3b4cdfc9f1428429e4422d629e8250b2058e371e8003414b9f34cea854",
+          "evaluation_sha256": "b82aac9e1c4945014d1c930b08a857200f3009e699906e394d1cdebfb038b8e5"
+        },
+        "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+        "awn_pin": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5"
+      },
+      "test_scored": false,
+      "status": "completed",
+      "job_id": 143608874999
+    }
+  ]
+}

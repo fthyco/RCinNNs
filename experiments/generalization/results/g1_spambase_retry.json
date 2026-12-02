@@ -1,0 +1,190 @@
+{
+  "run_id": 46910645781,
+  "source": "final JSON from job logs; raw artifacts on Actions",
+  "completed": 3,
+  "records": [
+    {
+      "protocol": "G1-v1",
+      "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+      "task": "Spambase",
+      "method": "bayes",
+      "seed": 123,
+      "split": 20261202,
+      "steps": 8000,
+      "epsilon": 0.3,
+      "width": 24,
+      "smoke": false,
+      "test_scored": false,
+      "torch_version": "2.10.0+cpu",
+      "numpy_version": "2.3.5",
+      "hashes": {
+        "train_sha256": "f3f7a3b8427005ba9636f6d6d8302142604ca9ed733151119c5df8d1858ce0a4",
+        "validation_sha256": "52e280be52dbc112dbdd11c560bd506974400f42bab2254ba5f42946543c3d1a"
+      },
+      "train": {
+        "nll": 0.15258546218307797,
+        "accuracy": 0.9456521739130435,
+        "conditional_nll": 0.18437335021667697,
+        "brier": 0.0431579209095736,
+        "ece10": 0.02382629122005099,
+        "balanced_accuracy": 0.9391758156796042,
+        "auroc": 0.9863211786763569,
+        "average_precision": 0.9800386304082289
+      },
+      "validation": {
+        "nll": 0.2239243822157557,
+        "accuracy": 0.9279891304347826,
+        "conditional_nll": 0.28838910609858587,
+        "brier": 0.059569427858530345,
+        "ece10": 0.019611489699886374,
+        "balanced_accuracy": 0.9218880470078862,
+        "auroc": 0.9683392608628422,
+        "average_precision": 0.9425570551229262
+      },
+      "joint_kl": 458.37793812084186,
+      "parameter_kl": 458.37793812084186,
+      "structural_kl": null,
+      "expected_connections": 2544,
+      "physical_connections": 2544,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "work_proxy": 15630336000,
+      "proposal_work": null,
+      "raw": "development.json",
+      "status": "completed",
+      "train_target_met": true,
+      "wall_seconds": 32.867750130000005,
+      "peak_rss_kib": 615640,
+      "job_id": 143564807172,
+      "job_url": "https://github.com/fthyco/DIVA/actions/runs/46910645781/job/143564807172"
+    },
+    {
+      "protocol": "G1-v1",
+      "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+      "task": "Spambase",
+      "method": "mlp",
+      "seed": 123,
+      "split": 20261202,
+      "steps": 8000,
+      "epsilon": 0.3,
+      "width": 24,
+      "smoke": false,
+      "test_scored": false,
+      "torch_version": "2.10.0+cpu",
+      "numpy_version": "2.3.5",
+      "hashes": {
+        "train_sha256": "f3f7a3b8427005ba9636f6d6d8302142604ca9ed733151119c5df8d1858ce0a4",
+        "validation_sha256": "52e280be52dbc112dbdd11c560bd506974400f42bab2254ba5f42946543c3d1a"
+      },
+      "train": {
+        "nll": 0.014928876738877361,
+        "accuracy": 0.9962635869565217,
+        "conditional_nll": 0.014928876738431967,
+        "brier": 0.00391566739118611,
+        "ece10": 0.002787422646881535,
+        "balanced_accuracy": 0.9955601515385806,
+        "auroc": 0.9998262815061081,
+        "average_precision": 0.999742445173284
+      },
+      "validation": {
+        "nll": 0.8249790938758991,
+        "accuracy": 0.9307065217391305,
+        "conditional_nll": 1.0219383465054264,
+        "brier": 0.06423338517518715,
+        "ece10": 0.06216928857806846,
+        "balanced_accuracy": 0.9253363228699552,
+        "auroc": 0.9641487552188032,
+        "average_precision": 0.9364785482811625
+      },
+      "joint_kl": null,
+      "parameter_kl": null,
+      "structural_kl": null,
+      "expected_connections": 2544,
+      "physical_connections": 2544,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "work_proxy": 651264000,
+      "proposal_work": null,
+      "raw": "development.json",
+      "status": "completed",
+      "train_target_met": true,
+      "wall_seconds": 7.161997791999994,
+      "peak_rss_kib": 604068,
+      "job_id": 143564807815,
+      "job_url": "https://github.com/fthyco/DIVA/actions/runs/46910645781/job/143564807815"
+    },
+    {
+      "protocol": "G1-v1",
+      "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+      "task": "Spambase",
+      "method": "diva",
+      "seed": 123,
+      "split": 20261202,
+      "steps": 8000,
+      "epsilon": 0.3,
+      "width": null,
+      "smoke": false,
+      "test_scored": false,
+      "torch_version": "2.10.0+cpu",
+      "numpy_version": "2.3.5",
+      "hashes": {
+        "train_sha256": "f3f7a3b8427005ba9636f6d6d8302142604ca9ed733151119c5df8d1858ce0a4",
+        "validation_sha256": "52e280be52dbc112dbdd11c560bd506974400f42bab2254ba5f42946543c3d1a"
+      },
+      "train": {
+        "nll": 0.15380022151157757,
+        "accuracy": 0.9463315217391305,
+        "conditional_nll": 0.17067467317196935,
+        "brier": 0.042249462446741784,
+        "ece10": 0.01695791620887744,
+        "balanced_accuracy": 0.9422993660120612,
+        "auroc": 0.9846096045306943,
+        "average_precision": 0.9730653333611123
+      },
+      "validation": {
+        "nll": 0.2227365953903959,
+        "accuracy": 0.9157608695652174,
+        "conditional_nll": 0.2556071610097402,
+        "brier": 0.06392889506753853,
+        "ece10": 0.01549181088188628,
+        "balanced_accuracy": 0.9111952992113809,
+        "auroc": 0.9667542910159269,
+        "average_precision": 0.9350155534631633
+      },
+      "joint_kl": 197.43023282577138,
+      "structural_kl": 8.504663185686574,
+      "parameter_kl": 188.9255696400848,
+      "expected_connections": 124.407685840339,
+      "physical_connections": 132,
+      "widths": [
+        2,
+        3,
+        3
+      ],
+      "expected_widths": [
+        1.9999895407979271,
+        2.031941771683116,
+        2.0925269024736424
+      ],
+      "work_proxy": 333761280,
+      "proposal_work": 557494272,
+      "boundary_checks": 8019,
+      "boundary_violations": 0,
+      "max_risk": 0.007394078458544007,
+      "accepted_proposals": 0,
+      "raw": "Spambase_123_no_rb_8000.json",
+      "status": "completed",
+      "train_target_met": true,
+      "wall_seconds": 37.174601069000005,
+      "peak_rss_kib": 634984,
+      "job_id": 143564807929,
+      "job_url": "https://github.com/fthyco/DIVA/actions/runs/46910645781/job/143564807929"
+    }
+  ]
+}

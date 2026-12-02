@@ -1,0 +1,1407 @@
+{
+  "task": "Spiral",
+  "seed": 42,
+  "method": "FixedMLP",
+  "steps": 8000,
+  "counts": [
+    3600,
+    400,
+    1000
+  ],
+  "hashes": {
+    "train_sha256": "24a1a6474761a88841c8e53ee3692036fcd61b167c7a6e1df05e28abad9951c2",
+    "validation_sha256": "2985fdb0893fa18fc3a4084f2babba09b365b98155c95cc4d5d986f1a17fdae3",
+    "evaluation_sha256": "7ed927c068dde4d87e9b6dc57f4e94c412dd990f3ed443327d9f1c49d51a69fe"
+  },
+  "batch_hash": "8107aa7e4a33d103c6ea5c6515d42ab77ea39ece38e648043652d7563b359fd0",
+  "trace": [
+    {
+      "step": 200,
+      "validation": {
+        "nll": 0.17930323843010676,
+        "accuracy": 0.9425,
+        "conditional_nll": 0.17930323843010673,
+        "brier": 0.054296839591962645,
+        "ece10": 0.057874672001477306,
+        "balanced_accuracy": 0.9425
+      },
+      "train_batch_nll": 0.24626200592700864,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 400,
+      "validation": {
+        "nll": 0.07521173938329523,
+        "accuracy": 0.9725,
+        "conditional_nll": 0.07521173938329521,
+        "brier": 0.022053026035490843,
+        "ece10": 0.027139663211526308,
+        "balanced_accuracy": 0.9724999999999999
+      },
+      "train_batch_nll": 0.049996908877859035,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 600,
+      "validation": {
+        "nll": 0.014433917001041508,
+        "accuracy": 0.995,
+        "conditional_nll": 0.01443391700103116,
+        "brier": 0.0032270914368566395,
+        "ece10": 0.008167376096350105,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.005208674037197418,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 800,
+      "validation": {
+        "nll": 0.00858732520835672,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.008587325208352882,
+        "brier": 0.002166661864012352,
+        "ece10": 0.005125019254230881,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.03324478868765029,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 1000,
+      "validation": {
+        "nll": 0.007013698271149691,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.007013698271117261,
+        "brier": 0.0018702728714299094,
+        "ece10": 0.0039494895782935515,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.001083324424725649,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 1200,
+      "validation": {
+        "nll": 0.005495923363935649,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.005495923363918445,
+        "brier": 0.0011359593024952755,
+        "ece10": 0.004685146956867771,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0016896316245948477,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 1400,
+      "validation": {
+        "nll": 0.005049267118218719,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.005049267118209371,
+        "brier": 0.0011899418143011984,
+        "ece10": 0.00412833661130258,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0014116611376679663,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 1600,
+      "validation": {
+        "nll": 0.005116726410974297,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.0051167264109599165,
+        "brier": 0.0015225944262471864,
+        "ece10": 0.002019749257367979,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.00024183169684861678,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 1800,
+      "validation": {
+        "nll": 0.01577066910796602,
+        "accuracy": 0.995,
+        "conditional_nll": 0.015770669107936976,
+        "brier": 0.004628500200332487,
+        "ece10": 0.005080398372880118,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.0006533792185497958,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 2000,
+      "validation": {
+        "nll": 0.0018750686959648748,
+        "accuracy": 1.0,
+        "conditional_nll": 0.001875068695949502,
+        "brier": 0.00017371534632650658,
+        "ece10": 0.0017773585923495621,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.0002516179581984454,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 2200,
+      "validation": {
+        "nll": 0.02059498349819128,
+        "accuracy": 0.995,
+        "conditional_nll": 0.020594983498147354,
+        "brier": 0.005157464577787029,
+        "ece10": 0.005938101669985329,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.000157957189044846,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 2400,
+      "validation": {
+        "nll": 0.011205510114297924,
+        "accuracy": 0.995,
+        "conditional_nll": 0.011205510114217448,
+        "brier": 0.0035803049310700733,
+        "ece10": 0.003794766065372144,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.00044649352646158473,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 2600,
+      "validation": {
+        "nll": 0.006419630996552028,
+        "accuracy": 1.0,
+        "conditional_nll": 0.00641963099648565,
+        "brier": 0.0008636883777439719,
+        "ece10": 0.005856672434633894,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.01200531357881627,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 2800,
+      "validation": {
+        "nll": 0.004843571353963767,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.0048435713539133445,
+        "brier": 0.0009981571595056103,
+        "ece10": 0.004064247300597937,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0006986996346083081,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 3000,
+      "validation": {
+        "nll": 0.004706959893850425,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.004706959893775957,
+        "brier": 0.0009618562835825492,
+        "ece10": 0.00399886152985808,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.00044974599549020566,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 3200,
+      "validation": {
+        "nll": 0.009293350342296025,
+        "accuracy": 0.995,
+        "conditional_nll": 0.009293350342219056,
+        "brier": 0.0029198613367213237,
+        "ece10": 0.0051288020316319,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.00028519226116409716,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 3400,
+      "validation": {
+        "nll": 0.002887552353788228,
+        "accuracy": 1.0,
+        "conditional_nll": 0.0028875523537192772,
+        "brier": 0.00036828909260688174,
+        "ece10": 0.0026712581669414807,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.0008309886524700978,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 3600,
+      "validation": {
+        "nll": 0.0022922088307783394,
+        "accuracy": 1.0,
+        "conditional_nll": 0.0022922088307025285,
+        "brier": 0.00027593529536037325,
+        "ece10": 0.002128948740234931,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.00034436135819182056,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 3800,
+      "validation": {
+        "nll": 0.0026461986600374225,
+        "accuracy": 1.0,
+        "conditional_nll": 0.002646198659956857,
+        "brier": 0.0005131380221353092,
+        "ece10": 0.0022944422090667516,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.00019260376137938444,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 4000,
+      "validation": {
+        "nll": 0.020368460259915656,
+        "accuracy": 0.995,
+        "conditional_nll": 0.020368460259833826,
+        "brier": 0.005266470759258939,
+        "ece10": 0.006118145951213214,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.0003801811985244114,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 4200,
+      "validation": {
+        "nll": 0.005728777975505017,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.005728777975432445,
+        "brier": 0.0018765471900398889,
+        "ece10": 0.003759422968271237,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.05180108242268769,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 4400,
+      "validation": {
+        "nll": 0.00654061795778912,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.006540617957704873,
+        "brier": 0.0022347049304071507,
+        "ece10": 0.004041308637386619,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.00035488534006885707,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 4600,
+      "validation": {
+        "nll": 0.02399321887851923,
+        "accuracy": 0.995,
+        "conditional_nll": 0.02399321887842375,
+        "brier": 0.006001093908852451,
+        "ece10": 0.006779061647551666,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.0006174072584627494,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 4800,
+      "validation": {
+        "nll": 0.009107632399820731,
+        "accuracy": 0.995,
+        "conditional_nll": 0.009107632399712023,
+        "brier": 0.0031713410756230827,
+        "ece10": 0.004757330757128007,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.0002777648404440176,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 5000,
+      "validation": {
+        "nll": 0.004455573854458054,
+        "accuracy": 1.0,
+        "conditional_nll": 0.004455573854404538,
+        "brier": 0.0007309219939932251,
+        "ece10": 0.0039377761062872945,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.0010547716785572817,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 5200,
+      "validation": {
+        "nll": 0.003183008059281997,
+        "accuracy": 1.0,
+        "conditional_nll": 0.003183008059252061,
+        "brier": 0.0003549215452992263,
+        "ece10": 0.0029777680203804187,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.0013422921855978,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 5400,
+      "validation": {
+        "nll": 0.005653978318683749,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.005653978318645725,
+        "brier": 0.001875586172686977,
+        "ece10": 0.0037136345926565935,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0003562624965632676,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 5600,
+      "validation": {
+        "nll": 0.005453062865250125,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.005453062865214534,
+        "brier": 0.0018541981421399873,
+        "ece10": 0.0035418366533264954,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.00032458001889071764,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 5800,
+      "validation": {
+        "nll": 0.0037758452054251555,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.003775845205384457,
+        "brier": 0.0012189087927534212,
+        "ece10": 0.0027079572803427546,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.00010042391751582393,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 6000,
+      "validation": {
+        "nll": 0.0026668154133005165,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.002666815413260084,
+        "brier": 0.0007537762733043763,
+        "ece10": 0.002091887896094208,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0001539544329033967,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 6200,
+      "validation": {
+        "nll": 0.008059528131978305,
+        "accuracy": 0.995,
+        "conditional_nll": 0.008059528131923146,
+        "brier": 0.0028730462109985457,
+        "ece10": 0.004262958994159356,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.00011133642445067009,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 6400,
+      "validation": {
+        "nll": 0.007598670022410984,
+        "accuracy": 0.995,
+        "conditional_nll": 0.007598670022358481,
+        "brier": 0.0027577399974751367,
+        "ece10": 0.0040526071624475265,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 8.782934059283278e-05,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 6600,
+      "validation": {
+        "nll": 0.011861061084201784,
+        "accuracy": 0.995,
+        "conditional_nll": 0.011861061084132984,
+        "brier": 0.0038561056970212748,
+        "ece10": 0.0033852105066683397,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 9.343347686792327e-05,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 6800,
+      "validation": {
+        "nll": 0.004592142506641388,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.0045921425065567,
+        "brier": 0.001571457577240219,
+        "ece10": 0.003175602447335939,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0003452716651474011,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 7000,
+      "validation": {
+        "nll": 0.002970557011182234,
+        "accuracy": 0.9975,
+        "conditional_nll": 0.0029705570110983605,
+        "brier": 0.00086607846378286,
+        "ece10": 0.0023278929856083703,
+        "balanced_accuracy": 0.9975
+      },
+      "train_batch_nll": 0.0001760230638403802,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 7200,
+      "validation": {
+        "nll": 0.0014358221600054236,
+        "accuracy": 1.0,
+        "conditional_nll": 0.0014358221599077526,
+        "brier": 0.000249646078697302,
+        "ece10": 0.0012843645529527561,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 9.326309354262391e-05,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 7400,
+      "validation": {
+        "nll": 0.0012802972755338088,
+        "accuracy": 1.0,
+        "conditional_nll": 0.0012802972754527152,
+        "brier": 0.00017798410348771832,
+        "ece10": 0.0011766104784224603,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 0.0002541594214379194,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 7600,
+      "validation": {
+        "nll": 0.008795172433907294,
+        "accuracy": 0.995,
+        "conditional_nll": 0.00879517243380538,
+        "brier": 0.0032065962707676465,
+        "ece10": 0.004602795755542484,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 0.05172003678383742,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 7800,
+      "validation": {
+        "nll": 0.007484029194225961,
+        "accuracy": 0.995,
+        "conditional_nll": 0.007484029194157626,
+        "brier": 0.0028723576663897375,
+        "ece10": 0.004049323450848078,
+        "balanced_accuracy": 0.995
+      },
+      "train_batch_nll": 5.568390658675161e-05,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    },
+    {
+      "step": 8000,
+      "validation": {
+        "nll": 0.00044148355145414044,
+        "accuracy": 1.0,
+        "conditional_nll": 0.0004414835513439154,
+        "brier": 1.4111453725147261e-05,
+        "ece10": 0.0004341764169032425,
+        "balanced_accuracy": 1.0
+      },
+      "train_batch_nll": 5.7449933950202384e-05,
+      "dual": null,
+      "widths": [
+        24,
+        24,
+        24
+      ],
+      "expected_widths": [
+        24,
+        24,
+        24
+      ],
+      "tail": null,
+      "kl": null,
+      "width_entropy": null,
+      "parameter_count": 1297,
+      "physical_connections": 1224,
+      "expected_connections": 1224,
+      "memory": {
+        "parameters": 10376,
+        "optimizer": 20784,
+        "archive": 0
+      }
+    }
+  ],
+  "events": [],
+  "train": {
+    "nll": 0.002520549573436723,
+    "accuracy": 0.9991666666666666,
+    "conditional_nll": 0.0025205495733107057,
+    "brier": 0.000737009613373526,
+    "ece10": 0.0008236618664541747,
+    "balanced_accuracy": 0.9991666666666666
+  },
+  "constraint_met_estimate": null,
+  "work_proxy": 313344000,
+  "work_unit": "forward_mac_proxy",
+  "peak_width": 72,
+  "recorded_peak_tensor_bytes": 31160,
+  "train_cpu_seconds": 10.116410308000027,
+  "validation_cpu_seconds": 0.04872856299999828,
+  "total_cpu_seconds": 13.046471603999999,
+  "wall_seconds": 13.088829402999636,
+  "peak_rss_kib": 275580,
+  "torch_version": "2.10.0+cpu",
+  "validation_final": {
+    "nll": 0.00044148355145414044,
+    "accuracy": 1.0,
+    "conditional_nll": 0.0004414835513439154,
+    "brier": 1.4111453725147261e-05,
+    "ece10": 0.0004341764169032425,
+    "balanced_accuracy": 1.0
+  }
+}

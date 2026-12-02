@@ -1,0 +1,392 @@
+{
+  "run_id": 46926616745,
+  "blocks": 10,
+  "primary_success_threshold": 9,
+  "targets": {
+    "0.15": {
+      "success": 0,
+      "ceiling_both": 9,
+      "selected_pairs": 9,
+      "val_matched": 9,
+      "test_matched": 6,
+      "matched_less_connections": 6,
+      "matched_median_rcl": 901.5,
+      "matched_median_awn": 33982,
+      "matched_median_reduction": 0.9731176992992447,
+      "matched_mean_nll_diff": 0.0013635147590062475,
+      "matched_mean_acc_diff": -0.0531005859375,
+      "matched_rows": [
+        {
+          "rcl": 2573,
+          "awn": 66528,
+          "nll_rcl": 0.16012351978095185,
+          "nll_awn": 0.15443745101317743,
+          "acc_rcl": 0.90380859375,
+          "acc_awn": 0.974609375
+        },
+        {
+          "rcl": 689,
+          "awn": 28638,
+          "nll_rcl": 0.14055016673062712,
+          "nll_awn": 0.1499732422940903,
+          "acc_rcl": 0.94775390625,
+          "acc_awn": 0.957763671875
+        },
+        {
+          "rcl": 985,
+          "awn": 26095,
+          "nll_rcl": 0.16352154688711024,
+          "nll_awn": 0.16390338396063414,
+          "acc_rcl": 0.8837890625,
+          "acc_awn": 0.947998046875
+        },
+        {
+          "rcl": 818,
+          "awn": 35295,
+          "nll_rcl": 0.15899729491101305,
+          "nll_awn": 0.15347743403047026,
+          "acc_rcl": 0.912353515625,
+          "acc_awn": 0.969970703125
+        },
+        {
+          "rcl": 544,
+          "awn": 32669,
+          "nll_rcl": 0.1415854182727413,
+          "nll_awn": 0.1423765409355137,
+          "acc_rcl": 0.917724609375,
+          "acc_awn": 0.981201171875
+        },
+        {
+          "rcl": 1094,
+          "awn": 36828,
+          "nll_rcl": 0.15170541387257272,
+          "nll_awn": 0.14413421966709297,
+          "acc_rcl": 0.923583984375,
+          "acc_awn": 0.97607421875
+        }
+      ],
+      "selected_mean_nll_diff": 0.10792327267511906
+    },
+    "0.3": {
+      "success": 0,
+      "ceiling_both": 10,
+      "selected_pairs": 10,
+      "val_matched": 4,
+      "test_matched": 1,
+      "matched_less_connections": 1,
+      "matched_median_rcl": 481,
+      "matched_median_awn": 37147,
+      "matched_median_reduction": 0.9870514442619862,
+      "matched_mean_nll_diff": 0.005787114878571531,
+      "matched_mean_acc_diff": -0.09326171875,
+      "matched_rows": [
+        {
+          "rcl": 481,
+          "awn": 37147,
+          "nll_rcl": 0.3097682197719165,
+          "nll_awn": 0.30398110489334496,
+          "acc_rcl": 0.783203125,
+          "acc_awn": 0.87646484375
+        }
+      ],
+      "selected_mean_nll_diff": 0.11513037811514512
+    },
+    "0.5": {
+      "success": 0,
+      "ceiling_both": 10,
+      "selected_pairs": 10,
+      "val_matched": 3,
+      "test_matched": 2,
+      "matched_less_connections": 2,
+      "matched_median_rcl": 413.5,
+      "matched_median_awn": 54120,
+      "matched_median_reduction": 0.9923927973064259,
+      "matched_mean_nll_diff": -0.0038907394657534677,
+      "matched_mean_acc_diff": -0.0291748046875,
+      "matched_rows": [
+        {
+          "rcl": 594,
+          "awn": 54672,
+          "nll_rcl": 0.4887163518669868,
+          "nll_awn": 0.5017315570108946,
+          "acc_rcl": 0.701904296875,
+          "acc_awn": 0.702392578125
+        },
+        {
+          "rcl": 233,
+          "awn": 53568,
+          "nll_rcl": 0.507041774607533,
+          "nll_awn": 0.5018080483951322,
+          "acc_rcl": 0.66796875,
+          "acc_awn": 0.725830078125
+        }
+      ],
+      "selected_mean_nll_diff": 0.24349702700785167
+    }
+  },
+  "endpoints": {
+    "r15": {
+      "mean_nll": 0.1372153045459702,
+      "mean_accuracy": 0.932470703125,
+      "median_connections": 664,
+      "mean_connections": 705.8
+    },
+    "a100_leaky_relu": {
+      "mean_nll": 0.005135846149118145,
+      "mean_accuracy": 0.9989501953125,
+      "median_connections": 30470,
+      "mean_connections": 33084.7
+    }
+  },
+  "development_lock": {
+    "protocol": "Tss-extension-v1",
+    "steps": 32000,
+    "development_complete": true,
+    "test_scored": false,
+    "ready_for_confirmation": true,
+    "choices": {
+      "0.15": {
+        "rcl": "r15",
+        "awn": "a100_leaky_relu"
+      },
+      "0.3": {
+        "rcl": "r15",
+        "awn": "a100_leaky_relu"
+      },
+      "0.5": {
+        "rcl": "r15",
+        "awn": "a100_leaky_relu"
+      }
+    },
+    "tables": {
+      "0.15": {
+        "rcl": {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 407,
+          "mean_nll": 0.13153834249943025,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 8800,
+                "nll": 0.14506619330517526,
+                "widths": [
+                  11,
+                  17,
+                  15
+                ],
+                "connections": 479,
+                "hidden_connections": 464
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 24800,
+                "nll": 0.11801049169368522,
+                "widths": [
+                  13,
+                  13,
+                  10
+                ],
+                "connections": 335,
+                "hidden_connections": 325
+              }
+            }
+          ]
+        },
+        "awn": {
+          "config": "a100_leaky_relu",
+          "feasible": 2,
+          "median_connections": 18763.5,
+          "mean_nll": 0.027756833135666972,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 10000,
+                "nll": 0.030644349278769197,
+                "widths": [
+                  172,
+                  75,
+                  71
+                ],
+                "connections": 18711,
+                "hidden_connections": 18569
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 14800,
+                "nll": 0.024869316992564748,
+                "widths": [
+                  156,
+                  82,
+                  68
+                ],
+                "connections": 18816,
+                "hidden_connections": 18680
+              }
+            }
+          ]
+        }
+      },
+      "0.3": {
+        "rcl": {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 377,
+          "mean_nll": 0.13863524152655848,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 31200,
+                "nll": 0.15925999135943175,
+                "widths": [
+                  11,
+                  16,
+                  13
+                ],
+                "connections": 419,
+                "hidden_connections": 406
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 24800,
+                "nll": 0.11801049169368522,
+                "widths": [
+                  13,
+                  13,
+                  10
+                ],
+                "connections": 335,
+                "hidden_connections": 325
+              }
+            }
+          ]
+        },
+        "awn": {
+          "config": "a100_leaky_relu",
+          "feasible": 2,
+          "median_connections": 18763.5,
+          "mean_nll": 0.027756833135666972,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 10000,
+                "nll": 0.030644349278769197,
+                "widths": [
+                  172,
+                  75,
+                  71
+                ],
+                "connections": 18711,
+                "hidden_connections": 18569
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 14800,
+                "nll": 0.024869316992564748,
+                "widths": [
+                  156,
+                  82,
+                  68
+                ],
+                "connections": 18816,
+                "hidden_connections": 18680
+              }
+            }
+          ]
+        }
+      },
+      "0.5": {
+        "rcl": {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 377,
+          "mean_nll": 0.13863524152655848,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 31200,
+                "nll": 0.15925999135943175,
+                "widths": [
+                  11,
+                  16,
+                  13
+                ],
+                "connections": 419,
+                "hidden_connections": 406
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 24800,
+                "nll": 0.11801049169368522,
+                "widths": [
+                  13,
+                  13,
+                  10
+                ],
+                "connections": 335,
+                "hidden_connections": 325
+              }
+            }
+          ]
+        },
+        "awn": {
+          "config": "a100_leaky_relu",
+          "feasible": 2,
+          "median_connections": 18763.5,
+          "mean_nll": 0.027756833135666972,
+          "selected": [
+            {
+              "block": 14002001,
+              "checkpoint": {
+                "step": 10000,
+                "nll": 0.030644349278769197,
+                "widths": [
+                  172,
+                  75,
+                  71
+                ],
+                "connections": 18711,
+                "hidden_connections": 18569
+              }
+            },
+            {
+              "block": 14002002,
+              "checkpoint": {
+                "step": 14800,
+                "nll": 0.024869316992564748,
+                "widths": [
+                  156,
+                  82,
+                  68
+                ],
+                "connections": 18816,
+                "hidden_connections": 18680
+              }
+            }
+          ]
+        }
+      }
+    },
+    "development_cells": 4,
+    "blocks": [
+      14002001,
+      14002002
+    ]
+  },
+  "limitations": "Primary directional noninferiority and economy criterion fails; strict matched subset descriptive, not equivalence. One dataset, two selected configs, equal updates not equal compute."
+}

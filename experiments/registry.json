@@ -1,0 +1,209 @@
+{
+  "scope": "Recorded scientific evidence, including negative and incomplete outcomes; no pooled count across overlapping campaigns.",
+  "executed_model_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "studies": [
+    {
+      "id": "E01",
+      "status": "adopted_development",
+      "complete": 30,
+      "planned": 30,
+      "feasible": 20,
+      "source_changes": "output path only",
+      "archive_sha256": "3116dc872d3c43bc74d8dab530787d71c2eefe688d0dc65ef36c29092bddc0d0",
+      "directory": "predictive_sufficiency"
+    },
+    {
+      "id": "E02",
+      "status": "adopted_partial",
+      "complete": 5,
+      "failed": 1,
+      "unstarted": 9,
+      "planned": 15,
+      "feasible": 2,
+      "source_changes": "output path only",
+      "archive_sha256": "1b4a6c44ebf7dd0c98284177dbded772cc6833fa734c18b58f54ce77d31c6528",
+      "directory": "optimization_budget"
+    },
+    {
+      "id": "E03",
+      "status": "adopted_ablation",
+      "complete": 20,
+      "planned": 20,
+      "feasible": 5,
+      "reference_duplicates": 5,
+      "source_changes": "auxiliary switch; default on; output paths",
+      "archive_sha256": "c2390fb1234b1278c0efdfc1c52702632b69b302d501a577250cadbd396cd9f6",
+      "directory": "component_ablation"
+    },
+    {
+      "id": "E04",
+      "status": "adopted_hybrid_diagnostic",
+      "complete": 20,
+      "planned": 20,
+      "feasible": 11,
+      "reference_duplicates": 5,
+      "source_changes": "aux switch always on; fixed multiplier wrapper; output paths",
+      "archive_sha256": "650c073612d3189c87a5c9b3181ae1ddc60a1f4c78b4a1594c3c56166fa30efc",
+      "directory": "predictive_controller"
+    },
+    {
+      "id": "E05",
+      "status": "retained_failed_baseline_pilot_not_competitive",
+      "complete": 5,
+      "planned": 25,
+      "feasible": 0,
+      "archive_sha256": "f534025f487117c9b801b0020cb338744773f2ac356141d798c5b92053563a8e",
+      "directory": "fixed_bayesian_pilot"
+    },
+    {
+      "id": "E06",
+      "status": "adopted_protocol_matched_development_not_confirmatory",
+      "note": "Adopt entire historical fixed baseline grid for matched-development comparison only. Old DIVA references excluded. Fresh final protocol still required.",
+      "archive_records": 25,
+      "archive_checkpoints": 500,
+      "stable_reference_records": 5,
+      "new_runs": 6,
+      "new_updates": 48000,
+      "replayed_baseline_cells": 5,
+      "unreplayed_baseline_cells": 20,
+      "source_equivalence_diagnostic": "w24 seed42 exact 7 recorded fields; historical numerical drift retained",
+      "directory": "fixed_bayesian_comparison"
+    },
+    {
+      "id": "E07",
+      "status": "seed42_coverage_complete_replication_deferred",
+      "note": "Synthetic 4, tabular 2 and categorical 2 development runs recorded. Categorical uses experimental adapter, not promoted to stable. Additional seeds and final held-out evaluation deferred. Next E08.",
+      "synthetic_completed": 4,
+      "synthetic_planned": 20,
+      "baseline_seed42_matched": 5,
+      "synthetic_development_planned": 4,
+      "synthetic_development_recorded": 4,
+      "synthetic_replication_deferred": 16,
+      "tabular_completed": 2,
+      "tabular_planned_development": 2,
+      "tabular_baselines_matched": 10,
+      "tabular_evidence": "experiments/E07_generalization/tabular_seed42_summary.json",
+      "categorical_completed": 2,
+      "categorical_planned_development": 2,
+      "categorical_baselines_matched": 4,
+      "categorical_evidence": "experiments/E07_generalization/multiclass_seed42_summary.json",
+      "directory": "generalization/development"
+    },
+    {
+      "id": "E08",
+      "status": "diagnostic_complete_official_blocked",
+      "diagnostic_completed": 4,
+      "new_updates": 32000,
+      "official_reproduction": "blocked: DNS, missing mlwiz and torch_geometric",
+      "note": "Independent diagnostic only; official and tuned matched AWN comparisons remain open. Constrained scale100 achieves 99.75% with 23836 physical connections; DIVA reference 95.5% with 541.",
+      "directory": "awn_diagnostic"
+    },
+    {
+      "id": "E09",
+      "status": "coverage_complete_shared_policy_all_infeasible",
+      "completed": 4,
+      "new_updates": 32000,
+      "note": "Four objective-only arms under shared target-independent reserve policy, no auxiliary gradient, all fail .15. No evidence of adaptive superiority; original stable comparison changes exploration policy. Independent replication deferred.",
+      "directory": "regularization_comparison"
+    },
+    {
+      "id": "E10",
+      "status": "completed_independent_heldout",
+      "complete": 20,
+      "paired_blocks": 5,
+      "run_id": 46875077736,
+      "directory": "independent_heldout"
+    },
+    {
+      "id": "E11",
+      "status": "seed42_paired_coverage_complete_runtime_negative",
+      "new_updates": 8000,
+      "paired_proposals": 19,
+      "rank_matches": 38,
+      "screening_work_reduction": 0.6489984851500475,
+      "proposal_time_ratio": 1.2554964815846752,
+      "stress_cases": 257,
+      "feasible_stress_cases": 14,
+      "repaired": 4,
+      "note": "Same-state audit-off screening slower than exhaustive despite lower MAC proxy; no runtime superiority claim. Joint repair handles 4 feasible cap-saturation cases. Independent timing repeats and scale study deferred.",
+      "directory": "structural_screening"
+    },
+    {
+      "id": "E12",
+      "status": "seed42_coverage_complete_development_only",
+      "note": "Fixed width search includes failed cells and follow-up learning rate grid; 6/13 feasible. L0 and BAL diagnostics all infeasible. No official reproduction claim. Independent confirmatory evaluation and fair tuning remain open.",
+      "completed": 21,
+      "new_updates": 168000,
+      "fixed_cells": 13,
+      "l0_cells": 6,
+      "bal_cells": 2,
+      "selected_fixed": "fixed_24_lr.003",
+      "directory": "competitive_baselines"
+    },
+    {
+      "id": "Tss",
+      "status": "completed_mixed_evidence",
+      "complete": 48,
+      "planned": 48,
+      "source_pin": "bcf6a951195992797ab71d7e2782b9c81b3a761f",
+      "pilot": 8,
+      "development_8000": 16,
+      "development_32000": 4,
+      "confirmation_32000": 20,
+      "primary_success": "0/10",
+      "strict_test_matches_at_015": "6/10",
+      "strict_matches_less_connections": "6/6",
+      "summary": "experiments/tss/extension/confirmation_32000_summary.json",
+      "artifact_manifest": "experiments/tss/extension/artifact_manifest.json",
+      "run_ids": [
+        46922804068,
+        46926616745
+      ],
+      "directory": "awn_comparison"
+    },
+    {
+      "id": "Ts",
+      "status": "completed_mixed_evidence",
+      "recorded": 550,
+      "includes_original_70": true,
+      "directory": "complexity_characterization"
+    },
+    {
+      "id": "G1",
+      "status": "completed_development_narrow_followup_failed",
+      "complete": 92,
+      "directory": "generalization"
+    },
+    {
+      "id": "Inference",
+      "status": "completed_mixed_evidence",
+      "training_trajectories": 10,
+      "paired_blocks": 5,
+      "run_id": 46933401126,
+      "directory": "inference"
+    }
+  ],
+  "directories": {
+    "Predictive sufficiency": "predictive_sufficiency",
+    "Finite-budget feasibility": "optimization_budget",
+    "Structural search and auxiliary learning": "component_ablation",
+    "Predictive controller": "predictive_controller",
+    "Fixed Bayesian pilot": "fixed_bayesian_pilot",
+    "Fixed Bayesian frontier": "fixed_bayesian_comparison",
+    "Generalization": "generalization",
+    "AWN-style diagnostic": "awn_diagnostic",
+    "Penalized objective": "regularization_comparison",
+    "Independent held-out evaluation": "independent_heldout",
+    "Allocation and screening": "structural_screening",
+    "Competitive baselines": "competitive_baselines",
+    "Functional complexity": "complexity_characterization/functional_complexity",
+    "Uncertainty distribution": "complexity_characterization/uncertainty_distribution",
+    "Evidence content": "complexity_characterization/evidence_content",
+    "Sequential adaptation": "complexity_characterization/sequential_adaptation",
+    "Direct AWN comparison": "awn_comparison",
+    "Inference efficiency": "inference",
+    "Scientific limitations": "limitations",
+    "Numerical validation": "validation"
+  },
+  "limitations": "Historical revision identifiers are provenance. Distributed source is the supported implementation plus reference dependencies; historical raw artifacts and older model versions are not necessarily available."
+}

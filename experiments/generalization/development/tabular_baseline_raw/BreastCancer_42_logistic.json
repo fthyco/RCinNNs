@@ -1,0 +1,49 @@
+{
+  "task": "BreastCancer",
+  "seed": 42,
+  "method": "LogisticRegression",
+  "steps": null,
+  "hashes": {
+    "train_sha256": "711ad27e143446fdc94ece15bb115621f9d63503658760426bed98a2fe19a917",
+    "validation_sha256": "4750279acb32267bcdefdb5f9c3af6dab86f4a96858f5e9c0de087b28fcb569e",
+    "evaluation_sha256": "c554a2347f03b9d507d4ee4b8c7b15faf942dcc87ef558dde294fad81a6d22b8"
+  },
+  "input_dim": 30,
+  "counts": [
+    409,
+    46
+  ],
+  "validation": {
+    "nll": 0.2243377358043986,
+    "accuracy": 0.9347826086956522,
+    "conditional_nll": 0.2243377358043986,
+    "brier": 0.05100510376635723,
+    "ece10": 0.04163594162423899,
+    "balanced_accuracy": 0.9239350912778905,
+    "auroc": 0.9695740365111563,
+    "average_precision": 0.9654468109082714,
+    "sensitivity": 0.8823529411764706,
+    "specificity": 0.9655172413793104,
+    "n": 46,
+    "positives": 17
+  },
+  "train": {
+    "nll": 0.04000324128499164,
+    "accuracy": 0.9877750611246944,
+    "conditional_nll": 0.04000324128499164,
+    "brier": 0.01003322919807194,
+    "ece10": 0.01620179680104148,
+    "balanced_accuracy": 0.9849749795751634,
+    "auroc": 0.9994127859477124,
+    "average_precision": 0.9990657109875514,
+    "sensitivity": 0.9738562091503268,
+    "specificity": 0.99609375,
+    "n": 409,
+    "positives": 153
+  },
+  "connections": 30,
+  "biases": 1,
+  "iterations": 17,
+  "cpu": 0.014144765999999809,
+  "C": 1.0
+}

@@ -1,0 +1,40 @@
+{
+  "diva": [
+    {
+      "step": 400,
+      "nll": 0.6872314805008422,
+      "widths": [
+        7,
+        7,
+        7
+      ],
+      "connections": 119
+    }
+  ],
+  "awn": [
+    {
+      "step": 400,
+      "nll": 0.6780575795734219,
+      "widths": [
+        287,
+        229,
+        269
+      ],
+      "connections": 128436
+    }
+  ],
+  "decisions": [
+    {
+      "target": 0.15,
+      "validation_matched": false
+    },
+    {
+      "target": 0.3,
+      "validation_matched": false
+    },
+    {
+      "target": 0.5,
+      "validation_matched": false
+    }
+  ]
+}

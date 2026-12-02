@@ -1,0 +1,374 @@
+{
+  "phase": "P4",
+  "status": "partial_seed42_batch_complete",
+  "source_commit": "8df9abfd24418e738287977438cbea203e71636a",
+  "protocol_commit": "20cc7e3713f1ee517fe0eda822e6413a6a4edcf9",
+  "planned": 30,
+  "completed": 6,
+  "unstarted": 24,
+  "failed": 0,
+  "completed_updates": 48000,
+  "test_scored": false,
+  "risk_checks": 48114,
+  "risk_violations": 0,
+  "rank_matches": 228,
+  "paired_data_fingerprints": {
+    "train_sha256": "aa16e2cc6616a1d5c07c53621e8d1c2ed8b089cfc485fa8c0ae6516dd0c66c06",
+    "validation_sha256": "1f1caf3a322114f3125fd8596efd1f142e070b81c08c46aabbc17e448771ebd7",
+    "evaluation_sha256": "3a3502d4b7dfbf749aa15a8d17906c91618b889e0efdb12a93d44285961d0545"
+  },
+  "rows": [
+    {
+      "epsilon": 0.05,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": false,
+      "train_conditional_nll": 0.13173006306996274,
+      "val_nll": 0.1363652470872477,
+      "val_accuracy": 0.92625,
+      "structural_kl": 15.423087900371074,
+      "weight_kl": 2859.4083596399237,
+      "total_kl": 2874.831447540295,
+      "expected_connections": 1359.36295960407,
+      "physical_connections": 1943,
+      "widths": [
+        43,
+        24,
+        33
+      ],
+      "dual": 100.00000000000004,
+      "dual_saturated_checkpoints": 20,
+      "total_forward_proxy": 7428171392,
+      "backward_proxy": 3369356544,
+      "peak_rss_kib": 631184,
+      "max_risk": 0.002971059559028544,
+      "accepted": 6,
+      "raw_sha256": "3226fbb6f20a7bf40d04dbbf763963bcae0bdab845d5fab42d8dfb5ac95e4545",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.05,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": false,
+      "train_conditional_nll": 0.1367002588710055,
+      "val_nll": 0.14634150545323338,
+      "val_accuracy": 0.915,
+      "structural_kl": 16.556859244969704,
+      "weight_kl": 3368.010303769545,
+      "total_kl": 3384.567163014515,
+      "expected_connections": 2073.458257545913,
+      "physical_connections": 2607,
+      "widths": [
+        57,
+        29,
+        28
+      ],
+      "dual": 100.00000000000004,
+      "dual_saturated_checkpoints": 20,
+      "total_forward_proxy": 6535862400,
+      "backward_proxy": 2897271552,
+      "peak_rss_kib": 677004,
+      "max_risk": 0.0038485976214661655,
+      "accepted": 6,
+      "raw_sha256": "0c4ef3fbb721a377acdeb9633ad4bc3cc4ba08a33f45da91d66bea18cfd68d6f",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.1,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": true,
+      "train_conditional_nll": 0.10172540398175561,
+      "val_nll": 0.10439438528946786,
+      "val_accuracy": 0.955,
+      "structural_kl": 12.259985036687581,
+      "weight_kl": 1354.3955877388237,
+      "total_kl": 1366.6555727755112,
+      "expected_connections": 480.2716159240262,
+      "physical_connections": 541,
+      "widths": [
+        16,
+        14,
+        19
+      ],
+      "dual": 1,
+      "dual_saturated_checkpoints": 10,
+      "total_forward_proxy": 2815188608,
+      "backward_proxy": 1182820480,
+      "peak_rss_kib": 602292,
+      "max_risk": 0.004646207705356842,
+      "accepted": 4,
+      "raw_sha256": "055f1c6a657c9641a856866b3facac4038cdaf319654681b6ee3a0f04934ce06",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0,
+      "P3_parity": true
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.15,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": true,
+      "train_conditional_nll": 0.15264428730164914,
+      "val_nll": 0.15169776948935598,
+      "val_accuracy": 0.91125,
+      "structural_kl": 12.555280709867382,
+      "weight_kl": 1098.269701386656,
+      "total_kl": 1110.8249820965234,
+      "expected_connections": 483.259150168889,
+      "physical_connections": 535,
+      "widths": [
+        13,
+        17,
+        16
+      ],
+      "dual": 1,
+      "dual_saturated_checkpoints": 10,
+      "total_forward_proxy": 3544042496,
+      "backward_proxy": 1296360960,
+      "peak_rss_kib": 640756,
+      "max_risk": 0.006097303666377618,
+      "accepted": 5,
+      "raw_sha256": "d3a4073cb9d808c06add865eea45f0d5338846e1937cdbbb5a5564f7aacbc92f",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.3,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": true,
+      "train_conditional_nll": 0.23045923832066453,
+      "val_nll": 0.23174183330239428,
+      "val_accuracy": 0.86625,
+      "structural_kl": 12.769924431345876,
+      "weight_kl": 940.0987178604328,
+      "total_kl": 952.8686422917787,
+      "expected_connections": 343.50721584791546,
+      "physical_connections": 385,
+      "widths": [
+        13,
+        11,
+        18
+      ],
+      "dual": 1,
+      "dual_saturated_checkpoints": 8,
+      "total_forward_proxy": 3563227520,
+      "backward_proxy": 1454864000,
+      "peak_rss_kib": 645700,
+      "max_risk": 0.009180574623775861,
+      "accepted": 6,
+      "raw_sha256": "d80613dccc47a1b7fd3f0fe14c4bdf3d37eb9036001b0593c929ea84954a19ee",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0
+    },
+    {
+      "epsilon": 0.3,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.3,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.3,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.3,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.5,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "feasible": true,
+      "train_conditional_nll": 0.3569008310246847,
+      "val_nll": 0.35599059255782334,
+      "val_accuracy": 0.78125,
+      "structural_kl": 10.410770181283935,
+      "weight_kl": 653.5830757958765,
+      "total_kl": 663.9938459771605,
+      "expected_connections": 248.10595060615108,
+      "physical_connections": 292,
+      "widths": [
+        17,
+        10,
+        8
+      ],
+      "dual": 1,
+      "dual_saturated_checkpoints": 5,
+      "total_forward_proxy": 1697222144,
+      "backward_proxy": 640486912,
+      "peak_rss_kib": 570124,
+      "max_risk": 0.0070736928155192835,
+      "accepted": 2,
+      "raw_sha256": "b4810bb62de62437e3a9268aff395e62d037eb119ecdfa3ab276571d187baaa5",
+      "risk_checks": 8019,
+      "risk_violations": 0,
+      "repair_events": 0,
+      "rank_count": 38,
+      "max_regret": 0
+    },
+    {
+      "epsilon": 0.5,
+      "seed": 123,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.5,
+      "seed": 456,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.5,
+      "seed": 789,
+      "status": "unstarted",
+      "steps_planned": 8000
+    },
+    {
+      "epsilon": 0.5,
+      "seed": 1000,
+      "status": "unstarted",
+      "steps_planned": 8000
+    }
+  ],
+  "raw_package": "ICML_P4_frontier_seed42.zip (conversation artifact; exact launcher, full JSON, CSV, logs)",
+  "full_summary_sha256": "1fb3b975ec358afd849f23635e006c59019f7724fbfce722ee4c2b5d9c6c7b30",
+  "limits": [
+    "one seed, development validation only",
+    "128-draw empirical train feasibility, no independent high-MC evaluation",
+    "concurrent resource measurements, not controlled timing",
+    "24 cells unstarted; no statistics across seeds",
+    "no new algorithm changes or test scores"
+  ]
+}

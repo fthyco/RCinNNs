@@ -1,0 +1,52 @@
+{
+  "model": "G9.4 + P2.1 + P3",
+  "seed": 42,
+  "steps_each": 8000,
+  "epsilon": 0.15,
+  "source_tree": "8cfcbca9dc6eff0f93ac2911de6a2172bdb1dfd5",
+  "python": "3.13.5",
+  "stable_vs_original_exact_fields": {
+    "trace": true,
+    "train": true,
+    "state_hash": true,
+    "optimizer_hash": true,
+    "archive_hash": true,
+    "hashes": true,
+    "work": true,
+    "proposal_work": true,
+    "constraint_trace": true,
+    "mc_counters": true
+  },
+  "stable_raw_sha256": "f7d8775dc7b3c5510ef9190c8a6b3714d475bad1771c025ce55220baba46f6fb",
+  "original_raw_sha256": "a74c5a78b27f3b5672c76da71c2a493c92f1d5ee03e65dc96bc01b76b6b34749",
+  "train_conditional_nll": 0.10172540398486496,
+  "validation": {
+    "nll": 0.10439438528893046,
+    "accuracy": 0.955,
+    "conditional_nll": 0.10526356902700192,
+    "brier": 0.03409065509378691,
+    "ece10": 0.02326718885631213,
+    "balanced_accuracy": 0.9550000000000001
+  },
+  "widths": [
+    16,
+    14,
+    19
+  ],
+  "expected_connections": 480.27161592610935,
+  "physical_connections": 541,
+  "total_kl": 1366.6555727756263,
+  "forward_proxy": 2815188608,
+  "boundary_checks": 8019,
+  "boundary_violations": 0,
+  "max_risk": 0.00464620770516877,
+  "rank_matches": 38,
+  "historical_bitwise_exact_fields": 4,
+  "historical_bitwise_total_fields": 10,
+  "historical_numeric_tolerance": 1e-7,
+  "historical_trace_max_absolute_float_difference": 7.075163921399508e-8,
+  "historical_conditional_train_nll_absolute_difference": 3.1093461139164447e-12,
+  "test_scored": false,
+  "evidence_package": "DIVA_stable_validation.zip",
+  "evidence_package_sha256": "ac391da3a1af595050f707d9408461b0806fa13fbb9532fe644cb0648d21d44b"
+}

@@ -1,0 +1,65 @@
+{
+  "status": "Indexed external GitHub Actions artifacts; ZIP bytes are not included in this checkout. Availability checked on 2026-12-02; expiry may change.",
+  "runs": [
+    {
+      "run_id": 46933401126,
+      "run_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126",
+      "artifacts": [
+        {
+          "id": 15637111040,
+          "name": "inference-2",
+          "size_bytes": 127447,
+          "sha256": "sha256:0d99b6ee040b7c91edc69628fdcf75c054d7a94d52680ff20b4ccd00fa54e3a1",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15637111040"
+        },
+        {
+          "id": 15636301262,
+          "name": "inference-3",
+          "size_bytes": 119526,
+          "sha256": "sha256:729ec529b270d4f241c33e766b98e819738dd7fe4d5522aed8bdbbb5223daddd",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15636301262"
+        },
+        {
+          "id": 15636257574,
+          "name": "inference-4",
+          "size_bytes": 125784,
+          "sha256": "sha256:a3f61ed4afb62a1cb18cfa2c9d14dfd9d8ff0c38e8ec7f9ee5ce55eda59fe9e2",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15636257574"
+        },
+        {
+          "id": 15636057832,
+          "name": "inference-5",
+          "size_bytes": 126249,
+          "sha256": "sha256:8d48843cc9afbd442da472fdbcff189161d3ba8b2cada72d401e769b14904553",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15636057832"
+        },
+        {
+          "id": 15635231615,
+          "name": "inference-1",
+          "size_bytes": 128733,
+          "sha256": "sha256:94cd3030fa2a57c3d5673d9643921e743f33ba00c5058a0540ab08b0dcc3fb1f",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15635231615"
+        },
+        {
+          "id": 15635196024,
+          "name": "smoke",
+          "size_bytes": 4317,
+          "sha256": "sha256:7477f41915a1db6d08bb0688e37b5fc9414b0b0432e5764d1912ed6c39f70657",
+          "expired": false,
+          "expires_at": "2027-03-02T17:28:00Z",
+          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46933401126/artifacts/15635196024"
+        }
+      ]
+    }
+  ]
+}

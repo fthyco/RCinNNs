@@ -1,0 +1,106 @@
+{
+  "status": "diagnostic_complete_official_blocked",
+  "stable_commit": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "protocol_commit": "db0749ec1b88771de5447a0551d4070f58dfa562",
+  "upstream": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+  "rows": [
+    {
+      "mode": "constraint",
+      "scale": 1,
+      "train_nll": 0.30705889447307816,
+      "val_nll": 0.3108279902511391,
+      "accuracy": 0.80625,
+      "widths": [
+        118,
+        85,
+        15
+      ],
+      "physical_connections": 11571,
+      "forward_proxy": 12398920864,
+      "feasible": false,
+      "wall": 25.066666491999968,
+      "raw_sha256": "db75f2b37df26eeff42d0915e276e29a821e8a3335a14b0dd2913cc37b6e3ba3"
+    },
+    {
+      "mode": "constraint",
+      "scale": 100,
+      "train_nll": 0.08591978205903715,
+      "val_nll": 0.08584353951475043,
+      "accuracy": 0.9975,
+      "widths": [
+        189,
+        99,
+        47
+      ],
+      "physical_connections": 23836,
+      "forward_proxy": 15906614144,
+      "feasible": true,
+      "wall": 28.48656103400026,
+      "raw_sha256": "2e65c3a71a64dc1d68c73a8af76e75f66396ea23423361e835a63e2e29a8202a"
+    },
+    {
+      "mode": "penalty",
+      "scale": 1,
+      "train_nll": 0.6932587400066491,
+      "val_nll": 0.6932587423406998,
+      "accuracy": 0.5,
+      "widths": [
+        214,
+        187,
+        216
+      ],
+      "physical_connections": 81270,
+      "forward_proxy": 13609105760,
+      "feasible": false,
+      "wall": 22.562378243999774,
+      "raw_sha256": "23db73c66cef2badbb98fe06af1da278e3733306e7082c071e2d4a33feb5789c"
+    },
+    {
+      "mode": "penalty",
+      "scale": 100,
+      "train_nll": 0.08847213372701655,
+      "val_nll": 0.09339141387318073,
+      "accuracy": 0.98875,
+      "widths": [
+        188,
+        129,
+        47
+      ],
+      "physical_connections": 30785,
+      "forward_proxy": 16591361856,
+      "feasible": true,
+      "wall": 28.639387545999853,
+      "raw_sha256": "e1a3edbe8f212fd8b3d54c49878266ebaf177348eba538f0bcee1ca548f01435"
+    }
+  ],
+  "reference": {
+    "train_nll": 0.10172540398175561,
+    "val_nll": 0.10439438528946786,
+    "accuracy": 0.955,
+    "widths": [
+      16,
+      14,
+      19
+    ],
+    "physical_connections": 541,
+    "expected_connections": 480.2716159240262,
+    "forward_proxy": 2815188608,
+    "sha256": "055f1c6a657c9641a856866b3facac4038cdaf319654681b6ee3a0f04934ce06"
+  },
+  "source_sha256": "95cbb0f601f1d4bda1a6a0c056dfb44cb2f2d3ca3836466ab3e6cf9c5eb5b064",
+  "data_hashes": {
+    "train_sha256": "aa16e2cc6616a1d5c07c53621e8d1c2ed8b089cfc485fa8c0ae6516dd0c66c06",
+    "validation_sha256": "1f1caf3a322114f3125fd8596efd1f142e070b81c08c46aabbc17e448771ebd7",
+    "evaluation_sha256": "3a3502d4b7dfbf749aa15a8d17906c91618b889e0efdb12a93d44285961d0545"
+  },
+  "new_updates": 32000,
+  "archive": "DIVA_E08_diagnostic_seed42.zip",
+  "archive_sha256": "ae60d6d0c4d6da5ae6641b34ded8c896476d9a75046707e331848f6a473e0e7a",
+  "limitations": [
+    "Independent AWN-inspired diagnostic, not official AWN execution or reproduction.",
+    "One historical development split; no test evaluation.",
+    "Point CE vs posterior conditional NLL; equal updates not equal compute.",
+    "Three layers, batch32 and N=7200 depart from published AWN grid; no tuned comparison.",
+    "Work proxies exclude overhead and backward."
+  ]
+}

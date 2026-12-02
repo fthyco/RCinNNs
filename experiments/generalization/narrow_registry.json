@@ -1,0 +1,395 @@
+{
+  "protocol": "G1-narrow-v1",
+  "stable_pin": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "seed": 123,
+  "split": 20261202,
+  "steps": 8000,
+  "test_scored": false,
+  "reason": "All best observed feasible fixed KL arms were at lower boundary width 8; extend to smaller symmetric widths before selecting comparators.",
+  "cells": [
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 1,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 2,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 4,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 6,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 1,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 2,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 4,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 6,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 1,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 2,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 4,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "BreastCancer",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 6,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 1,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 2,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 4,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 6,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 1,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 2,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 4,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 6,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 1,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 2,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 4,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "WineCultivarBinary",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 6,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 1,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 2,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 4,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 6,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 1,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 2,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 4,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 6,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 1,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 2,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 4,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Digits9Rare",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 6,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 1,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 2,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 4,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.15,
+      "width": 6,
+      "group": "bayes_015",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 1,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 2,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 4,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.3,
+      "width": 6,
+      "group": "bayes_03",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 1,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 2,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 4,
+      "group": "bayes_05",
+      "status": "planned"
+    },
+    {
+      "task": "Spambase",
+      "method": "bayes",
+      "epsilon": 0.5,
+      "width": 6,
+      "group": "bayes_05",
+      "status": "planned"
+    }
+  ]
+}

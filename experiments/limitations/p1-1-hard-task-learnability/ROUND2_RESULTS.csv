@@ -1,0 +1,3 @@
+run,steps,seed,train_nll,population_nll,status
+det_m16_w64_s123,8000,123,0.6702957098312506,0.6719544957454037,predictively_infeasible
+det_m8_w64_s123,8000,123,0.5021041014625501,0.5017051950002975,predictively_infeasible

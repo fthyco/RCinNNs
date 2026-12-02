@@ -1,0 +1,2 @@
+# Registered variance pilot completed
+Three independent data realizations, one model seed42, paired representative/redundant, all six jointly feasible. KL pairs 83.20/76.58,83.26/83.00,74.46/84.27. Mean paired log ratio .012550847, SD .104243229. Effect direction varies. Development variance only, not statistical confirmation. Exclude pilot data from fresh confirmation. Full confirmation remains gated by reference coverage and justified frozen endpoints, margins and sample size.

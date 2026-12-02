@@ -1,0 +1,23 @@
+{
+  "family": "oscillatory",
+  "m": 1,
+  "n": 2048,
+  "noise": 0.1,
+  "hetero": false,
+  "teacher_depth": 1,
+  "teacher_id": 0,
+  "seed": 456,
+  "data_seed": 804000001,
+  "eval_seed": 904000001,
+  "initial": "2",
+  "posterior": "reference",
+  "scale": null,
+  "epsilon": 0.4638514891906703,
+  "steps": 8000,
+  "mc": 256,
+  "teacher_nested": false,
+  "profile": "native",
+  "entropy_target": 0.15,
+  "policy": "estimated",
+  "kappa": 0.15
+}

@@ -1,0 +1,61 @@
+{
+  "stable_commit": "400d5f29f4e9c166652999b56f8bf43b1bff2828",
+  "experiment_commit": "6bf0f643c7559342599019a799993627ad14e1b2",
+  "seed": 42,
+  "steps": 8000,
+  "epsilon": 0.15,
+  "fields": {
+    "trace": {
+      "stable": "8cea5de925c46fd8b3a76a313b380e705b2741c0b764252dfb0a277178762086",
+      "experiment": "8cea5de925c46fd8b3a76a313b380e705b2741c0b764252dfb0a277178762086",
+      "historical": "6dc6b713d1492f9157d8c3094a0386375ab30da861951aa10de7ca9cf4d03a3c"
+    },
+    "train": {
+      "stable": "68d08abd979def9dc1a9bd926e52154648867bf4dc1633b036337e5bfe9ab4b3",
+      "experiment": "68d08abd979def9dc1a9bd926e52154648867bf4dc1633b036337e5bfe9ab4b3",
+      "historical": "ce0deab14773f4d7290934a359b1b862cc3145e67d5fffa02b11c6cf87f10232"
+    },
+    "state_hash": {
+      "stable": "73dbfbaa77634da0a0691744ae0cad675e8eab93456cacb68fc4cbc9dba1f176",
+      "experiment": "73dbfbaa77634da0a0691744ae0cad675e8eab93456cacb68fc4cbc9dba1f176",
+      "historical": "8bc1bfda5979625824cfaeefc4e78218e275c16b16e492b6796a5990d63e0057"
+    },
+    "optimizer_hash": {
+      "stable": "e59c3c156eb57eace3100fe2e7623b12e8b7d0168267f3d727e06e38373f1c64",
+      "experiment": "e59c3c156eb57eace3100fe2e7623b12e8b7d0168267f3d727e06e38373f1c64",
+      "historical": "2b692feb54c76342bd2d002e07cae6d3af08627c313088ee7ad20b4cc30b1823"
+    },
+    "archive_hash": {
+      "stable": "4211a6bcd3453542a9ef20eb89e8ecf0aac5b42830fa128a53778bc2bf7e45d1",
+      "experiment": "4211a6bcd3453542a9ef20eb89e8ecf0aac5b42830fa128a53778bc2bf7e45d1",
+      "historical": "f0267a55c6595d781b1f9604a39dcbf714c028af1e3c666325ea29fbc81b7342"
+    },
+    "hashes": {
+      "stable": "808c7c47479636c492cf45ed905dd074a539e027c84dbb637b8da90248491c63",
+      "experiment": "808c7c47479636c492cf45ed905dd074a539e027c84dbb637b8da90248491c63",
+      "historical": "808c7c47479636c492cf45ed905dd074a539e027c84dbb637b8da90248491c63"
+    },
+    "work": {
+      "stable": "fa4d153c9e3b63a386a3152504a7fcd5be60a539339d6119f0f3bf2f73886ac4",
+      "experiment": "fa4d153c9e3b63a386a3152504a7fcd5be60a539339d6119f0f3bf2f73886ac4",
+      "historical": "fa4d153c9e3b63a386a3152504a7fcd5be60a539339d6119f0f3bf2f73886ac4"
+    },
+    "proposal_work": {
+      "stable": "c52aea38d0a8e8f8fb4835d5a6830b7eeb0cb910beef1f595f6fed1819e176cf",
+      "experiment": "c52aea38d0a8e8f8fb4835d5a6830b7eeb0cb910beef1f595f6fed1819e176cf",
+      "historical": "c52aea38d0a8e8f8fb4835d5a6830b7eeb0cb910beef1f595f6fed1819e176cf"
+    },
+    "constraint_trace": {
+      "stable": "402d2d6cf5af0ca0a9becc95517c5a195bd72ddd8985b558db63780e9afc44e0",
+      "experiment": "402d2d6cf5af0ca0a9becc95517c5a195bd72ddd8985b558db63780e9afc44e0",
+      "historical": "a67ffd8d09bbed2b32b44e658c6f617741c4ec7a0a281d92425bd09f2cd02776"
+    },
+    "mc_counters": {
+      "stable": "3dd4249912fcca7c5663254a57982dfa1760b62b317e8e9d8407ffa7c5f631c6",
+      "experiment": "3dd4249912fcca7c5663254a57982dfa1760b62b317e8e9d8407ffa7c5f631c6",
+      "historical": "3dd4249912fcca7c5663254a57982dfa1760b62b317e8e9d8407ffa7c5f631c6"
+    }
+  },
+  "exact_matches": 10,
+  "mismatches": []
+}

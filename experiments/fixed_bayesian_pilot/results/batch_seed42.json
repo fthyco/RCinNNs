@@ -1,0 +1,117 @@
+{
+  "phase": "P5c.1",
+  "protocol_commit": "a358361d235c5a188d570dba3bfc5470c8be8e3f",
+  "planned": 25,
+  "completed": 5,
+  "unstarted": 20,
+  "completed_updates": 40000,
+  "rows": [
+    {
+      "width": 8,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "train_nll": 0.6931484605696495,
+      "val_nll": 0.6931478071734801,
+      "val_accuracy": 0.5,
+      "total_kl": 256.23466880724163,
+      "connections": 152,
+      "forward_proxy": 311296000,
+      "dual": 100.00000000000004,
+      "feasible": false,
+      "raw_sha256": "1544bb54b0213aeeb3da0a39ae1d0037dfa0e2b49419f54074f8389af3203993"
+    },
+    {
+      "width": 16,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "train_nll": 0.6931484443857745,
+      "val_nll": 0.6931478386642673,
+      "val_accuracy": 0.5,
+      "total_kl": 323.14004435998294,
+      "connections": 560,
+      "forward_proxy": 1146880000,
+      "dual": 100.00000000000004,
+      "feasible": false,
+      "raw_sha256": "bf652af205da31f303ae44998dfaaecf7fb8581f34e000db68d0808655e7f9f2"
+    },
+    {
+      "width": 24,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "train_nll": 0.6931484505110267,
+      "val_nll": 0.693147821319911,
+      "val_accuracy": 0.5,
+      "total_kl": 526.0442953555629,
+      "connections": 1224,
+      "forward_proxy": 2506752000,
+      "dual": 100.00000000000004,
+      "feasible": false,
+      "raw_sha256": "8e7575ded55289fdda84b1f28b27aee1102630d0946f7456b3d5fa03dca6d842"
+    },
+    {
+      "width": 32,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "train_nll": 0.6931485244121552,
+      "val_nll": 0.6931478985008184,
+      "val_accuracy": 0.5,
+      "total_kl": 830.0023825139662,
+      "connections": 2144,
+      "forward_proxy": 4390912000,
+      "dual": 100.00000000000004,
+      "feasible": false,
+      "raw_sha256": "749fc368fbaa281e8bd8f3884b48b512a8fe7c68b13e8fd5419f2804ac525eff"
+    },
+    {
+      "width": 48,
+      "seed": 42,
+      "status": "completed",
+      "steps": 8000,
+      "train_nll": 0.6932267510279922,
+      "val_nll": 0.6931532697461827,
+      "val_accuracy": 0.5,
+      "total_kl": 1212.5512335923172,
+      "connections": 4752,
+      "forward_proxy": 9732096000,
+      "dual": 100.00000000000004,
+      "feasible": false,
+      "raw_sha256": "35a4ad966a0647a0b2f93530f55d0323e740ca270c83c0fe022cb11bf6c49a20"
+    }
+  ],
+  "reference_sha256": "901085bc8ad855e3fa3a1ed87adb1d8e7407ce237dcb2bb10bfa0377bb2e0787",
+  "data_hashes_match": true,
+  "baseline_batch_hashes_match": true,
+  "test_scored": false,
+  "package": "ICML_P5c_fixed_seed42.zip",
+  "package_sha256": "f534025f487117c9b801b0020cb338744773f2ac356141d798c5b92053563a8e",
+  "official_awn": {
+    "commit": "8f9b23648678990dda9c46d2845d06d14c8431e1",
+    "executed": false,
+    "blockers": [
+      "Container DNS fails for GitHub",
+      "mlwiz and torch_geometric absent"
+    ],
+    "official_spiralhard_config": {
+      "hidden_layers": 1,
+      "batch_size": 128,
+      "epochs": 5000
+    },
+    "official_multilayer_config": {
+      "hidden_layers": [
+        2,
+        4
+      ],
+      "batch_size": 128,
+      "epochs": 10000
+    }
+  },
+  "limits": [
+    "Same optimizer settings are not independently tuned for fixed model; all five fixed variants fail, so cannot compare at equal performance.",
+    "Four initial wrapper exit statuses unavailable after tool timeout; full JSONs and DONE logs verified.",
+    "No AWN execution, no held-out evaluation, no superiority claim."
+  ]
+}

@@ -1,0 +1,37 @@
+"""P21.D sequential evidence acquisition, stable kernel and explicitly isolated schedule.
+2000 steps per stage, one planned 8000-step horizon. Retain vs restart, original prior.
+"""
+import sys,inspect,hashlib,copy,json,shutil
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'representational_complexity'))
+import corrective as c
+from quality import validate_pin
+import torch
+from diva.data import dataset_fingerprint
+STAGES=(128,512,2048,8192)
+
+def main():
+    p=c.parser();p.add_argument('--sequential-arm',choices=['retain','restart'],required=True);a=p.parse_args();validate_pin();assert a.n==8192 and a.steps==8000 and a.scale in (None,2048) and a.initial=='2'
+    original_make=c.make;dataset=original_make(a);full=dataset[0];stage_data={}
+    for n in STAGES:
+        b=copy.copy(a);b.n=n;d=original_make(b)[0];assert all(torch.equal(v,z[:n]) for v,z in zip(d[0],full[0]));assert d[3]['validation_sha256']==full[3]['validation_sha256'];stage_data[n]=d
+    def setup(tr,va,hashes):return stage_data[128][0],va,stage_data[128][3]
+    def switch(L):
+        t=L['t'];n=STAGES[(t-1)//2000];tr=stage_data[n][0];x,y=tr;m=L['m'];opt=L['opt'];dual=L['dual'];prev=L['prev'];trial=L['trial'];release=L['release'];front=L['front'];mandatory=L['mandatory_events']
+        if a.sequential_arm=='restart':
+            m=c.c.g.AblationModel(a.seed,2,96);m.ablation=L['variant'];m.mode='scheduled';m.allocation_cap=96;c.c.g.initialize(m,'scheduled');opt=m.optimizer();dual=c.c.g.DualConstraint(target=a.epsilon);m.risk_seed=a.seed;m.risk_step=t;old=m.widths;opt=m.enforce(opt);mandatory+=int(m.widths!=old);prev=None;trial=None;release=None;front=[2]*3
+        return m,opt,dual,tr,x,y,n,stage_data[n][3],prev,trial,release,front,mandatory
+    def stage_record(L):
+        t=L['t']
+        if t%2000:return
+        n=STAGES[(t-1)//2000];m=L['m'];tr=L['tr'];assert len(tr[1])==n;ck=a.out/'checkpoint.pt';target=a.out/f'stage_{t}_checkpoint.pt';shutil.copy2(ck,target)
+        pop,_=c.evaluate(m,full[2],dataset[1],dataset[2],a.mc,a.eval_seed);train,_=c.evaluate(m,tr,tr[1],tr[1],a.mc,a.eval_seed+500000);r=dict(step=t,N=n,scale=n if a.scale is None else a.scale,hashes=stage_data[n][3],train=train,population=pop,joint_kl=float(sum(m.costs()).detach()),risk=m.risk(),widths=m.widths,multiplier=L['dual'].multiplier,work=L['work'],proposal_work=L['pw'],status='completed_feasible' if max(train['conditional_nll'],pop['conditional_nll'])<=a.epsilon else 'predictively_infeasible');c.atomic_json(a.out/f'stage_{t}.json',r)
+    def patch_loop(src):
+        src=c.replace(src,"x,y=tr;n=len(y);m=AblationModel(seed,2,96);", "tr,va,hashes=SEQ_SETUP(tr,va,hashes);x,y=tr;n=len(y);m=AblationModel(seed,2,96);")
+        src=c.replace(src,'  m.risk_step=t\n','  if t>1 and (t-1)%2000==0:\n   m,opt,dual,tr,x,y,n,hashes,prev,trial,release,front,mandatory_events=SEQ_SWITCH(locals())\n  m.risk_step=t\n')
+        return src
+    c.c.g.__dict__.update(SEQ_SETUP=setup,SEQ_SWITCH=switch)
+    src=inspect.getsource(c.run);src=c.replace(src,'src=inspect.getsource(c.g.run);','src=PATCH_LOOP(inspect.getsource(c.g.run));');src=c.replace(src,'return prior_step(m,opt,dual,x,y,scale,seed,t)','return prior_step(m,opt,dual,x,y,n if a.scale is None else scale,seed,t)');src=c.replace(src,'likelihood_scale=scale,effective_scale=dual.multiplier*scale','likelihood_scale=L["n"] if a.scale is None else scale,effective_scale=dual.multiplier*(L["n"] if a.scale is None else scale)');src=c.replace(src,'if t==a.stop_after:raise InterruptedError','STAGE_RECORD(L)\n        if t==a.stop_after:raise InterruptedError');c.__dict__.update(PATCH_LOOP=patch_loop,STAGE_RECORD=stage_record);exec(compile(src,'<sequential evidence diagnostic>','exec'),c.__dict__)
+    c.run(a)
+    stages=[json.loads((a.out/f'stage_{t}.json').read_text()) for t in (2000,4000,6000,8000)];c.atomic_json(a.out/'sequential_summary.json',dict(arm=a.sequential_arm,stages=stages,warning='stage checkpoints describe actual stage fingerprint separately; no cross-stage resume via corrective.restore; restart resets model, optimizer, dual and local allocation trial but retains global step RNG and total work'))
+if __name__=='__main__':main()

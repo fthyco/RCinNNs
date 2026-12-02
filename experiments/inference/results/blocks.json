@@ -1,0 +1,2048 @@
+{
+  "run_id": 46933401126,
+  "records": [
+    {
+      "block": 1,
+      "seed": 8201,
+      "data_seed": 14004001,
+      "steps": 32000,
+      "hashes": {
+        "train_sha256": "e9f184e43614df359da3830e050c01186a5e4cba2ec879b61f7f103279685550",
+        "validation_sha256": "3117420348b3e1d00d29f27731a533b69b447b1740211f2ddf76eaa5aba64a3b",
+        "evaluation_sha256": "f21edaba4ab966d4441e32d2644430e65102a473559fea40f39741c8565ec758"
+      },
+      "cpu": "AMD EPYC 7763 64-Core Processor",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "torch": "2.10.0+cpu",
+      "threads": 1,
+      "smoke": false,
+      "selection": {
+        "terminal": {
+          "rcl": 32000,
+          "awn": 32000
+        },
+        "strict": {
+          "target": 0.15,
+          "validation_matched": true,
+          "diva_step": 26400,
+          "awn_step": 11200
+        }
+      },
+      "results": {
+        "terminal": {
+          "rcl_checkpoint": {
+            "step": 32000,
+            "nll": 0.14958746617006835,
+            "widths": [
+              9,
+              15,
+              24
+            ],
+            "connections": 537,
+            "hidden_connections": 513
+          },
+          "awn_checkpoint": {
+            "step": 32000,
+            "nll": 0.005582144508949956,
+            "widths": [
+              241,
+              143,
+              96
+            ],
+            "connections": 48865,
+            "hidden_connections": 48673
+          },
+          "selected_mc": {
+            "fresh": 1,
+            "cached": 1
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.15054525431748467,
+                "accuracy": 0.9130859375
+              },
+              "cached": {
+                "nll": 0.1518145998130373,
+                "accuracy": 0.9150390625
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.14933861739023924,
+                "accuracy": 0.9150390625
+              },
+              "cached": {
+                "nll": 0.1497855993320924,
+                "accuracy": 0.9150390625
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.14932329623523083,
+                "accuracy": 0.9150390625
+              },
+              "cached": {
+                "nll": 0.15127779763797372,
+                "accuracy": 0.9150390625
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.1493701577394104,
+                "accuracy": 0.9150390625
+              },
+              "cached": {
+                "nll": 0.15038559414922112,
+                "accuracy": 0.9150390625
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.14952479686842773,
+                "accuracy": 0.9150390625
+              },
+              "cached": {
+                "nll": 0.14944762473946366,
+                "accuracy": 0.9150390625
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.14942571834469462,
+                "accuracy": 0.9150390625
+              },
+              "cached": {
+                "nll": 0.1495001982907629,
+                "accuracy": 0.9150390625
+              }
+            }
+          },
+          "test": {
+            "fresh_MC1": {
+              "nll": 0.15478974200738504,
+              "accuracy": 0.913818359375
+            },
+            "fresh_MC256": {
+              "nll": 0.15194182269455672,
+              "accuracy": 0.9151204427083334
+            },
+            "cached_MC1": {
+              "nll": 0.1553690579629704,
+              "accuracy": 0.913818359375
+            },
+            "cached_MC256": {
+              "nll": 0.1518872031690006,
+              "accuracy": 0.915283203125
+            },
+            "AWN": {
+              "nll": 0.00420633459224838,
+              "accuracy": 0.999755859375
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": false,
+            "cached": false
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 189.472,
+                "p95_us": 227.44375,
+                "samples_per_second": 5277.8246917750375
+              },
+              "fresh_MC1": {
+                "median_us": 956.6945000000001,
+                "p95_us": 1050.27055,
+                "samples_per_second": 1045.2657562053507
+              },
+              "fresh_MC256": {
+                "median_us": 9081.185,
+                "p95_us": 9617.26225,
+                "samples_per_second": 110.11778749139017
+              },
+              "cached_MC1": {
+                "median_us": 153.8865,
+                "p95_us": 181.8039,
+                "samples_per_second": 6498.295821920701
+              },
+              "cached_MC256": {
+                "median_us": 1496.243,
+                "p95_us": 1583.8659,
+                "samples_per_second": 668.3406371825967
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 428.4365,
+                "p95_us": 478.07714999999996,
+                "samples_per_second": 298760.72650206037
+              },
+              "fresh_MC1": {
+                "median_us": 1096.244,
+                "p95_us": 1177.8121,
+                "samples_per_second": 116762.32663531112
+              },
+              "fresh_MC256": {
+                "median_us": 13620.999,
+                "p95_us": 14410.37045,
+                "samples_per_second": 9397.254929686142
+              },
+              "cached_MC1": {
+                "median_us": 199.3705,
+                "p95_us": 238.11634999999998,
+                "samples_per_second": 642020.7603431802
+              },
+              "cached_MC256": {
+                "median_us": 5938.13,
+                "p95_us": 6109.9453,
+                "samples_per_second": 21555.607573428
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 962.621,
+              "bytes": 4712
+            },
+            "8": {
+              "build_us": 840.423,
+              "bytes": 37696
+            },
+            "16": {
+              "build_us": 1119.391,
+              "bytes": 75392
+            },
+            "32": {
+              "build_us": 1452.151,
+              "bytes": 150784
+            },
+            "64": {
+              "build_us": 2388.774,
+              "bytes": 301568
+            },
+            "256": {
+              "build_us": 7661.82,
+              "bytes": 1206272
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 9424,
+            "awn": 197424
+          }
+        },
+        "strict": {
+          "rcl_checkpoint": {
+            "step": 26400,
+            "nll": 0.15250951471349578,
+            "widths": [
+              9,
+              16,
+              20
+            ],
+            "connections": 502,
+            "hidden_connections": 482
+          },
+          "awn_checkpoint": {
+            "step": 11200,
+            "nll": 0.15280469418877543,
+            "widths": [
+              268,
+              142,
+              98
+            ],
+            "connections": 52704,
+            "hidden_connections": 52508
+          },
+          "selected_mc": {
+            "fresh": 1,
+            "cached": 8
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.15557750781405635,
+                "accuracy": 0.9104817708333334
+              },
+              "cached": {
+                "nll": 0.15814206294247934,
+                "accuracy": 0.9111328125
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.15353745704029526,
+                "accuracy": 0.9111328125
+              },
+              "cached": {
+                "nll": 0.15198802145382795,
+                "accuracy": 0.9140625
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.15298912859619535,
+                "accuracy": 0.9117838541666666
+              },
+              "cached": {
+                "nll": 0.15275076613058916,
+                "accuracy": 0.9130859375
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.1522890144627173,
+                "accuracy": 0.9130859375
+              },
+              "cached": {
+                "nll": 0.15314627891405475,
+                "accuracy": 0.9130859375
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.15213083162003987,
+                "accuracy": 0.9130859375
+              },
+              "cached": {
+                "nll": 0.15236684592359323,
+                "accuracy": 0.9130859375
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.15199021702214938,
+                "accuracy": 0.9130859375
+              },
+              "cached": {
+                "nll": 0.1520932357876977,
+                "accuracy": 0.9130859375
+              }
+            }
+          },
+          "test": {
+            "fresh_MC1": {
+              "nll": 0.15408114795761577,
+              "accuracy": 0.9144694010416666
+            },
+            "fresh_MC256": {
+              "nll": 0.1514301255264998,
+              "accuracy": 0.916259765625
+            },
+            "cached_MC8": {
+              "nll": 0.1517749428095756,
+              "accuracy": 0.916015625
+            },
+            "cached_MC256": {
+              "nll": 0.15119522224429086,
+              "accuracy": 0.916259765625
+            },
+            "AWN": {
+              "nll": 0.15722421222311442,
+              "accuracy": 0.965087890625
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": true,
+            "cached": true
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 192.1175,
+                "p95_us": 235.85365,
+                "samples_per_second": 5205.147891264461
+              },
+              "fresh_MC1": {
+                "median_us": 966.092,
+                "p95_us": 1082.1216,
+                "samples_per_second": 1035.0981065985434
+              },
+              "fresh_MC256": {
+                "median_us": 8775.001,
+                "p95_us": 9350.492949999998,
+                "samples_per_second": 113.96010097320786
+              },
+              "cached_MC8": {
+                "median_us": 171.9195,
+                "p95_us": 202.0821,
+                "samples_per_second": 5816.675827931095
+              },
+              "cached_MC256": {
+                "median_us": 1447.247,
+                "p95_us": 1527.1824,
+                "samples_per_second": 690.9670567636347
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 452.987,
+                "p95_us": 558.83555,
+                "samples_per_second": 282568.8154406197
+              },
+              "fresh_MC1": {
+                "median_us": 1127.407,
+                "p95_us": 1279.9394,
+                "samples_per_second": 113534.86362954995
+              },
+              "fresh_MC256": {
+                "median_us": 13875.1455,
+                "p95_us": 15286.3558,
+                "samples_per_second": 9225.12848604002
+              },
+              "cached_MC8": {
+                "median_us": 356.333,
+                "p95_us": 522.76905,
+                "samples_per_second": 359214.5549247473
+              },
+              "cached_MC256": {
+                "median_us": 6553.2335,
+                "p95_us": 6938.7074,
+                "samples_per_second": 19532.34231620161
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 978.18,
+              "bytes": 4408
+            },
+            "8": {
+              "build_us": 838.079,
+              "bytes": 35264
+            },
+            "16": {
+              "build_us": 1109.564,
+              "bytes": 70528
+            },
+            "32": {
+              "build_us": 1509.217,
+              "bytes": 141056
+            },
+            "64": {
+              "build_us": 3090.278,
+              "bytes": 282112
+            },
+            "256": {
+              "build_us": 7397.378,
+              "bytes": 1128448
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 8816,
+            "awn": 212892
+          }
+        }
+      },
+      "job_id": 143648536434
+    },
+    {
+      "block": 2,
+      "seed": 8202,
+      "data_seed": 14004002,
+      "steps": 32000,
+      "hashes": {
+        "train_sha256": "e27aa49e61401fbf8063fb8c971cad14e0e7f7a13fa2f7e53d29eddca40c44cf",
+        "validation_sha256": "56376f6a784bb1216ee0f22a30665fe0efb53b25fa593297dfea34c8984560be",
+        "evaluation_sha256": "40135cc719fa93f7e92a0893f18cee04cccb893ec76207da1a9e08efef246584"
+      },
+      "cpu": "AMD EPYC 7763 64-Core Processor",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "torch": "2.10.0+cpu",
+      "threads": 1,
+      "smoke": false,
+      "selection": {
+        "terminal": {
+          "rcl": 32000,
+          "awn": 32000
+        },
+        "strict": {
+          "target": 0.15,
+          "validation_matched": true,
+          "diva_step": 29600,
+          "awn_step": 9600
+        }
+      },
+      "results": {
+        "terminal": {
+          "rcl_checkpoint": {
+            "step": 32000,
+            "nll": 0.1366631570448497,
+            "widths": [
+              27,
+              19,
+              20
+            ],
+            "connections": 967,
+            "hidden_connections": 947
+          },
+          "awn_checkpoint": {
+            "step": 32000,
+            "nll": 0.010776195019427772,
+            "widths": [
+              134,
+              93,
+              99
+            ],
+            "connections": 22135,
+            "hidden_connections": 21937
+          },
+          "selected_mc": {
+            "fresh": 8,
+            "cached": 1
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.1467964848367811,
+                "accuracy": 0.9189453125
+              },
+              "cached": {
+                "nll": 0.14102900636392257,
+                "accuracy": 0.9208984375
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.13780133945627196,
+                "accuracy": 0.9248046875
+              },
+              "cached": {
+                "nll": 0.13505433257977706,
+                "accuracy": 0.92578125
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.13698313527186898,
+                "accuracy": 0.9251302083333334
+              },
+              "cached": {
+                "nll": 0.13488971847225867,
+                "accuracy": 0.9267578125
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.1370257765270029,
+                "accuracy": 0.9251302083333334
+              },
+              "cached": {
+                "nll": 0.1354015423253632,
+                "accuracy": 0.92578125
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.13698188818618232,
+                "accuracy": 0.9248046875
+              },
+              "cached": {
+                "nll": 0.135605601177271,
+                "accuracy": 0.92578125
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.13695194009162795,
+                "accuracy": 0.9248046875
+              },
+              "cached": {
+                "nll": 0.13646313397185,
+                "accuracy": 0.9248046875
+              }
+            }
+          },
+          "test": {
+            "fresh_MC8": {
+              "nll": 0.15662254173130255,
+              "accuracy": 0.9090983072916666
+            },
+            "fresh_MC256": {
+              "nll": 0.15397127616020334,
+              "accuracy": 0.910888671875
+            },
+            "cached_MC1": {
+              "nll": 0.1591979672332472,
+              "accuracy": 0.906494140625
+            },
+            "cached_MC256": {
+              "nll": 0.1528976234017781,
+              "accuracy": 0.9111328125
+            },
+            "AWN": {
+              "nll": 0.00958829850766989,
+              "accuracy": 0.9990234375
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": false
+          },
+          "test_nll_match": {
+            "fresh": false,
+            "cached": false
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 122.9395,
+                "p95_us": 144.28955,
+                "samples_per_second": 8134.0822111689085
+              },
+              "fresh_MC8": {
+                "median_us": 1143.0575,
+                "p95_us": 1179.41965,
+                "samples_per_second": 874.8466284504499
+              },
+              "fresh_MC256": {
+                "median_us": 12443.5905,
+                "p95_us": 12858.55205,
+                "samples_per_second": 80.36265738574409
+              },
+              "cached_MC1": {
+                "median_us": 150.5355,
+                "p95_us": 178.38979999999998,
+                "samples_per_second": 6642.951330417077
+              },
+              "cached_MC256": {
+                "median_us": 1453.6315,
+                "p95_us": 1534.87355,
+                "samples_per_second": 687.9322579346966
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 280.48199999999997,
+                "p95_us": 344.35595,
+                "samples_per_second": 456357.270698298
+              },
+              "fresh_MC8": {
+                "median_us": 1445.666,
+                "p95_us": 1715.11585,
+                "samples_per_second": 88540.50659004223
+              },
+              "fresh_MC256": {
+                "median_us": 20518.0015,
+                "p95_us": 21439.4786,
+                "samples_per_second": 6238.424341668949
+              },
+              "cached_MC1": {
+                "median_us": 203.75400000000002,
+                "p95_us": 239.01935,
+                "samples_per_second": 628208.5259675883
+              },
+              "cached_MC256": {
+                "median_us": 9466.1525,
+                "p95_us": 10151.819749999999,
+                "samples_per_second": 13521.861178551688
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 906.197,
+              "bytes": 8296
+            },
+            "8": {
+              "build_us": 956.871,
+              "bytes": 66368
+            },
+            "16": {
+              "build_us": 1299.419,
+              "bytes": 132736
+            },
+            "32": {
+              "build_us": 1768.191,
+              "bytes": 265472
+            },
+            "64": {
+              "build_us": 3170.421,
+              "bytes": 530944
+            },
+            "256": {
+              "build_us": 11328.827,
+              "bytes": 2123776
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 16592,
+            "awn": 89888
+          }
+        },
+        "strict": {
+          "rcl_checkpoint": {
+            "step": 29600,
+            "nll": 0.14404638454588164,
+            "widths": [
+              31,
+              23,
+              27
+            ],
+            "connections": 1423,
+            "hidden_connections": 1396
+          },
+          "awn_checkpoint": {
+            "step": 9600,
+            "nll": 0.1432465815374556,
+            "widths": [
+              137,
+              84,
+              88
+            ],
+            "connections": 19350,
+            "hidden_connections": 19174
+          },
+          "selected_mc": {
+            "fresh": 1,
+            "cached": 8
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.14939788358380887,
+                "accuracy": 0.9143880208333334
+              },
+              "cached": {
+                "nll": 0.14238100364133066,
+                "accuracy": 0.900390625
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.14614536523365385,
+                "accuracy": 0.9208984375
+              },
+              "cached": {
+                "nll": 0.14408182473899664,
+                "accuracy": 0.921875
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.14556011553428974,
+                "accuracy": 0.9205729166666666
+              },
+              "cached": {
+                "nll": 0.14423161389116768,
+                "accuracy": 0.9208984375
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.14562758129626732,
+                "accuracy": 0.9208984375
+              },
+              "cached": {
+                "nll": 0.14347402507884108,
+                "accuracy": 0.9208984375
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.1456138812867346,
+                "accuracy": 0.9208984375
+              },
+              "cached": {
+                "nll": 0.14357108025286297,
+                "accuracy": 0.9208984375
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.14490017712048056,
+                "accuracy": 0.919921875
+              },
+              "cached": {
+                "nll": 0.14505743834370285,
+                "accuracy": 0.919921875
+              }
+            }
+          },
+          "test": {
+            "fresh_MC1": {
+              "nll": 0.1619424307701672,
+              "accuracy": 0.9044596354166666
+            },
+            "fresh_MC256": {
+              "nll": 0.15805562284243094,
+              "accuracy": 0.9069010416666666
+            },
+            "cached_MC8": {
+              "nll": 0.15898448473291563,
+              "accuracy": 0.9072265625
+            },
+            "cached_MC256": {
+              "nll": 0.15772834217763446,
+              "accuracy": 0.90673828125
+            },
+            "AWN": {
+              "nll": 0.16183198686485323,
+              "accuracy": 0.95849609375
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": true,
+            "cached": true
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 128.61950000000002,
+                "p95_us": 156.2021,
+                "samples_per_second": 7774.87083995817
+              },
+              "fresh_MC1": {
+                "median_us": 913.5775,
+                "p95_us": 981.32445,
+                "samples_per_second": 1094.5978857841835
+              },
+              "fresh_MC256": {
+                "median_us": 16083.534,
+                "p95_us": 16310.2398,
+                "samples_per_second": 62.175390060418316
+              },
+              "cached_MC8": {
+                "median_us": 165.10750000000002,
+                "p95_us": 196.69815,
+                "samples_per_second": 6056.660054812773
+              },
+              "cached_MC256": {
+                "median_us": 1401.517,
+                "p95_us": 1457.1685,
+                "samples_per_second": 713.5125724482828
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 257.35400000000004,
+                "p95_us": 286.46545000000003,
+                "samples_per_second": 497369.3822516844
+              },
+              "fresh_MC1": {
+                "median_us": 1011.97,
+                "p95_us": 1126.9532,
+                "samples_per_second": 126485.96302261924
+              },
+              "fresh_MC256": {
+                "median_us": 26734.05,
+                "p95_us": 27550.911399999997,
+                "samples_per_second": 4787.90157121723
+              },
+              "cached_MC8": {
+                "median_us": 517.548,
+                "p95_us": 545.2886,
+                "samples_per_second": 247320.05533786237
+              },
+              "cached_MC256": {
+                "median_us": 12082.374,
+                "p95_us": 12270.6636,
+                "samples_per_second": 10593.944534410208
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 945.971,
+              "bytes": 12064
+            },
+            "8": {
+              "build_us": 1078.858,
+              "bytes": 96512
+            },
+            "16": {
+              "build_us": 1485.896,
+              "bytes": 193024
+            },
+            "32": {
+              "build_us": 2237.345,
+              "bytes": 386048
+            },
+            "64": {
+              "build_us": 4220.937,
+              "bytes": 772096
+            },
+            "256": {
+              "build_us": 14982.391,
+              "bytes": 3088384
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 24128,
+            "awn": 78680
+          }
+        }
+      },
+      "job_id": 143648536403
+    },
+    {
+      "block": 3,
+      "seed": 8203,
+      "data_seed": 14004003,
+      "steps": 32000,
+      "hashes": {
+        "train_sha256": "3cd1331958c588089c594388472c9441d05abd7e7fe983c48f849ccc01459d96",
+        "validation_sha256": "da62564a21b1c226be0dbfc5c23f0ced7195f2394a30c5e78385464523efcbcf",
+        "evaluation_sha256": "c72e36fee4f194dac4bf4475a4e46b99111114b08e40b30473676d4974faa0ac"
+      },
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "torch": "2.10.0+cpu",
+      "threads": 1,
+      "smoke": false,
+      "selection": {
+        "terminal": {
+          "rcl": 32000,
+          "awn": 32000
+        },
+        "strict": {
+          "target": 0.15,
+          "validation_matched": false
+        }
+      },
+      "results": {
+        "terminal": {
+          "rcl_checkpoint": {
+            "step": 32000,
+            "nll": 0.15745147016366792,
+            "widths": [
+              11,
+              20,
+              20
+            ],
+            "connections": 662,
+            "hidden_connections": 642
+          },
+          "awn_checkpoint": {
+            "step": 32000,
+            "nll": 0.0075980976497560665,
+            "widths": [
+              130,
+              130,
+              111
+            ],
+            "connections": 31812,
+            "hidden_connections": 31590
+          },
+          "selected_mc": {
+            "fresh": 1,
+            "cached": 32
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.15759772894204557,
+                "accuracy": 0.9222005208333334
+              },
+              "cached": {
+                "nll": 0.2289007164351196,
+                "accuracy": 0.8837890625
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.15463496835703644,
+                "accuracy": 0.9274088541666666
+              },
+              "cached": {
+                "nll": 0.17159270746719593,
+                "accuracy": 0.919921875
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.1538112425346587,
+                "accuracy": 0.927734375
+              },
+              "cached": {
+                "nll": 0.16169710169035295,
+                "accuracy": 0.927734375
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.15347903376040906,
+                "accuracy": 0.9280598958333334
+              },
+              "cached": {
+                "nll": 0.15583980861581379,
+                "accuracy": 0.927734375
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.15473343196710457,
+                "accuracy": 0.9280598958333334
+              },
+              "cached": {
+                "nll": 0.15709584040159444,
+                "accuracy": 0.9267578125
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.15559057686767852,
+                "accuracy": 0.9280598958333334
+              },
+              "cached": {
+                "nll": 0.15636156162180817,
+                "accuracy": 0.9287109375
+              }
+            }
+          },
+          "test": {
+            "fresh_MC1": {
+              "nll": 0.25278384184228353,
+              "accuracy": 0.8949381510416666
+            },
+            "fresh_MC256": {
+              "nll": 0.1537025574760374,
+              "accuracy": 0.9264322916666666
+            },
+            "cached_MC32": {
+              "nll": 0.15314779782159893,
+              "accuracy": 0.926513671875
+            },
+            "cached_MC256": {
+              "nll": 0.15338406459861306,
+              "accuracy": 0.92626953125
+            },
+            "AWN": {
+              "nll": 0.012084734132550153,
+              "accuracy": 0.99755859375
+            }
+          },
+          "test_mc_quality": {
+            "fresh": false,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": false,
+            "cached": false
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 83.593,
+                "p95_us": 100.13324999999999,
+                "samples_per_second": 11962.724151543789
+              },
+              "fresh_MC1": {
+                "median_us": 533.23,
+                "p95_us": 565.50395,
+                "samples_per_second": 1875.363351649382
+              },
+              "fresh_MC256": {
+                "median_us": 5933.262500000001,
+                "p95_us": 6161.1843499999995,
+                "samples_per_second": 168.54133792327576
+              },
+              "cached_MC32": {
+                "median_us": 106.9425,
+                "p95_us": 130.99919999999995,
+                "samples_per_second": 9350.819365546906
+              },
+              "cached_MC256": {
+                "median_us": 752.762,
+                "p95_us": 787.8115,
+                "samples_per_second": 1328.441127474554
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 238.671,
+                "p95_us": 272.563,
+                "samples_per_second": 536303.1118150089
+              },
+              "fresh_MC1": {
+                "median_us": 605.7865,
+                "p95_us": 653.66725,
+                "samples_per_second": 211295.56370107288
+              },
+              "fresh_MC256": {
+                "median_us": 10698.908,
+                "p95_us": 10933.1834,
+                "samples_per_second": 11963.837804755402
+              },
+              "cached_MC32": {
+                "median_us": 702.3785,
+                "p95_us": 737.01315,
+                "samples_per_second": 182237.92442393952
+              },
+              "cached_MC256": {
+                "median_us": 5457.989,
+                "p95_us": 5608.79635,
+                "samples_per_second": 23451.861115879863
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 632.41,
+              "bytes": 5736
+            },
+            "8": {
+              "build_us": 544.051,
+              "bytes": 45888
+            },
+            "16": {
+              "build_us": 691.538,
+              "bytes": 91776
+            },
+            "32": {
+              "build_us": 890.85,
+              "bytes": 183552
+            },
+            "64": {
+              "build_us": 1609.357,
+              "bytes": 367104
+            },
+            "256": {
+              "build_us": 5364.861,
+              "bytes": 1468416
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 11472,
+            "awn": 128776
+          }
+        }
+      },
+      "job_id": 143648536397
+    },
+    {
+      "block": 4,
+      "seed": 8204,
+      "data_seed": 14004004,
+      "steps": 32000,
+      "hashes": {
+        "train_sha256": "d8eb49aa886a38698c285f2cc49cb1938181700fc784409c8a87da729e9d1316",
+        "validation_sha256": "60f692e08ea7361aa7e4b239247997ace61f84413430ecf87f20906aaf8aa390",
+        "evaluation_sha256": "44bc19fb81c64eb2aa2766e850bf369489ee1be90e894f19d007f175d47cc504"
+      },
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "torch": "2.10.0+cpu",
+      "threads": 1,
+      "smoke": false,
+      "selection": {
+        "terminal": {
+          "rcl": 32000,
+          "awn": 32000
+        },
+        "strict": {
+          "target": 0.15,
+          "validation_matched": true,
+          "diva_step": 14400,
+          "awn_step": 13200
+        }
+      },
+      "results": {
+        "terminal": {
+          "rcl_checkpoint": {
+            "step": 32000,
+            "nll": 0.13668652428650946,
+            "widths": [
+              10,
+              19,
+              20
+            ],
+            "connections": 610,
+            "hidden_connections": 590
+          },
+          "awn_checkpoint": {
+            "step": 32000,
+            "nll": 0.004178494106337156,
+            "widths": [
+              134,
+              264,
+              80
+            ],
+            "connections": 56924,
+            "hidden_connections": 56764
+          },
+          "selected_mc": {
+            "fresh": 8,
+            "cached": 8
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.15120998503641775,
+                "accuracy": 0.9124348958333334
+              },
+              "cached": {
+                "nll": 0.14280456626957816,
+                "accuracy": 0.9130859375
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.1378334358201243,
+                "accuracy": 0.9163411458333334
+              },
+              "cached": {
+                "nll": 0.1396106281017595,
+                "accuracy": 0.9169921875
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.1371471979249618,
+                "accuracy": 0.916015625
+              },
+              "cached": {
+                "nll": 0.13770656572872933,
+                "accuracy": 0.9169921875
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.13669565449972387,
+                "accuracy": 0.9163411458333334
+              },
+              "cached": {
+                "nll": 0.137004864874,
+                "accuracy": 0.916015625
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.1364858142259952,
+                "accuracy": 0.9166666666666666
+              },
+              "cached": {
+                "nll": 0.1365322353916545,
+                "accuracy": 0.9169921875
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.13658798812969578,
+                "accuracy": 0.9169921875
+              },
+              "cached": {
+                "nll": 0.136773493134269,
+                "accuracy": 0.9169921875
+              }
+            }
+          },
+          "test": {
+            "fresh_MC8": {
+              "nll": 0.13270928818122144,
+              "accuracy": 0.9182942708333334
+            },
+            "fresh_MC256": {
+              "nll": 0.1327215105914469,
+              "accuracy": 0.9188639322916666
+            },
+            "cached_MC8": {
+              "nll": 0.13592748115812298,
+              "accuracy": 0.918701171875
+            },
+            "cached_MC256": {
+              "nll": 0.13320906429747859,
+              "accuracy": 0.9189453125
+            },
+            "AWN": {
+              "nll": 0.004640540553289674,
+              "accuracy": 0.99951171875
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": false,
+            "cached": false
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 102.25649999999999,
+                "p95_us": 118.18359999999998,
+                "samples_per_second": 9779.329431380891
+              },
+              "fresh_MC8": {
+                "median_us": 663.5005,
+                "p95_us": 691.63765,
+                "samples_per_second": 1507.157869511779
+              },
+              "fresh_MC256": {
+                "median_us": 5799.028,
+                "p95_us": 5899.84065,
+                "samples_per_second": 172.4426921201277
+              },
+              "cached_MC8": {
+                "median_us": 97.41,
+                "p95_us": 113.86469999999998,
+                "samples_per_second": 10265.88645929576
+              },
+              "cached_MC256": {
+                "median_us": 853.9680000000001,
+                "p95_us": 881.8340499999999,
+                "samples_per_second": 1171.004065726116
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 314.66700000000003,
+                "p95_us": 343.47605,
+                "samples_per_second": 406779.2301067477
+              },
+              "fresh_MC8": {
+                "median_us": 874.2235000000001,
+                "p95_us": 930.02565,
+                "samples_per_second": 146415.6477148006
+              },
+              "fresh_MC256": {
+                "median_us": 10585.729,
+                "p95_us": 10893.765,
+                "samples_per_second": 12091.751073544392
+              },
+              "cached_MC8": {
+                "median_us": 260.4215,
+                "p95_us": 287.74455,
+                "samples_per_second": 491510.87755811255
+              },
+              "cached_MC256": {
+                "median_us": 5539.3625,
+                "p95_us": 5686.07265,
+                "samples_per_second": 23107.35215469289
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 725.508,
+              "bytes": 5304
+            },
+            "8": {
+              "build_us": 523.508,
+              "bytes": 42432
+            },
+            "16": {
+              "build_us": 690.095,
+              "bytes": 84864
+            },
+            "32": {
+              "build_us": 1011.292,
+              "bytes": 169728
+            },
+            "64": {
+              "build_us": 1715.838,
+              "bytes": 339456
+            },
+            "256": {
+              "build_us": 5235.156,
+              "bytes": 1357824
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 10608,
+            "awn": 229652
+          }
+        },
+        "strict": {
+          "rcl_checkpoint": {
+            "step": 14400,
+            "nll": 0.14809168771783016,
+            "widths": [
+              17,
+              26,
+              24
+            ],
+            "connections": 1124,
+            "hidden_connections": 1100
+          },
+          "awn_checkpoint": {
+            "step": 13200,
+            "nll": 0.14789141796987781,
+            "widths": [
+              141,
+              301,
+              78
+            ],
+            "connections": 66357,
+            "hidden_connections": 66201
+          },
+          "selected_mc": {
+            "fresh": 8,
+            "cached": 1
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.16315613392286896,
+                "accuracy": 0.9033203125
+              },
+              "cached": {
+                "nll": 0.1529868694354583,
+                "accuracy": 0.9072265625
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.148790051226574,
+                "accuracy": 0.9104817708333334
+              },
+              "cached": {
+                "nll": 0.14652587323310573,
+                "accuracy": 0.9111328125
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.14783654455279785,
+                "accuracy": 0.9095052083333334
+              },
+              "cached": {
+                "nll": 0.14545216619300957,
+                "accuracy": 0.912109375
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.14780670409319188,
+                "accuracy": 0.9091796875
+              },
+              "cached": {
+                "nll": 0.14695763303592235,
+                "accuracy": 0.9111328125
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.1476998897361248,
+                "accuracy": 0.9091796875
+              },
+              "cached": {
+                "nll": 0.14718281465403393,
+                "accuracy": 0.91015625
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.14792486099860302,
+                "accuracy": 0.9091796875
+              },
+              "cached": {
+                "nll": 0.1482076044895145,
+                "accuracy": 0.9091796875
+              }
+            }
+          },
+          "test": {
+            "fresh_MC8": {
+              "nll": 0.14228350508965906,
+              "accuracy": 0.9150390625
+            },
+            "fresh_MC256": {
+              "nll": 0.14118629648488518,
+              "accuracy": 0.9149576822916666
+            },
+            "cached_MC1": {
+              "nll": 0.1412863189317527,
+              "accuracy": 0.915283203125
+            },
+            "cached_MC256": {
+              "nll": 0.14183971272353946,
+              "accuracy": 0.914794921875
+            },
+            "AWN": {
+              "nll": 0.14908675366717125,
+              "accuracy": 0.970947265625
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": true,
+            "cached": true
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 136.122,
+                "p95_us": 169.1933,
+                "samples_per_second": 7346.351067424809
+              },
+              "fresh_MC8": {
+                "median_us": 782.738,
+                "p95_us": 866.7846999999999,
+                "samples_per_second": 1277.5666953693317
+              },
+              "fresh_MC256": {
+                "median_us": 8555.0075,
+                "p95_us": 8778.2662,
+                "samples_per_second": 116.89060471308763
+              },
+              "cached_MC1": {
+                "median_us": 94.66550000000001,
+                "p95_us": 125.05474999999998,
+                "samples_per_second": 10563.510465797994
+              },
+              "cached_MC256": {
+                "median_us": 874.4135,
+                "p95_us": 929.30675,
+                "samples_per_second": 1143.6236974840851
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 425.562,
+                "p95_us": 473.67615,
+                "samples_per_second": 300778.7349434395
+              },
+              "fresh_MC8": {
+                "median_us": 1045.969,
+                "p95_us": 1223.49365,
+                "samples_per_second": 122374.56368209765
+              },
+              "fresh_MC256": {
+                "median_us": 13786.944500000001,
+                "p95_us": 14481.45845,
+                "samples_per_second": 9284.145591505065
+              },
+              "cached_MC1": {
+                "median_us": 131.45999999999998,
+                "p95_us": 171.32250000000002,
+                "samples_per_second": 973680.2069070442
+              },
+              "cached_MC256": {
+                "median_us": 5965.0705,
+                "p95_us": 6220.5071499999995,
+                "samples_per_second": 21458.254349215153
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 881.379,
+              "bytes": 9560
+            },
+            "8": {
+              "build_us": 624.007,
+              "bytes": 76480
+            },
+            "16": {
+              "build_us": 847.299,
+              "bytes": 152960
+            },
+            "32": {
+              "build_us": 1232.39,
+              "bytes": 305920
+            },
+            "64": {
+              "build_us": 2396.009,
+              "bytes": 611840
+            },
+            "256": {
+              "build_us": 7913.655,
+              "bytes": 2447360
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 19120,
+            "awn": 267552
+          }
+        }
+      },
+      "job_id": 143648536419
+    },
+    {
+      "block": 5,
+      "seed": 8205,
+      "data_seed": 14004005,
+      "steps": 32000,
+      "hashes": {
+        "train_sha256": "28dffaa557f56ee67d6706a0c694abff0cd230d651e2cb32236570d6f07c2d61",
+        "validation_sha256": "a2118c3348367d1bc1afb95373bdd2ffe86ef4909c366f66837bd3d43e72b933",
+        "evaluation_sha256": "e287ddabc6e358b78bec9d3bf28dd6f431b496aac40f2e0ab7584f94360e5d7d"
+      },
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "torch": "2.10.0+cpu",
+      "threads": 1,
+      "smoke": false,
+      "selection": {
+        "terminal": {
+          "rcl": 32000,
+          "awn": 32000
+        },
+        "strict": {
+          "target": 0.15,
+          "validation_matched": true,
+          "diva_step": 9200,
+          "awn_step": 7600
+        }
+      },
+      "results": {
+        "terminal": {
+          "rcl_checkpoint": {
+            "step": 32000,
+            "nll": 0.1242601195921487,
+            "widths": [
+              18,
+              24,
+              16
+            ],
+            "connections": 868,
+            "hidden_connections": 852
+          },
+          "awn_checkpoint": {
+            "step": 32000,
+            "nll": 0.0040825239979096544,
+            "widths": [
+              215,
+              81,
+              89
+            ],
+            "connections": 25232,
+            "hidden_connections": 25054
+          },
+          "selected_mc": {
+            "fresh": 8,
+            "cached": 16
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.1378116650895355,
+                "accuracy": 0.9407552083333334
+              },
+              "cached": {
+                "nll": 0.13251022716667188,
+                "accuracy": 0.9404296875
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.12348491452666172,
+                "accuracy": 0.9462890625
+              },
+              "cached": {
+                "nll": 0.1281768607075665,
+                "accuracy": 0.947265625
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.1231233624765318,
+                "accuracy": 0.9462890625
+              },
+              "cached": {
+                "nll": 0.12386129859844197,
+                "accuracy": 0.9482421875
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.12331846824332592,
+                "accuracy": 0.9453125
+              },
+              "cached": {
+                "nll": 0.12445682901548313,
+                "accuracy": 0.9462890625
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.12368278534128724,
+                "accuracy": 0.9469401041666666
+              },
+              "cached": {
+                "nll": 0.12495074025686564,
+                "accuracy": 0.9482421875
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.12340397208549017,
+                "accuracy": 0.9466145833333334
+              },
+              "cached": {
+                "nll": 0.12303753883177036,
+                "accuracy": 0.947265625
+              }
+            }
+          },
+          "test": {
+            "fresh_MC8": {
+              "nll": 0.12546941279914417,
+              "accuracy": 0.942626953125
+            },
+            "fresh_MC256": {
+              "nll": 0.12506469105124715,
+              "accuracy": 0.9447428385416666
+            },
+            "cached_MC16": {
+              "nll": 0.1265638889048084,
+              "accuracy": 0.944580078125
+            },
+            "cached_MC256": {
+              "nll": 0.12477703859897109,
+              "accuracy": 0.9443359375
+            },
+            "AWN": {
+              "nll": 0.00703955362353711,
+              "accuracy": 0.998291015625
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": false,
+            "cached": false
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 112.89,
+                "p95_us": 150.20075,
+                "samples_per_second": 8858.180529719195
+              },
+              "fresh_MC8": {
+                "median_us": 975.4715000000001,
+                "p95_us": 1069.0655499999993,
+                "samples_per_second": 1025.1452758999108
+              },
+              "fresh_MC256": {
+                "median_us": 11243.9105,
+                "p95_us": 12806.19105,
+                "samples_per_second": 88.93702951477601
+              },
+              "cached_MC16": {
+                "median_us": 133.87650000000002,
+                "p95_us": 164.33115,
+                "samples_per_second": 7469.570835807627
+              },
+              "cached_MC256": {
+                "median_us": 1053.0285,
+                "p95_us": 1117.87055,
+                "samples_per_second": 949.6419137753633
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 279.14549999999997,
+                "p95_us": 315.76604999999995,
+                "samples_per_second": 458542.2297690631
+              },
+              "fresh_MC8": {
+                "median_us": 1217.246,
+                "p95_us": 1264.39915,
+                "samples_per_second": 105155.4081919349
+              },
+              "fresh_MC256": {
+                "median_us": 17160.972,
+                "p95_us": 17410.15565,
+                "samples_per_second": 7458.784968590357
+              },
+              "cached_MC16": {
+                "median_us": 509.6885,
+                "p95_us": 542.21795,
+                "samples_per_second": 251133.7807307797
+              },
+              "cached_MC256": {
+                "median_us": 6829.2395,
+                "p95_us": 7019.9770499999995,
+                "samples_per_second": 18742.936164414794
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 868.049,
+              "bytes": 7440
+            },
+            "8": {
+              "build_us": 813.076,
+              "bytes": 59520
+            },
+            "16": {
+              "build_us": 1230.376,
+              "bytes": 119040
+            },
+            "32": {
+              "build_us": 1791.381,
+              "bytes": 238080
+            },
+            "64": {
+              "build_us": 3109.328,
+              "bytes": 476160
+            },
+            "256": {
+              "build_us": 10431.45,
+              "bytes": 1904640
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 14880,
+            "awn": 102512
+          }
+        },
+        "strict": {
+          "rcl_checkpoint": {
+            "step": 9200,
+            "nll": 0.15219112384730113,
+            "widths": [
+              17,
+              23,
+              11
+            ],
+            "connections": 689,
+            "hidden_connections": 678
+          },
+          "awn_checkpoint": {
+            "step": 7600,
+            "nll": 0.15491155847082538,
+            "widths": [
+              228,
+              70,
+              63
+            ],
+            "connections": 20952,
+            "hidden_connections": 20826
+          },
+          "selected_mc": {
+            "fresh": 8,
+            "cached": 8
+          },
+          "validation": {
+            "1": {
+              "fresh": {
+                "nll": 0.16440973608568238,
+                "accuracy": 0.9293619791666666
+              },
+              "cached": {
+                "nll": 0.16246503398810447,
+                "accuracy": 0.9365234375
+              }
+            },
+            "8": {
+              "fresh": {
+                "nll": 0.15433592895219134,
+                "accuracy": 0.9319661458333334
+              },
+              "cached": {
+                "nll": 0.15681097951965536,
+                "accuracy": 0.931640625
+              }
+            },
+            "16": {
+              "fresh": {
+                "nll": 0.1524187305118234,
+                "accuracy": 0.9342447916666666
+              },
+              "cached": {
+                "nll": 0.15348564156303895,
+                "accuracy": 0.9345703125
+              }
+            },
+            "32": {
+              "fresh": {
+                "nll": 0.1524064966269182,
+                "accuracy": 0.9319661458333334
+              },
+              "cached": {
+                "nll": 0.1531920484570713,
+                "accuracy": 0.931640625
+              }
+            },
+            "64": {
+              "fresh": {
+                "nll": 0.15242967572307048,
+                "accuracy": 0.93359375
+              },
+              "cached": {
+                "nll": 0.15271009744743885,
+                "accuracy": 0.931640625
+              }
+            },
+            "256": {
+              "fresh": {
+                "nll": 0.15225203090566133,
+                "accuracy": 0.93359375
+              },
+              "cached": {
+                "nll": 0.15272707007946237,
+                "accuracy": 0.931640625
+              }
+            }
+          },
+          "test": {
+            "fresh_MC8": {
+              "nll": 0.14713558992334622,
+              "accuracy": 0.9397786458333334
+            },
+            "fresh_MC256": {
+              "nll": 0.14741768920375747,
+              "accuracy": 0.938720703125
+            },
+            "cached_MC8": {
+              "nll": 0.15181307520338394,
+              "accuracy": 0.93798828125
+            },
+            "cached_MC256": {
+              "nll": 0.14755054879494123,
+              "accuracy": 0.93798828125
+            },
+            "AWN": {
+              "nll": 0.14843650756525117,
+              "accuracy": 0.97509765625
+            }
+          },
+          "test_mc_quality": {
+            "fresh": true,
+            "cached": true
+          },
+          "test_nll_match": {
+            "fresh": true,
+            "cached": true
+          },
+          "timing": {
+            "1": {
+              "AWN": {
+                "median_us": 108.939,
+                "p95_us": 130.43429999999998,
+                "samples_per_second": 9179.449049468052
+              },
+              "fresh_MC8": {
+                "median_us": 916.287,
+                "p95_us": 954.0635,
+                "samples_per_second": 1091.3611128390994
+              },
+              "fresh_MC256": {
+                "median_us": 9594.5155,
+                "p95_us": 9809.87615,
+                "samples_per_second": 104.22621131833077
+              },
+              "cached_MC8": {
+                "median_us": 122.49,
+                "p95_us": 142.26604999999998,
+                "samples_per_second": 8163.931749530574
+              },
+              "cached_MC256": {
+                "median_us": 1097.3505,
+                "p95_us": 1154.36995,
+                "samples_per_second": 911.2858653638924
+              }
+            },
+            "128": {
+              "AWN": {
+                "median_us": 272.64099999999996,
+                "p95_us": 307.09395,
+                "samples_per_second": 469481.84609064675
+              },
+              "fresh_MC8": {
+                "median_us": 1222.028,
+                "p95_us": 1281.61055,
+                "samples_per_second": 104743.917487979
+              },
+              "fresh_MC256": {
+                "median_us": 17030.307,
+                "p95_us": 17235.5399,
+                "samples_per_second": 7516.012482922357
+              },
+              "cached_MC8": {
+                "median_us": 372.682,
+                "p95_us": 398.306,
+                "samples_per_second": 343456.35152757575
+              },
+              "cached_MC256": {
+                "median_us": 8424.4345,
+                "p95_us": 10283.304749999998,
+                "samples_per_second": 15193.898177972658
+              }
+            }
+          },
+          "cache": {
+            "1": {
+              "build_us": 790.823,
+              "bytes": 5952
+            },
+            "8": {
+              "build_us": 747.227,
+              "bytes": 47616
+            },
+            "16": {
+              "build_us": 986.899,
+              "bytes": 95232
+            },
+            "32": {
+              "build_us": 1412.531,
+              "bytes": 190464
+            },
+            "64": {
+              "build_us": 2519.219,
+              "bytes": 380928
+            },
+            "256": {
+              "build_us": 8641.473,
+              "bytes": 1523712
+            }
+          },
+          "parity": {
+            "awn_max_abs": 0,
+            "rcl_reference_nll_diff": 0
+          },
+          "model_parameter_bytes": {
+            "rcl": 11904,
+            "awn": 85296
+          }
+        }
+      },
+      "job_id": 143648536381
+    }
+  ]
+}

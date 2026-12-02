@@ -1,0 +1,87 @@
+{
+  "phase": "E11",
+  "protocol_commit": "71fe2459d37275a676f5c1b9cdd6c23c72861f94",
+  "stable_commit": "c42ca65d3586e04faf03a45e808c56c40e09fa56",
+  "seed": 42,
+  "steps": 8000,
+  "paired_proposals": 19,
+  "rank_matches": 38,
+  "max_confirmation_gain_difference": 0,
+  "totals": {
+    "screened": 1.741677311998501,
+    "exhaustive": 1.3872418899973127,
+    "screened_rank": 1.1578622340020956,
+    "exhaustive_rank": 0.8172717830011607,
+    "screened_work": 650114560,
+    "exhaustive_work": 1852170240,
+    "screened_proposal_work": 1632368128,
+    "exhaustive_proposal_work": 2834423808
+  },
+  "screened_faster_count": 1,
+  "risk": {
+    "training": {
+      "n": 19,
+      "cap_feasible": 19,
+      "cap_infeasible": 0,
+      "equal_false_infeasible": 0,
+      "union_false_infeasible": 0,
+      "repaired": 0,
+      "repair_failures": 0,
+      "repair_seconds": 0.00030280200098786736,
+      "equal_connections_mean": 380.7894736842105,
+      "union_connections_mean": 380.7894736842105,
+      "repair_connections_mean": 380.7894736842105
+    },
+    "stress": {
+      "n": 257,
+      "cap_feasible": 14,
+      "cap_infeasible": 243,
+      "equal_false_infeasible": 4,
+      "union_false_infeasible": 4,
+      "repaired": 4,
+      "repair_failures": 0,
+      "repair_seconds": 0.003263673997935257,
+      "equal_connections_mean": 7497.142857142857,
+      "union_connections_mean": 7501.285714285715,
+      "repair_connections_mean": 7727.142857142857
+    }
+  },
+  "final": {
+    "train_conditional_nll": 0.10172540398486496,
+    "val_nll": 0.10439438528893046,
+    "accuracy": 0.955,
+    "widths": [
+      16,
+      14,
+      19
+    ],
+    "state_hash": "d31bd1b5fca09c496a4c9908df6ffadd07c71787072c24a28ee9fd93fbe10a39",
+    "optimizer_hash": "46d73e896e0d2a9c79e1e6cc7fa4069c47057f1c9ac7cc2f1b26669476f3c6e0",
+    "archive_hash": "fb6fcf5ffc1fe4cd677f6d46d00e76a95e875b9a2d93f06cd09322eca468ea79",
+    "step_checks": 8019,
+    "step_violations": 0,
+    "max_risk": 0.00464620770516877
+  },
+  "reference_check": {
+    "historical_bitwise_fields": 4,
+    "total_fields": 10,
+    "numeric_checkpoints": 20,
+    "proposal_decisions_match": 19,
+    "train_metrics_match": true,
+    "original_verify_limitation": "audit-off record lacks exact_name/regret; independent paired comparison used"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "threads": 1
+  },
+  "raw_archive": "DIVA_E11_efficiency_seed42.zip",
+  "raw_archive_sha256": "f4b993fcfa1b9923c3702f45b09679d57032760f807f72762e34c44b76037c61",
+  "raw_summary_sha256": "fa94981ed474926d32ccccf1f64ca02c7afc8070f2a546d123d2fcd5c1bf3a52",
+  "limitations": [
+    "Single trajectory and one timed pair per state, not independent repeats.",
+    "Measured proposal time, not isolated end-to-end training runtime.",
+    "Stress cases illustrative; repair never shrinks and is not minimum-cost allocation.",
+    "No test scoring. Raw archive is conversation attachment, not GitHub."
+  ]
+}

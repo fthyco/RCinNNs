@@ -1,0 +1,595 @@
+{
+  "protocol": "Tss-extension-v1",
+  "development_complete": true,
+  "test_scored": false,
+  "ready_for_confirmation": false,
+  "choices": {
+    "0.15": {
+      "rcl": "r15",
+      "awn": "a100_leaky_relu"
+    },
+    "0.3": {
+      "rcl": "r30",
+      "awn": "a100_leaky_relu"
+    },
+    "0.5": {
+      "rcl": "r50",
+      "awn": "a100_leaky_relu"
+    }
+  },
+  "tables": {
+    "0.15": {
+      "rcl": [
+        {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 574.5,
+          "mean_nll": 0.13075762374884384,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.13844173933425782,
+              "widths": [
+                12,
+                16,
+                17
+              ],
+              "connections": 505,
+              "hidden_connections": 488
+            },
+            {
+              "step": 6800,
+              "nll": 0.12307350816342985,
+              "widths": [
+                14,
+                20,
+                16
+              ],
+              "connections": 644,
+              "hidden_connections": 628
+            }
+          ]
+        },
+        {
+          "config": "r10",
+          "feasible": 2,
+          "median_connections": 1353,
+          "mean_nll": 0.1222145271752781,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.13351081408518947,
+              "widths": [
+                36,
+                24,
+                24
+              ],
+              "connections": 1536,
+              "hidden_connections": 1512
+            },
+            {
+              "step": 8000,
+              "nll": 0.11091824026536673,
+              "widths": [
+                22,
+                27,
+                19
+              ],
+              "connections": 1170,
+              "hidden_connections": 1151
+            }
+          ]
+        },
+        {
+          "config": "r30",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        },
+        {
+          "config": "r50",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        }
+      ],
+      "awn": [
+        {
+          "config": "a100_leaky_relu",
+          "feasible": 1,
+          "median_connections": 20358,
+          "mean_nll": 0.10718077849933662,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.10718077849933662,
+              "widths": [
+                187,
+                76,
+                74
+              ],
+              "connections": 20358,
+              "hidden_connections": 20210
+            }
+          ]
+        },
+        {
+          "config": "a100_relu6",
+          "feasible": 1,
+          "median_connections": 26100,
+          "mean_nll": 0.12891467018567074,
+          "selected": [
+            {
+              "step": 7600,
+              "nll": 0.12891467018567074,
+              "widths": [
+                212,
+                88,
+                78
+              ],
+              "connections": 26100,
+              "hidden_connections": 25944
+            }
+          ]
+        },
+        {
+          "config": "a100_relu",
+          "feasible": 1,
+          "median_connections": 27480,
+          "mean_nll": 0.14456290120487833,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.14456290120487833,
+              "widths": [
+                170,
+                118,
+                59
+              ],
+              "connections": 27480,
+              "hidden_connections": 27362
+            }
+          ]
+        },
+        {
+          "config": "a1_relu6",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        }
+      ]
+    },
+    "0.3": {
+      "rcl": [
+        {
+          "config": "r30",
+          "feasible": 2,
+          "median_connections": 309.5,
+          "mean_nll": 0.23328519639618095,
+          "selected": [
+            {
+              "step": 6800,
+              "nll": 0.2205276629657401,
+              "widths": [
+                9,
+                9,
+                13
+              ],
+              "connections": 229,
+              "hidden_connections": 216
+            },
+            {
+              "step": 8000,
+              "nll": 0.2460427298266218,
+              "widths": [
+                10,
+                18,
+                10
+              ],
+              "connections": 390,
+              "hidden_connections": 380
+            }
+          ]
+        },
+        {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 574.5,
+          "mean_nll": 0.13075762374884384,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.13844173933425782,
+              "widths": [
+                12,
+                16,
+                17
+              ],
+              "connections": 505,
+              "hidden_connections": 488
+            },
+            {
+              "step": 6800,
+              "nll": 0.12307350816342985,
+              "widths": [
+                14,
+                20,
+                16
+              ],
+              "connections": 644,
+              "hidden_connections": 628
+            }
+          ]
+        },
+        {
+          "config": "r10",
+          "feasible": 2,
+          "median_connections": 1082,
+          "mean_nll": 0.20825338894134113,
+          "selected": [
+            {
+              "step": 5200,
+              "nll": 0.1651055211829327,
+              "widths": [
+                36,
+                24,
+                21
+              ],
+              "connections": 1461,
+              "hidden_connections": 1440
+            },
+            {
+              "step": 4400,
+              "nll": 0.25140125669974955,
+              "widths": [
+                19,
+                18,
+                17
+              ],
+              "connections": 703,
+              "hidden_connections": 686
+            }
+          ]
+        },
+        {
+          "config": "r50",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        }
+      ],
+      "awn": [
+        {
+          "config": "a100_leaky_relu",
+          "feasible": 2,
+          "median_connections": 20866.5,
+          "mean_nll": 0.18796768191226537,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.10718077849933662,
+              "widths": [
+                187,
+                76,
+                74
+              ],
+              "connections": 20358,
+              "hidden_connections": 20210
+            },
+            {
+              "step": 7600,
+              "nll": 0.26875458532519414,
+              "widths": [
+                163,
+                93,
+                62
+              ],
+              "connections": 21375,
+              "hidden_connections": 21251
+            }
+          ]
+        },
+        {
+          "config": "a100_relu",
+          "feasible": 2,
+          "median_connections": 27276,
+          "mean_nll": 0.14870499615433322,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.1528470911037881,
+              "widths": [
+                193,
+                94,
+                89
+              ],
+              "connections": 27072,
+              "hidden_connections": 26894
+            },
+            {
+              "step": 8000,
+              "nll": 0.14456290120487833,
+              "widths": [
+                170,
+                118,
+                59
+              ],
+              "connections": 27480,
+              "hidden_connections": 27362
+            }
+          ]
+        },
+        {
+          "config": "a100_relu6",
+          "feasible": 2,
+          "median_connections": 29857,
+          "mean_nll": 0.22897958087472792,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.15903033432461158,
+              "widths": [
+                215,
+                84,
+                80
+              ],
+              "connections": 25370,
+              "hidden_connections": 25210
+            },
+            {
+              "step": 7200,
+              "nll": 0.2989288274248442,
+              "widths": [
+                201,
+                104,
+                123
+              ],
+              "connections": 34344,
+              "hidden_connections": 34098
+            }
+          ]
+        },
+        {
+          "config": "a1_relu6",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        }
+      ]
+    },
+    "0.5": {
+      "rcl": [
+        {
+          "config": "r50",
+          "feasible": 2,
+          "median_connections": 247.5,
+          "mean_nll": 0.3395314785284641,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.3403991768583426,
+              "widths": [
+                12,
+                10,
+                10
+              ],
+              "connections": 254,
+              "hidden_connections": 244
+            },
+            {
+              "step": 8000,
+              "nll": 0.3386637801985856,
+              "widths": [
+                10,
+                10,
+                11
+              ],
+              "connections": 241,
+              "hidden_connections": 230
+            }
+          ]
+        },
+        {
+          "config": "r30",
+          "feasible": 2,
+          "median_connections": 309.5,
+          "mean_nll": 0.23328519639618095,
+          "selected": [
+            {
+              "step": 6800,
+              "nll": 0.2205276629657401,
+              "widths": [
+                9,
+                9,
+                13
+              ],
+              "connections": 229,
+              "hidden_connections": 216
+            },
+            {
+              "step": 8000,
+              "nll": 0.2460427298266218,
+              "widths": [
+                10,
+                18,
+                10
+              ],
+              "connections": 390,
+              "hidden_connections": 380
+            }
+          ]
+        },
+        {
+          "config": "r10",
+          "feasible": 2,
+          "median_connections": 459,
+          "mean_nll": 0.45645096708866095,
+          "selected": [
+            {
+              "step": 3600,
+              "nll": 0.4556185832625543,
+              "widths": [
+                25,
+                14,
+                11
+              ],
+              "connections": 565,
+              "hidden_connections": 554
+            },
+            {
+              "step": 2800,
+              "nll": 0.4572833509147677,
+              "widths": [
+                15,
+                12,
+                11
+              ],
+              "connections": 353,
+              "hidden_connections": 342
+            }
+          ]
+        },
+        {
+          "config": "r15",
+          "feasible": 2,
+          "median_connections": 465.5,
+          "mean_nll": 0.2991579996900647,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.13844173933425782,
+              "widths": [
+                12,
+                16,
+                17
+              ],
+              "connections": 505,
+              "hidden_connections": 488
+            },
+            {
+              "step": 2800,
+              "nll": 0.4598742600458715,
+              "widths": [
+                20,
+                13,
+                9
+              ],
+              "connections": 426,
+              "hidden_connections": 417
+            }
+          ]
+        }
+      ],
+      "awn": [
+        {
+          "config": "a100_leaky_relu",
+          "feasible": 2,
+          "median_connections": 20866.5,
+          "mean_nll": 0.18796768191226537,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.10718077849933662,
+              "widths": [
+                187,
+                76,
+                74
+              ],
+              "connections": 20358,
+              "hidden_connections": 20210
+            },
+            {
+              "step": 7600,
+              "nll": 0.26875458532519414,
+              "widths": [
+                163,
+                93,
+                62
+              ],
+              "connections": 21375,
+              "hidden_connections": 21251
+            }
+          ]
+        },
+        {
+          "config": "a100_relu",
+          "feasible": 2,
+          "median_connections": 27276,
+          "mean_nll": 0.14870499615433322,
+          "selected": [
+            {
+              "step": 8000,
+              "nll": 0.1528470911037881,
+              "widths": [
+                193,
+                94,
+                89
+              ],
+              "connections": 27072,
+              "hidden_connections": 26894
+            },
+            {
+              "step": 8000,
+              "nll": 0.14456290120487833,
+              "widths": [
+                170,
+                118,
+                59
+              ],
+              "connections": 27480,
+              "hidden_connections": 27362
+            }
+          ]
+        },
+        {
+          "config": "a100_relu6",
+          "feasible": 2,
+          "median_connections": 29857,
+          "mean_nll": 0.22897958087472792,
+          "selected": [
+            {
+              "step": 7200,
+              "nll": 0.15903033432461158,
+              "widths": [
+                215,
+                84,
+                80
+              ],
+              "connections": 25370,
+              "hidden_connections": 25210
+            },
+            {
+              "step": 7200,
+              "nll": 0.2989288274248442,
+              "widths": [
+                201,
+                104,
+                123
+              ],
+              "connections": 34344,
+              "hidden_connections": 34098
+            }
+          ]
+        },
+        {
+          "config": "a1_relu6",
+          "feasible": 0,
+          "median_connections": null,
+          "mean_nll": null,
+          "selected": []
+        }
+      ]
+    }
+  },
+  "development_cells": 16,
+  "blocks": [
+    14002001,
+    14002002
+  ],
+  "run_id": 46922804068
+}

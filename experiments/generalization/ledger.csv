@@ -1,0 +1,13 @@
+task,method,epsilon,seed,split,steps,status,result_path
+BreastCancer,diva,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+BreastCancer,bayes,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+BreastCancer,mlp,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+WineCultivarBinary,diva,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+WineCultivarBinary,bayes,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+WineCultivarBinary,mlp,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+Digits9Rare,diva,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+Digits9Rare,bayes,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+Digits9Rare,mlp,0.30,123,20261202,8000,completed,generalization/results/g1_v1.json
+Spambase,diva,0.30,123,20261202,8000,completed,generalization/results/g1_spambase_retry.json
+Spambase,bayes,0.30,123,20261202,8000,completed,generalization/results/g1_spambase_retry.json
+Spambase,mlp,0.30,123,20261202,8000,completed,generalization/results/g1_spambase_retry.json
