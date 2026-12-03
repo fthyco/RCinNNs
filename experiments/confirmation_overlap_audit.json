@@ -1,0 +1,44 @@
+{
+  "campaign_counts": {
+    "P1": [
+      50,
+      50
+    ],
+    "P2": [
+      460,
+      460
+    ],
+    "P3": [
+      50,
+      50
+    ],
+    "IW1": [
+      30,
+      27
+    ],
+    "BP1": [
+      10,
+      10
+    ],
+    "RT1": [
+      120,
+      120
+    ],
+    "CS1": [
+      20,
+      20
+    ],
+    "MC1": [
+      45,
+      45
+    ]
+  },
+  "registered": 785,
+  "completed": 782,
+  "scientific_failures": 3,
+  "distinct_registered_seed_pairs_across_eight_campaigns": true,
+  "old_tracked_blobs_preserved_at_integration": true,
+  "all_stable_code_blobs_identical": true,
+  "mc1_unique_confirmation_records": 45,
+  "scope": "Protocol seed ranges and canonical summary block keys; finite-data samples may overlap, and historical diagnostics are not exhaustively deduplicated here."
+}

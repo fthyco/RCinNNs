@@ -1,0 +1,4580 @@
+{
+  "protocol": "MC1-v1",
+  "expected": 45,
+  "completed": 45,
+  "failed": 0,
+  "by_dataset": {
+    "Digits10": {
+      "rcl_completed": 5,
+      "rcl_train_feasible": 3,
+      "bayes": {
+        "successes": 0,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.08792826851861513,
+        "median_capacity_reduction": 0.5005896226415094
+      },
+      "logistic": {
+        "successes": 0,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.11485514333194503,
+        "median_capacity_reduction": -0.32343750000000004
+      }
+    },
+    "Wine3": {
+      "rcl_completed": 5,
+      "rcl_train_feasible": 5,
+      "bayes": {
+        "successes": 1,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.024879106497448934,
+        "median_capacity_reduction": 0.71875
+      },
+      "logistic": {
+        "successes": 0,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.020760299035718445,
+        "median_capacity_reduction": -0.8461538461538463
+      }
+    },
+    "FashionMNIST": {
+      "rcl_completed": 5,
+      "rcl_train_feasible": 0,
+      "bayes": {
+        "successes": 0,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.0004209966684263211,
+        "median_capacity_reduction": 0.5633278145695364
+      },
+      "logistic": {
+        "successes": 0,
+        "denominator": 5,
+        "paired": 5,
+        "mean_test_nll_gap": 0.10464355980871767,
+        "median_capacity_reduction": -2.229591836734694
+      }
+    }
+  },
+  "blocks": [
+    {
+      "task": "Digits10",
+      "block": 1,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "rcl",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "95a5a12146d801d6d41d798104d33ee2926a73a9a84250356711dc8be41911df",
+            "validation_sha256": "dc0c7367a8b215411f5761ca5f22e409d77841e3126541b3b52e0d3ce6a20846",
+            "evaluation_sha256": "3fab45633a88698d12d512e90d2bd6b032aa698779fc41546c9a3d56bfbd4322"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9869451697127938,
+            "nll": 0.09272566550850166,
+            "conditional_nll": 0.16069231938154946,
+            "brier": 0.03237774185283656,
+            "ece": 0.05719902930505274,
+            "balanced_accuracy": 0.9868054695889462,
+            "macro_f1": 0.9868466014805539,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9444444444444444,
+            "nll": 0.21872082672929613,
+            "conditional_nll": 0.47400241436215584,
+            "brier": 0.09938364327583715,
+            "ece": 0.052013252500827264,
+            "balanced_accuracy": 0.9443349753694582,
+            "macro_f1": 0.9444764893384343,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 834,
+          "widths": [
+            11,
+            5,
+            5
+          ],
+          "joint_kl": 1057.5626868563247,
+          "expected_connections": 833.9969013679739,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 2487725824,
+          "proposal_work": 3772426496,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 10944,
+            "main_backward_proxy": 2118255872,
+            "aux_backward_proxy": 369469952
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 49.804783756000006,
+          "test": {
+            "accuracy": 0.95,
+            "nll": 0.21543196174637724,
+            "conditional_nll": 0.45954022703303166,
+            "brier": 0.0804418719165668,
+            "ece": 0.05270953833480724,
+            "balanced_accuracy": 0.9499034749034747,
+            "macro_f1": 0.9500856457957813,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "bayes16",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "95a5a12146d801d6d41d798104d33ee2926a73a9a84250356711dc8be41911df",
+            "validation_sha256": "dc0c7367a8b215411f5761ca5f22e409d77841e3126541b3b52e0d3ce6a20846",
+            "evaluation_sha256": "3fab45633a88698d12d512e90d2bd6b032aa698779fc41546c9a3d56bfbd4322"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9965187119234117,
+            "nll": 0.0639696662005993,
+            "conditional_nll": 0.1605115798390392,
+            "brier": 0.017137572085079187,
+            "ece": 0.050011330116338855,
+            "balanced_accuracy": 0.9964978996987991,
+            "macro_f1": 0.996508757304599,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9652777777777778,
+            "nll": 0.14419663502006397,
+            "conditional_nll": 0.38423348580861244,
+            "brier": 0.057549400252121394,
+            "ece": 0.04957168165166195,
+            "balanced_accuracy": 0.9647783251231529,
+            "macro_f1": 0.9648561567518751,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1696,
+          "widths": [
+            16,
+            16,
+            16
+          ],
+          "joint_kl": 1420.5652725903349,
+          "forward_proxy": 3473408000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 46.141043702999994,
+          "test": {
+            "accuracy": 0.9777777777777777,
+            "nll": 0.12094599516586499,
+            "conditional_nll": 0.38143692568307386,
+            "brier": 0.04794594849969951,
+            "ece": 0.05344159590708232,
+            "balanced_accuracy": 0.9775396825396825,
+            "macro_f1": 0.9775982819864829,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "logistic1",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "95a5a12146d801d6d41d798104d33ee2926a73a9a84250356711dc8be41911df",
+            "validation_sha256": "dc0c7367a8b215411f5761ca5f22e409d77841e3126541b3b52e0d3ce6a20846",
+            "evaluation_sha256": "3fab45633a88698d12d512e90d2bd6b032aa698779fc41546c9a3d56bfbd4322"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9982593559617058,
+            "nll": 0.0341750092938185,
+            "conditional_nll": 0.0341750092938185,
+            "brier": 0.008732647599517206,
+            "ece": 0.029056161675854945,
+            "balanced_accuracy": 0.9982295338817078,
+            "macro_f1": 0.9982332333270355,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.96875,
+            "nll": 0.1080334241950012,
+            "conditional_nll": 0.1080334241950012,
+            "brier": 0.05784542769623838,
+            "ece": 0.038596327464936964,
+            "balanced_accuracy": 0.9685960591133005,
+            "macro_f1": 0.9686255007454205,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 640,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            32
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.04079487600000675,
+          "test": {
+            "accuracy": 0.9888888888888889,
+            "nll": 0.07708195122489366,
+            "conditional_nll": 0.07708195122489366,
+            "brier": 0.03069728112728248,
+            "ece": 0.02592252220086226,
+            "balanced_accuracy": 0.9888095238095238,
+            "macro_f1": 0.9889551394305318,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.09448596658051225,
+          "capacity_reduction": 0.508254716981132
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.1383500105214836,
+          "capacity_reduction": -0.3031250000000001
+        }
+      }
+    },
+    {
+      "task": "Digits10",
+      "block": 2,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "rcl",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "34f42153d1d8d534ca373259d9822f0e13fd1c2461f196464463c7c3598a97a0",
+            "validation_sha256": "f003f979082b17fa7c200ad28e9fafb1dadb8ccee616d53b2606593acc40b463",
+            "evaluation_sha256": "2aaca05b5a1822deb2e26a13c540e66506320c6308f0c5fd6dea3fc43067bccd"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9921671018276762,
+            "nll": 0.07979874510838685,
+            "conditional_nll": 0.1475648870726428,
+            "brier": 0.024737726609317393,
+            "ece": 0.055144565254011235,
+            "balanced_accuracy": 0.9921334707778329,
+            "macro_f1": 0.9921781859029911,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9340277777777778,
+            "nll": 0.23391549123670563,
+            "conditional_nll": 0.6413567762980398,
+            "brier": 0.10164176702097955,
+            "ece": 0.041671805834112695,
+            "balanced_accuracy": 0.9338669950738916,
+            "macro_f1": 0.9337628780521519,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1454,
+          "widths": [
+            15,
+            13,
+            13
+          ],
+          "joint_kl": 1032.5917029063548,
+          "expected_connections": 850.4920826371872,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 2001946112,
+          "proposal_work": 3015171072,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 8248,
+            "main_backward_proxy": 1776825856,
+            "aux_backward_proxy": 225120256
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 53.23716952699999,
+          "test": {
+            "accuracy": 0.9583333333333334,
+            "nll": 0.17039605800189228,
+            "conditional_nll": 0.43954329867755965,
+            "brier": 0.07797390988386176,
+            "ece": 0.05830089469949239,
+            "balanced_accuracy": 0.958161733161733,
+            "macro_f1": 0.9583141925998099,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "bayes16",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "34f42153d1d8d534ca373259d9822f0e13fd1c2461f196464463c7c3598a97a0",
+            "validation_sha256": "f003f979082b17fa7c200ad28e9fafb1dadb8ccee616d53b2606593acc40b463",
+            "evaluation_sha256": "2aaca05b5a1822deb2e26a13c540e66506320c6308f0c5fd6dea3fc43067bccd"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9965187119234117,
+            "nll": 0.056937320428772295,
+            "conditional_nll": 0.15037442222515734,
+            "brier": 0.014880988949333375,
+            "ece": 0.04445500294309816,
+            "balanced_accuracy": 0.9965125044072412,
+            "macro_f1": 0.9965318281493764,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9548611111111112,
+            "nll": 0.16946238572783806,
+            "conditional_nll": 0.5332247597742343,
+            "brier": 0.07034311960383283,
+            "ece": 0.06056870139329378,
+            "balanced_accuracy": 0.9548029556650246,
+            "macro_f1": 0.9546619131378737,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1696,
+          "widths": [
+            16,
+            16,
+            16
+          ],
+          "joint_kl": 1450.908153319056,
+          "forward_proxy": 3473408000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 46.669462916,
+          "test": {
+            "accuracy": 0.9777777777777777,
+            "nll": 0.1409252737410099,
+            "conditional_nll": 0.5540765598470037,
+            "brier": 0.06001581222128745,
+            "ece": 0.06515819653758263,
+            "balanced_accuracy": 0.9776941226941227,
+            "macro_f1": 0.9777916728924374,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "logistic1",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "34f42153d1d8d534ca373259d9822f0e13fd1c2461f196464463c7c3598a97a0",
+            "validation_sha256": "f003f979082b17fa7c200ad28e9fafb1dadb8ccee616d53b2606593acc40b463",
+            "evaluation_sha256": "2aaca05b5a1822deb2e26a13c540e66506320c6308f0c5fd6dea3fc43067bccd"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.999129677980853,
+            "nll": 0.029302531333905098,
+            "conditional_nll": 0.029302531333905098,
+            "brier": 0.006575905243630729,
+            "ece": 0.02569486267203086,
+            "balanced_accuracy": 0.9990990990990991,
+            "macro_f1": 0.999118326762861,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9548611111111112,
+            "nll": 0.1395522181815448,
+            "conditional_nll": 0.1395522181815448,
+            "brier": 0.06747960198254081,
+            "ece": 0.01820432524474394,
+            "balanced_accuracy": 0.9549261083743843,
+            "macro_f1": 0.9549804522996561,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 640,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            33
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.028177212999992207,
+          "test": {
+            "accuracy": 0.975,
+            "nll": 0.10084018861522052,
+            "conditional_nll": 0.10084018861522052,
+            "brier": 0.043348954166780806,
+            "ece": 0.03481565597020893,
+            "balanced_accuracy": 0.97498712998713,
+            "macro_f1": 0.9751519675685216,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.02947078426088237,
+          "capacity_reduction": 0.14268867924528306
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.06955586938667176,
+          "capacity_reduction": -1.271875
+        }
+      }
+    },
+    {
+      "task": "Digits10",
+      "block": 3,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "rcl",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "10853a1211c37c4308a02513a33523a4fe161b7b2069cbd3a76f8ff2b7879e2e",
+            "validation_sha256": "d33c3dc10720e99c30126f51dc0235819179b93ef5e5dab15e07b1d57baef0b9",
+            "evaluation_sha256": "db66f9f2784bc5bf8bbd3136408f3710c25c612a15e7b3ae1c1838feaa596574"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9869451697127938,
+            "nll": 0.09214066589746862,
+            "conditional_nll": 0.15018135448099781,
+            "brier": 0.036496652285003484,
+            "ece": 0.053379811793320166,
+            "balanced_accuracy": 0.9868666621388945,
+            "macro_f1": 0.9869724809675162,
+            "n": 1149,
+            "counts": [
+              113,
+              117,
+              114,
+              117,
+              116,
+              116,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9270833333333334,
+            "nll": 0.24696904758272975,
+            "conditional_nll": 0.5140272959815299,
+            "brier": 0.10858707539188321,
+            "ece": 0.033071714199447516,
+            "balanced_accuracy": 0.9272167487684729,
+            "macro_f1": 0.9269153683581995,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1047,
+          "widths": [
+            12,
+            9,
+            9
+          ],
+          "joint_kl": 923.3948971958633,
+          "expected_connections": 558.1912380347908,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 1403115648,
+          "proposal_work": 2189154304,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 6824,
+            "main_backward_proxy": 1266950656,
+            "aux_backward_proxy": 136164992
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 72.684466935,
+          "test": {
+            "accuracy": 0.9055555555555556,
+            "nll": 0.3125111325758335,
+            "conditional_nll": 1.1262428404645217,
+            "brier": 0.1456459592941165,
+            "ece": 0.022573276550964007,
+            "balanced_accuracy": 0.9049699699699701,
+            "macro_f1": 0.904753776264591,
+            "n": 360,
+            "counts": [
+              36,
+              36,
+              35,
+              37,
+              36,
+              37,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "bayes16",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "10853a1211c37c4308a02513a33523a4fe161b7b2069cbd3a76f8ff2b7879e2e",
+            "validation_sha256": "d33c3dc10720e99c30126f51dc0235819179b93ef5e5dab15e07b1d57baef0b9",
+            "evaluation_sha256": "db66f9f2784bc5bf8bbd3136408f3710c25c612a15e7b3ae1c1838feaa596574"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9973890339425587,
+            "nll": 0.06082816897141094,
+            "conditional_nll": 0.1581256688850286,
+            "brier": 0.01512579100315098,
+            "ece": 0.050186720378219085,
+            "balanced_accuracy": 0.997321005215742,
+            "macro_f1": 0.9973700223965286,
+            "n": 1149,
+            "counts": [
+              113,
+              117,
+              114,
+              117,
+              116,
+              116,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9756944444444444,
+            "nll": 0.1217865659889397,
+            "conditional_nll": 0.372942694116117,
+            "brier": 0.047978882882726226,
+            "ece": 0.05418166018956492,
+            "balanced_accuracy": 0.975615763546798,
+            "macro_f1": 0.9755995661600265,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1696,
+          "widths": [
+            16,
+            16,
+            16
+          ],
+          "joint_kl": 1506.135999040845,
+          "forward_proxy": 3473408000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 46.68260683999999,
+          "test": {
+            "accuracy": 0.9388888888888889,
+            "nll": 0.17387623685730566,
+            "conditional_nll": 0.6433662841011604,
+            "brier": 0.0792094194411152,
+            "ece": 0.036725089757404,
+            "balanced_accuracy": 0.9386336336336336,
+            "macro_f1": 0.9388234250851895,
+            "n": 360,
+            "counts": [
+              36,
+              36,
+              35,
+              37,
+              36,
+              37,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "logistic1",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "10853a1211c37c4308a02513a33523a4fe161b7b2069cbd3a76f8ff2b7879e2e",
+            "validation_sha256": "d33c3dc10720e99c30126f51dc0235819179b93ef5e5dab15e07b1d57baef0b9",
+            "evaluation_sha256": "db66f9f2784bc5bf8bbd3136408f3710c25c612a15e7b3ae1c1838feaa596574"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.0293640055218644,
+            "conditional_nll": 0.0293640055218644,
+            "brier": 0.006388691484679281,
+            "ece": 0.026848778599888823,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 1149,
+            "counts": [
+              113,
+              117,
+              114,
+              117,
+              116,
+              116,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9722222222222222,
+            "nll": 0.09943326940560868,
+            "conditional_nll": 0.09943326940560868,
+            "brier": 0.049685247113619206,
+            "ece": 0.025157273560691543,
+            "balanced_accuracy": 0.972167487684729,
+            "macro_f1": 0.9721440581772021,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 640,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            32
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.028044792999992296,
+          "test": {
+            "accuracy": 0.95,
+            "nll": 0.17361387255073335,
+            "conditional_nll": 0.17361387255073335,
+            "brier": 0.07503747761239783,
+            "ece": 0.012070470175542514,
+            "balanced_accuracy": 0.94998712998713,
+            "macro_f1": 0.9498649728645319,
+            "n": 360,
+            "counts": [
+              36,
+              36,
+              35,
+              37,
+              36,
+              37,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.13863489571852786,
+          "capacity_reduction": 0.3826650943396226
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.13889726002510017,
+          "capacity_reduction": -0.6359375
+        }
+      }
+    },
+    {
+      "task": "Digits10",
+      "block": 4,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "rcl",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "fb94aaf9ed25416c02601a34cb9db64d0c4b7a2c0dd4a8acf1070a33325555ce",
+            "validation_sha256": "4adeeaf81ace806e406f4a16ab671187700d56fb6a3815a42c0feb415e58d5e2",
+            "evaluation_sha256": "7f30481a7adcfd7b2cc93fe090a048444810ad4887588477f807a8449a09435a"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9939077458659704,
+            "nll": 0.07385667647442841,
+            "conditional_nll": 0.14201005573797199,
+            "brier": 0.02473390953222395,
+            "ece": 0.05422506159435596,
+            "balanced_accuracy": 0.9937875692310317,
+            "macro_f1": 0.9938424772028535,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9479166666666666,
+            "nll": 0.21240423165412892,
+            "conditional_nll": 0.6923477263639292,
+            "brier": 0.09280971687844773,
+            "ece": 0.039825288278078796,
+            "balanced_accuracy": 0.9477832512315271,
+            "macro_f1": 0.947611612708862,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 847,
+          "widths": [
+            9,
+            9,
+            10
+          ],
+          "joint_kl": 934.9938537453429,
+          "expected_connections": 617.4201696900716,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 1552570368,
+          "proposal_work": 2397373952,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 5444,
+            "main_backward_proxy": 1441001984,
+            "aux_backward_proxy": 111568384
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 70.94284247299998,
+          "test": {
+            "accuracy": 0.9388888888888889,
+            "nll": 0.2000737103446925,
+            "conditional_nll": 0.6299172227598419,
+            "brier": 0.09345231870681743,
+            "ece": 0.040200709543140874,
+            "balanced_accuracy": 0.9388631488631487,
+            "macro_f1": 0.9386665504399099,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "bayes16",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "fb94aaf9ed25416c02601a34cb9db64d0c4b7a2c0dd4a8acf1070a33325555ce",
+            "validation_sha256": "4adeeaf81ace806e406f4a16ab671187700d56fb6a3815a42c0feb415e58d5e2",
+            "evaluation_sha256": "7f30481a7adcfd7b2cc93fe090a048444810ad4887588477f807a8449a09435a"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9973890339425587,
+            "nll": 0.057779047702982624,
+            "conditional_nll": 0.15169005680181366,
+            "brier": 0.0149354482234559,
+            "ece": 0.04667842164057062,
+            "balanced_accuracy": 0.997321005215742,
+            "macro_f1": 0.9973627635593975,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9583333333333334,
+            "nll": 0.1697038351236889,
+            "conditional_nll": 0.6839819026535808,
+            "brier": 0.07041013364083609,
+            "ece": 0.0380955177528435,
+            "balanced_accuracy": 0.9581280788177338,
+            "macro_f1": 0.9580027899235342,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1696,
+          "widths": [
+            16,
+            16,
+            16
+          ],
+          "joint_kl": 1417.9779112173271,
+          "forward_proxy": 3473408000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 22.591479522000014,
+          "test": {
+            "accuracy": 0.9666666666666667,
+            "nll": 0.12841335218385538,
+            "conditional_nll": 0.48107594412627136,
+            "brier": 0.05518616421697315,
+            "ece": 0.04361270226799965,
+            "balanced_accuracy": 0.9664993564993566,
+            "macro_f1": 0.9665006568650197,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "logistic1",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "fb94aaf9ed25416c02601a34cb9db64d0c4b7a2c0dd4a8acf1070a33325555ce",
+            "validation_sha256": "4adeeaf81ace806e406f4a16ab671187700d56fb6a3815a42c0feb415e58d5e2",
+            "evaluation_sha256": "7f30481a7adcfd7b2cc93fe090a048444810ad4887588477f807a8449a09435a"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.028884225433969523,
+            "conditional_nll": 0.028884225433969523,
+            "brier": 0.00605788448426847,
+            "ece": 0.02652370335686899,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 1149,
+            "counts": [
+              114,
+              116,
+              113,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9583333333333334,
+            "nll": 0.13614711897917375,
+            "conditional_nll": 0.13614711897917375,
+            "brier": 0.06440091999169222,
+            "ece": 0.0260434860423056,
+            "balanced_accuracy": 0.9578817733990148,
+            "macro_f1": 0.9576525130820863,
+            "n": 288,
+            "counts": [
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 640,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            31
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.03443672200000947,
+          "test": {
+            "accuracy": 0.9722222222222222,
+            "nll": 0.10861661370717138,
+            "conditional_nll": 0.10861661370717138,
+            "brier": 0.050404184484585716,
+            "ece": 0.025820074014273966,
+            "balanced_accuracy": 0.9724431574431573,
+            "macro_f1": 0.9723321334068006,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.07166035816083713,
+          "capacity_reduction": 0.5005896226415094
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.09145709663752113,
+          "capacity_reduction": -0.32343750000000004
+        }
+      }
+    },
+    {
+      "task": "Digits10",
+      "block": 5,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "rcl",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "91b036b8dee39c5e89c57f40a01878c2dcfbfbfd4602d50821871f75500a42c2",
+            "validation_sha256": "ca80e0b07c9b6814d6655b431ec92031d5d73626108359e328f685e1f906a226",
+            "evaluation_sha256": "a1d876adf19448e14fb2c22c098c5a911b31090d9ee5337416739b6de2959c80"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9904264577893821,
+            "nll": 0.08607072951202169,
+            "conditional_nll": 0.14318808886093953,
+            "brier": 0.03138288914387877,
+            "ece": 0.052477679956688866,
+            "balanced_accuracy": 0.9903078329165286,
+            "macro_f1": 0.9903350020660374,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9409722222222222,
+            "nll": 0.23549214463240256,
+            "conditional_nll": 0.6831527290060587,
+            "brier": 0.10217144203314617,
+            "ece": 0.026228101097999383,
+            "balanced_accuracy": 0.9405172413793104,
+            "macro_f1": 0.9409985380389415,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 625,
+          "widths": [
+            7,
+            9,
+            6
+          ],
+          "joint_kl": 998.6580151204308,
+          "expected_connections": 624.9980566274032,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 1684893824,
+          "proposal_work": 2486124544,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 9092,
+            "main_backward_proxy": 1470685440,
+            "aux_backward_proxy": 214208384
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 71.63680150600001,
+          "test": {
+            "accuracy": 0.8972222222222223,
+            "nll": 0.26455818599601766,
+            "conditional_nll": 0.7294618981762679,
+            "brier": 0.1293314630360996,
+            "ece": 0.03799336719922674,
+            "balanced_accuracy": 0.8964114114114115,
+            "macro_f1": 0.895846383223545,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "bayes16",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "91b036b8dee39c5e89c57f40a01878c2dcfbfbfd4602d50821871f75500a42c2",
+            "validation_sha256": "ca80e0b07c9b6814d6655b431ec92031d5d73626108359e328f685e1f906a226",
+            "evaluation_sha256": "a1d876adf19448e14fb2c22c098c5a911b31090d9ee5337416739b6de2959c80"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9965187119234117,
+            "nll": 0.06235212495503805,
+            "conditional_nll": 0.15464799960325998,
+            "brier": 0.017204627696981695,
+            "ece": 0.047626002585987245,
+            "balanced_accuracy": 0.9964277320799061,
+            "macro_f1": 0.9964685412144301,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9652777777777778,
+            "nll": 0.13737065187424477,
+            "conditional_nll": 0.6247008490876981,
+            "brier": 0.05942224645517976,
+            "ece": 0.04189602474727608,
+            "balanced_accuracy": 0.9651477832512315,
+            "macro_f1": 0.9652509954286386,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 1696,
+          "widths": [
+            16,
+            16,
+            16
+          ],
+          "joint_kl": 1444.0599933925864,
+          "forward_proxy": 3473408000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 32.33768270099999,
+          "test": {
+            "accuracy": 0.9527777777777777,
+            "nll": 0.15916884812370163,
+            "conditional_nll": 0.6001509239275428,
+            "brier": 0.07212109375417,
+            "ece": 0.05489959764476826,
+            "balanced_accuracy": 0.9524517374517375,
+            "macro_f1": 0.9526162377774451,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Digits10",
+          "config": "logistic1",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "91b036b8dee39c5e89c57f40a01878c2dcfbfbfd4602d50821871f75500a42c2",
+            "validation_sha256": "ca80e0b07c9b6814d6655b431ec92031d5d73626108359e328f685e1f906a226",
+            "evaluation_sha256": "a1d876adf19448e14fb2c22c098c5a911b31090d9ee5337416739b6de2959c80"
+          },
+          "input_dim": 64,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9982593559617058,
+            "nll": 0.030827349982750166,
+            "conditional_nll": 0.030827349982750166,
+            "brier": 0.007097084663709944,
+            "ece": 0.027402554013643412,
+            "balanced_accuracy": 0.9982295338817078,
+            "macro_f1": 0.9982561136252599,
+            "n": 1149,
+            "counts": [
+              113,
+              116,
+              114,
+              117,
+              116,
+              117,
+              116,
+              114,
+              111,
+              115
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9548611111111112,
+            "nll": 0.11596239407252495,
+            "conditional_nll": 0.11596239407252495,
+            "brier": 0.056642992088541524,
+            "ece": 0.02722394156943362,
+            "balanced_accuracy": 0.9546798029556651,
+            "macro_f1": 0.9546820898708825,
+            "n": 288,
+            "counts": [
+              29,
+              29,
+              28,
+              29,
+              29,
+              29,
+              29,
+              29,
+              28,
+              29
+            ]
+          },
+          "connections": 640,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            29
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.0427823720000049,
+          "test": {
+            "accuracy": 0.9611111111111111,
+            "nll": 0.12854270590706918,
+            "conditional_nll": 0.12854270590706918,
+            "brier": 0.056763711276004,
+            "ece": 0.02286441256068436,
+            "balanced_accuracy": 0.9610231660231661,
+            "macro_f1": 0.9611762845056472,
+            "n": 360,
+            "counts": [
+              36,
+              37,
+              35,
+              37,
+              36,
+              36,
+              36,
+              36,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.10538933787231602,
+          "capacity_reduction": 0.6314858490566038
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.13601548008894848,
+          "capacity_reduction": 0.0234375
+        }
+      }
+    },
+    {
+      "task": "Wine3",
+      "block": 1,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "rcl",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f30402e7c739bbd28e1eb4b944b28c3d3f1772f7dad0cd835ef225ecbfe28c41",
+            "validation_sha256": "f5af97f678ed1e3b53136b5473b8b392ba42629fcf9dfc9369179d62f2bf7081",
+            "evaluation_sha256": "3525fc503d76b487b0b504ec50c1b44aa49a59464a1d51c186617cbc33b6983b"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.06349326529107964,
+            "conditional_nll": 0.12462382966398704,
+            "brier": 0.015790668624175556,
+            "ece": 0.05806361176556354,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.12196054426489171,
+            "conditional_nll": 0.3982266431453513,
+            "brier": 0.051348757797784535,
+            "ece": 0.10099035051184133,
+            "balanced_accuracy": 0.9629629629629629,
+            "macro_f1": 0.9670588235294119,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 72,
+          "widths": [
+            3,
+            3,
+            4
+          ],
+          "joint_kl": 65.08200684474622,
+          "expected_connections": 43.84430238731943,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 154461696,
+          "proposal_work": 103230472,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 2040,
+            "main_backward_proxy": 146521600,
+            "aux_backward_proxy": 7940096
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 42.705590937,
+          "test": {
+            "accuracy": 1.0,
+            "nll": 0.055609517394302185,
+            "conditional_nll": 0.11202111632199713,
+            "brier": 0.01689001024195434,
+            "ece": 0.049823997105305766,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "bayes8",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f30402e7c739bbd28e1eb4b944b28c3d3f1772f7dad0cd835ef225ecbfe28c41",
+            "validation_sha256": "f5af97f678ed1e3b53136b5473b8b392ba42629fcf9dfc9369179d62f2bf7081",
+            "evaluation_sha256": "3525fc503d76b487b0b504ec50c1b44aa49a59464a1d51c186617cbc33b6983b"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.046423116219230724,
+            "conditional_nll": 0.14758518639909007,
+            "brier": 0.012143449451083616,
+            "ece": 0.041836500648519154,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.14901135017666842,
+            "conditional_nll": 0.7479735189074452,
+            "brier": 0.08300405219769097,
+            "ece": 0.09788767783765098,
+            "balanced_accuracy": 0.9629629629629629,
+            "macro_f1": 0.9670588235294119,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 256,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "joint_kl": 99.82237786863216,
+          "forward_proxy": 524288000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 26.036754023,
+          "test": {
+            "accuracy": 0.9722222222222222,
+            "nll": 0.04125125545887463,
+            "conditional_nll": 0.12339795646780893,
+            "brier": 0.01673328732770334,
+            "ece": 0.03299466166314101,
+            "balanced_accuracy": 0.9761904761904763,
+            "macro_f1": 0.9717813051146384,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "logistic10",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f30402e7c739bbd28e1eb4b944b28c3d3f1772f7dad0cd835ef225ecbfe28c41",
+            "validation_sha256": "f5af97f678ed1e3b53136b5473b8b392ba42629fcf9dfc9369179d62f2bf7081",
+            "evaluation_sha256": "3525fc503d76b487b0b504ec50c1b44aa49a59464a1d51c186617cbc33b6983b"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.008415227113351386,
+            "conditional_nll": 0.008415227113351386,
+            "brier": 0.0008382777149850309,
+            "ece": 0.008177202238021661,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9310344827586207,
+            "nll": 0.1108636790400903,
+            "conditional_nll": 0.1108636790400903,
+            "brier": 0.0746101031559523,
+            "ece": 0.04272808592235055,
+            "balanced_accuracy": 0.9351851851851851,
+            "macro_f1": 0.9330065359477123,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 39,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            18
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.017521549999997887,
+          "test": {
+            "accuracy": 1.0,
+            "nll": 0.02009464381478461,
+            "conditional_nll": 0.02009464381478461,
+            "brier": 0.012651557616695598,
+            "ece": 0.015330780564369564,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": true,
+          "nll_gap": 0.014358261935427552,
+          "capacity_reduction": 0.71875
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.035514873579517575,
+          "capacity_reduction": -0.8461538461538463
+        }
+      }
+    },
+    {
+      "task": "Wine3",
+      "block": 2,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "rcl",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "d4c8f033cc1ea401d2cd0e47165c45b8fd1e6c2ee78092d892a1c5d05928d9ae",
+            "validation_sha256": "d39eef3ef33e06da7e2d2f209915ce90d125183ad553238e192f3450da766950",
+            "evaluation_sha256": "263518da3fd79456d122ac8a064c984114933a3b726734e52bac77710a63cba9"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.04774422465323751,
+            "conditional_nll": 0.10304251099398633,
+            "brier": 0.008022180009244026,
+            "ece": 0.04470138212191724,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.13608229245693704,
+            "conditional_nll": 0.2903500519777047,
+            "brier": 0.061683115214899324,
+            "ece": 0.05461266050932688,
+            "balanced_accuracy": 0.9722222222222222,
+            "macro_f1": 0.9679633867276888,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 72,
+          "widths": [
+            3,
+            3,
+            4
+          ],
+          "joint_kl": 59.894495466664196,
+          "expected_connections": 47.568433402736105,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 176358912,
+          "proposal_work": 112800216,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 2588,
+            "main_backward_proxy": 165411072,
+            "aux_backward_proxy": 10947840
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 63.213089762,
+          "test": {
+            "accuracy": 1.0,
+            "nll": 0.05225800142198236,
+            "conditional_nll": 0.10008737560865383,
+            "brier": 0.008476318063331687,
+            "ece": 0.049091983964779186,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "bayes8",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "d4c8f033cc1ea401d2cd0e47165c45b8fd1e6c2ee78092d892a1c5d05928d9ae",
+            "validation_sha256": "d39eef3ef33e06da7e2d2f209915ce90d125183ad553238e192f3450da766950",
+            "evaluation_sha256": "263518da3fd79456d122ac8a064c984114933a3b726734e52bac77710a63cba9"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 0.9911504424778761,
+            "nll": 0.04215998089343096,
+            "conditional_nll": 0.1911108816214123,
+            "brier": 0.010089114535167781,
+            "ece": 0.03734283334518103,
+            "balanced_accuracy": 0.9925925925925926,
+            "macro_f1": 0.9907902007736231,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.10522316343614758,
+            "conditional_nll": 0.492502160288959,
+            "brier": 0.04858695127649528,
+            "ece": 0.0672614445192477,
+            "balanced_accuracy": 0.9722222222222222,
+            "macro_f1": 0.9658994032395567,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 256,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "joint_kl": 100.16208032923815,
+          "forward_proxy": 524288000,
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 25.805011436,
+          "test": {
+            "accuracy": 1.0,
+            "nll": 0.03529123145939916,
+            "conditional_nll": 0.19457023720949038,
+            "brier": 0.0062367090922565045,
+            "ece": 0.033104579380409324,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "logistic10",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "d4c8f033cc1ea401d2cd0e47165c45b8fd1e6c2ee78092d892a1c5d05928d9ae",
+            "validation_sha256": "d39eef3ef33e06da7e2d2f209915ce90d125183ad553238e192f3450da766950",
+            "evaluation_sha256": "263518da3fd79456d122ac8a064c984114933a3b726734e52bac77710a63cba9"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.006786421191568543,
+            "conditional_nll": 0.006786421191568543,
+            "brier": 0.00043929012374660064,
+            "ece": 0.006666077467797571,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.08158215701377199,
+            "conditional_nll": 0.08158215701377199,
+            "brier": 0.04079256267452015,
+            "ece": 0.04278025325546146,
+            "balanced_accuracy": 0.9722222222222222,
+            "macro_f1": 0.9658994032395567,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 39,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            19
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.017320578999999725,
+          "test": {
+            "accuracy": 1.0,
+            "nll": 0.007806470368737672,
+            "conditional_nll": 0.007806470368737672,
+            "brier": 0.0008258869481494545,
+            "ece": 0.007559360400575699,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.0169667699625832,
+          "capacity_reduction": 0.71875
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.04445153105324469,
+          "capacity_reduction": -0.8461538461538463
+        }
+      }
+    },
+    {
+      "task": "Wine3",
+      "block": 3,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "rcl",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "da80877a4e424ced8ad157e9930b312aed35c8d89f2a103840b6606eb19bfaf5",
+            "validation_sha256": "543b39bc8fa7601c73e7af8164dd0f5225b8f1986fbe382587c8089b164ef59d",
+            "evaluation_sha256": "36a0801cc3819d4fea35e1b42a3d23dea82ac3252e001cedbe9407188f52b171"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.06306888264526357,
+            "conditional_nll": 0.10712034455392193,
+            "brier": 0.013226276107180534,
+            "ece": 0.05853529248261888,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 1.0,
+            "nll": 0.07206382974038925,
+            "conditional_nll": 0.22365997572218088,
+            "brier": 0.019980021445711534,
+            "ece": 0.06395299514190561,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 79,
+          "widths": [
+            3,
+            4,
+            4
+          ],
+          "joint_kl": 57.10786968492994,
+          "expected_connections": 44.24768681511824,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 150480128,
+          "proposal_work": 105751728,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 1132,
+            "main_backward_proxy": 146276608,
+            "aux_backward_proxy": 4203520
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 42.088471631000004,
+          "test": {
+            "accuracy": 0.9722222222222222,
+            "nll": 0.1767031332428962,
+            "conditional_nll": 0.33262458417321594,
+            "brier": 0.07507773497527498,
+            "ece": 0.0983310384631,
+            "balanced_accuracy": 0.9761904761904763,
+            "macro_f1": 0.9717813051146384,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "bayes8",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "da80877a4e424ced8ad157e9930b312aed35c8d89f2a103840b6606eb19bfaf5",
+            "validation_sha256": "543b39bc8fa7601c73e7af8164dd0f5225b8f1986fbe382587c8089b164ef59d",
+            "evaluation_sha256": "36a0801cc3819d4fea35e1b42a3d23dea82ac3252e001cedbe9407188f52b171"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.026880666326903186,
+            "conditional_nll": 0.09720250706246153,
+            "brier": 0.004141111506038034,
+            "ece": 0.025491666068767502,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 1.0,
+            "nll": 0.04079533232061965,
+            "conditional_nll": 0.30238546076182343,
+            "brier": 0.013014342362828349,
+            "ece": 0.035583867514560975,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 256,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "joint_kl": 98.25040193756972,
+          "forward_proxy": 524288000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 39.386855785999984,
+          "test": {
+            "accuracy": 0.9444444444444444,
+            "nll": 0.1364746591064431,
+            "conditional_nll": 0.5831467061995416,
+            "brier": 0.06745881652901059,
+            "ece": 0.05812107973620084,
+            "balanced_accuracy": 0.9523809523809524,
+            "macro_f1": 0.9440559440559441,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "logistic10",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "da80877a4e424ced8ad157e9930b312aed35c8d89f2a103840b6606eb19bfaf5",
+            "validation_sha256": "543b39bc8fa7601c73e7af8164dd0f5225b8f1986fbe382587c8089b164ef59d",
+            "evaluation_sha256": "36a0801cc3819d4fea35e1b42a3d23dea82ac3252e001cedbe9407188f52b171"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.0068037440230280825,
+            "conditional_nll": 0.0068037440230280825,
+            "brier": 0.00042053933349280064,
+            "ece": 0.006688189596881777,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 1.0,
+            "nll": 0.016125763301211845,
+            "conditional_nll": 0.016125763301211845,
+            "brier": 0.007292847375008192,
+            "ece": 0.013792775463050369,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 39,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            16
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.01648822599999278,
+          "test": {
+            "accuracy": 0.9444444444444444,
+            "nll": 0.17747400134982938,
+            "conditional_nll": 0.17747400134982938,
+            "brier": 0.07898895180223181,
+            "ece": 0.04991691510672791,
+            "balanced_accuracy": 0.9523809523809524,
+            "macro_f1": 0.9440559440559441,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.040228474136453085,
+          "capacity_reduction": 0.69140625
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": -0.0007708681069331924,
+          "capacity_reduction": -1.0256410256410255
+        }
+      }
+    },
+    {
+      "task": "Wine3",
+      "block": 4,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "rcl",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "ed8945090da6ab9e709707bcb6f2a1f0ff8d766e8a27bf550beaf2d68222e15f",
+            "validation_sha256": "0121fa5de5e48643711732565a0c0a24b93ac53d4ee9d9ad46a9ed69de707476",
+            "evaluation_sha256": "c66b2fc19efc05a2795241e3a625f8d11054219f1130bdfb16f60cd0664a7367"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.07446796681260585,
+            "conditional_nll": 0.11418503786608934,
+            "brier": 0.013662107252148994,
+            "ece": 0.06992392540053943,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9310344827586207,
+            "nll": 0.16293033047281222,
+            "conditional_nll": 0.25456454771543136,
+            "brier": 0.08545351759162295,
+            "ece": 0.09903421838179652,
+            "balanced_accuracy": 0.9444444444444445,
+            "macro_f1": 0.9326599326599326,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 72,
+          "widths": [
+            3,
+            4,
+            3
+          ],
+          "joint_kl": 61.563438570526245,
+          "expected_connections": 42.47280081062588,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 228483712,
+          "proposal_work": 163520266,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 7792,
+            "main_backward_proxy": 197923328,
+            "aux_backward_proxy": 30560384
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 73.62102524499998,
+          "test": {
+            "accuracy": 0.9722222222222222,
+            "nll": 0.12168631471011783,
+            "conditional_nll": 0.29048917485499093,
+            "brier": 0.04930847186372175,
+            "ece": 0.06704205392806915,
+            "balanced_accuracy": 0.9666666666666667,
+            "macro_f1": 0.9709618874773139,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "bayes8",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "ed8945090da6ab9e709707bcb6f2a1f0ff8d766e8a27bf550beaf2d68222e15f",
+            "validation_sha256": "0121fa5de5e48643711732565a0c0a24b93ac53d4ee9d9ad46a9ed69de707476",
+            "evaluation_sha256": "c66b2fc19efc05a2795241e3a625f8d11054219f1130bdfb16f60cd0664a7367"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.028361188113553197,
+            "conditional_nll": 0.13385232368699038,
+            "brier": 0.004293891452848841,
+            "ece": 0.026908177895896432,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9310344827586207,
+            "nll": 0.17545555124017295,
+            "conditional_nll": 0.9038244743115856,
+            "brier": 0.09510036788946763,
+            "ece": 0.046154069169242556,
+            "balanced_accuracy": 0.9444444444444445,
+            "macro_f1": 0.9326599326599326,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 256,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "joint_kl": 99.01820684899324,
+          "forward_proxy": 524288000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 30.48382146899999,
+          "test": {
+            "accuracy": 0.9166666666666666,
+            "nll": 0.10225655475743449,
+            "conditional_nll": 0.53944972196491,
+            "brier": 0.05387856395478042,
+            "ece": 0.06295372457220672,
+            "balanced_accuracy": 0.919047619047619,
+            "macro_f1": 0.9153439153439153,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "logistic10",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "ed8945090da6ab9e709707bcb6f2a1f0ff8d766e8a27bf550beaf2d68222e15f",
+            "validation_sha256": "0121fa5de5e48643711732565a0c0a24b93ac53d4ee9d9ad46a9ed69de707476",
+            "evaluation_sha256": "c66b2fc19efc05a2795241e3a625f8d11054219f1130bdfb16f60cd0664a7367"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.006834858789880244,
+            "conditional_nll": 0.006834858789880244,
+            "brier": 0.0004904519714481251,
+            "ece": 0.00670133977290166,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9310344827586207,
+            "nll": 0.1826487446847608,
+            "conditional_nll": 0.1826487446847608,
+            "brier": 0.11072575361468882,
+            "ece": 0.0495387591624533,
+            "balanced_accuracy": 0.9444444444444445,
+            "macro_f1": 0.9326599326599326,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 39,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            16
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.011573158000004469,
+          "test": {
+            "accuracy": 0.9166666666666666,
+            "nll": 0.09531421432987201,
+            "conditional_nll": 0.09531421432987201,
+            "brier": 0.06332119449328887,
+            "ece": 0.051321105171095394,
+            "balanced_accuracy": 0.919047619047619,
+            "macro_f1": 0.9162962962962963,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.01942975995268334,
+          "capacity_reduction": 0.71875
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.026372100380245816,
+          "capacity_reduction": -0.8461538461538463
+        }
+      }
+    },
+    {
+      "task": "Wine3",
+      "block": 5,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "rcl",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "c1ba086e0da69d4b878106269ab6410f1150252ddb6d91ced51f794747ff104f",
+            "validation_sha256": "43e3eec73aa128cd4a4adc549c13bf6acadea797512ac407e959cf236fd8e525",
+            "evaluation_sha256": "7a64ea50d90117135d8bd7fd3274071e755a57c9703bcfc52935ba677aea12f7"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.047748389364198694,
+            "conditional_nll": 0.0860957479827888,
+            "brier": 0.00861193590188195,
+            "ece": 0.04492376176479079,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9655172413793104,
+            "nll": 0.11014140993323669,
+            "conditional_nll": 0.37922400399995765,
+            "brier": 0.04413039871210949,
+            "ece": 0.0860194025934369,
+            "balanced_accuracy": 0.9583333333333334,
+            "macro_f1": 0.9644444444444445,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 66,
+          "widths": [
+            3,
+            3,
+            3
+          ],
+          "joint_kl": 65.35319615993245,
+          "expected_connections": 43.082392157662035,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 159460352,
+          "proposal_work": 103437488,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 1964,
+            "main_backward_proxy": 150287616,
+            "aux_backward_proxy": 9172736
+          },
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 29.651372642,
+          "test": {
+            "accuracy": 0.8888888888888888,
+            "nll": 0.2071959278917142,
+            "conditional_nll": 0.5959252201519101,
+            "brier": 0.11407781971012608,
+            "ece": 0.09211350981236467,
+            "balanced_accuracy": 0.9047619047619048,
+            "macro_f1": 0.8876328502415459,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "bayes8",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "c1ba086e0da69d4b878106269ab6410f1150252ddb6d91ced51f794747ff104f",
+            "validation_sha256": "43e3eec73aa128cd4a4adc549c13bf6acadea797512ac407e959cf236fd8e525",
+            "evaluation_sha256": "7a64ea50d90117135d8bd7fd3274071e755a57c9703bcfc52935ba677aea12f7"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.02921680577564847,
+            "conditional_nll": 0.12906991810652713,
+            "brier": 0.004417176471496216,
+            "ece": 0.027673879325996086,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 1.0,
+            "nll": 0.0744885906896549,
+            "conditional_nll": 0.5302653790193705,
+            "brier": 0.02845494209232433,
+            "ece": 0.06270677147023512,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 256,
+          "widths": [
+            8,
+            8,
+            8
+          ],
+          "joint_kl": 96.97691288419065,
+          "forward_proxy": 524288000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 39.061382855000005,
+          "test": {
+            "accuracy": 0.9166666666666666,
+            "nll": 0.17378366139161672,
+            "conditional_nll": 1.1889376717206956,
+            "brier": 0.10284823203051945,
+            "ece": 0.07253248614017925,
+            "balanced_accuracy": 0.9285714285714285,
+            "macro_f1": 0.9163636363636364,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "Wine3",
+          "config": "logistic10",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "c1ba086e0da69d4b878106269ab6410f1150252ddb6d91ced51f794747ff104f",
+            "validation_sha256": "43e3eec73aa128cd4a4adc549c13bf6acadea797512ac407e959cf236fd8e525",
+            "evaluation_sha256": "7a64ea50d90117135d8bd7fd3274071e755a57c9703bcfc52935ba677aea12f7"
+          },
+          "input_dim": 13,
+          "classes": 3,
+          "train": {
+            "accuracy": 1.0,
+            "nll": 0.006346282276040546,
+            "conditional_nll": 0.006346282276040546,
+            "brier": 0.00041546500766232206,
+            "ece": 0.006232427900501936,
+            "balanced_accuracy": 1.0,
+            "macro_f1": 1.0,
+            "n": 113,
+            "counts": [
+              38,
+              45,
+              30
+            ]
+          },
+          "validation": {
+            "accuracy": 0.9310344827586207,
+            "nll": 0.0822270146626181,
+            "conditional_nll": 0.0822270146626181,
+            "brier": 0.050469862284362316,
+            "ece": 0.061938259509588714,
+            "balanced_accuracy": 0.9305555555555555,
+            "macro_f1": 0.9305555555555555,
+            "n": 29,
+            "counts": [
+              9,
+              12,
+              8
+            ]
+          },
+          "connections": 39,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            16
+          ],
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 0.015767596000003437,
+          "test": {
+            "accuracy": 0.8888888888888888,
+            "nll": 0.20896206961919686,
+            "conditional_nll": 0.20896206961919686,
+            "brier": 0.14013826079607675,
+            "ece": 0.09510474712952005,
+            "balanced_accuracy": 0.9047619047619048,
+            "macro_f1": 0.8876328502415459,
+            "n": 36,
+            "counts": [
+              12,
+              14,
+              10
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.03341226650009749,
+          "capacity_reduction": 0.7421875
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": -0.0017661417274826563,
+          "capacity_reduction": -0.6923076923076923
+        }
+      }
+    },
+    {
+      "task": "FashionMNIST",
+      "block": 1,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "rcl",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "9656d5de0ce6732ddc6e4581ca9c224e13bd2040a93117f2f1d8a71c7b6c5f78",
+            "validation_sha256": "b012cca738331a06ca11367cfaca62fa478a96d082bbe95ddce2d9b8d8071b0c",
+            "evaluation_sha256": "ad2cc4f34fe810578721dad6e9409551176840f4651b04b14f7e67a06bce049f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9138333333333334,
+            "nll": 0.23114029005849077,
+            "conditional_nll": 0.24506364243783474,
+            "brier": 0.12355567429235725,
+            "ece": 0.009447809268326784,
+            "balanced_accuracy": 0.9138333333333332,
+            "macro_f1": 0.9130542720558349,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8155,
+            "nll": 0.6237961811617435,
+            "conditional_nll": 0.6837398933786174,
+            "brier": 0.26180316515895696,
+            "ece": 0.07218433869512242,
+            "balanced_accuracy": 0.8154999999999999,
+            "macro_f1": 0.8146784013763645,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 6330,
+          "widths": [
+            25,
+            30,
+            17
+          ],
+          "joint_kl": 12250.859562145391,
+          "expected_connections": 4869.8472940525735,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 14377907328,
+          "proposal_work": 16192786432,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 32000,
+            "main_backward_proxy": 9585271552,
+            "aux_backward_proxy": 4792635776
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 124.24620726699999,
+          "test": {
+            "accuracy": 0.8165,
+            "nll": 0.6709272444860099,
+            "conditional_nll": 0.7379705898185803,
+            "brier": 0.27836750977551167,
+            "ece": 0.07885314147880254,
+            "balanced_accuracy": 0.8164999999999999,
+            "macro_f1": 0.8159394833487129,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "bayes48",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "9656d5de0ce6732ddc6e4581ca9c224e13bd2040a93117f2f1d8a71c7b6c5f78",
+            "validation_sha256": "b012cca738331a06ca11367cfaca62fa478a96d082bbe95ddce2d9b8d8071b0c",
+            "evaluation_sha256": "ad2cc4f34fe810578721dad6e9409551176840f4651b04b14f7e67a06bce049f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9805,
+            "nll": 0.05854820441519203,
+            "conditional_nll": 0.06766292161774587,
+            "brier": 0.029968949035781487,
+            "ece": 0.016527932034604592,
+            "balanced_accuracy": 0.9804999999999999,
+            "macro_f1": 0.9805047609221902,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8485,
+            "nll": 0.5592455099312676,
+            "conditional_nll": 0.7926182386065225,
+            "brier": 0.22461197742914663,
+            "ece": 0.07339293017062538,
+            "balanced_accuracy": 0.8484999999999999,
+            "macro_f1": 0.8480296316154909,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 14496,
+          "widths": [
+            48,
+            48,
+            48
+          ],
+          "joint_kl": 30826.87187169285,
+          "forward_proxy": 29687808000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 111.319580653,
+          "test": {
+            "accuracy": 0.833,
+            "nll": 0.6875657888798088,
+            "conditional_nll": 0.9987898794853111,
+            "brier": 0.2557155299633159,
+            "ece": 0.09739106195829048,
+            "balanced_accuracy": 0.833,
+            "macro_f1": 0.8329664274263642,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "logistic01",
+          "block": 1,
+          "split": 20261701,
+          "seed": 10301,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "9656d5de0ce6732ddc6e4581ca9c224e13bd2040a93117f2f1d8a71c7b6c5f78",
+            "validation_sha256": "b012cca738331a06ca11367cfaca62fa478a96d082bbe95ddce2d9b8d8071b0c",
+            "evaluation_sha256": "ad2cc4f34fe810578721dad6e9409551176840f4651b04b14f7e67a06bce049f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8766666666666667,
+            "nll": 0.3612383144609383,
+            "conditional_nll": 0.3612383144609383,
+            "brier": 0.18294004707563682,
+            "ece": 0.04444905218438043,
+            "balanced_accuracy": 0.8766666666666666,
+            "macro_f1": 0.8757579968270932,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8235,
+            "nll": 0.5148362714800987,
+            "conditional_nll": 0.5148362714800987,
+            "brier": 0.25342246042879024,
+            "ece": 0.008995085752136214,
+            "balanced_accuracy": 0.8234999999999999,
+            "macro_f1": 0.8233926126712168,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 1960,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            223
+          ],
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 1.4695362479999972,
+          "test": {
+            "accuracy": 0.817,
+            "nll": 0.5477787403984397,
+            "conditional_nll": 0.5477787403984397,
+            "brier": 0.26520597413675806,
+            "ece": 0.020055296832453332,
+            "balanced_accuracy": 0.817,
+            "macro_f1": 0.8162197227997741,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": -0.01663854439379886,
+          "capacity_reduction": 0.5633278145695364
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.12314850408757028,
+          "capacity_reduction": -2.229591836734694
+        }
+      }
+    },
+    {
+      "task": "FashionMNIST",
+      "block": 2,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "rcl",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f650e94fa7e8343bc8fd005f315cee086decdc536c73019111bceac77678768c",
+            "validation_sha256": "ae6eade96318d68d8ff5006be380f3c2ba02b77b39cb997b10a9b74f115f9cf5",
+            "evaluation_sha256": "d4e8e0689243064868fd63b9c1420c13864e8a3149f74283de7f40fb3dfe1169"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8936666666666667,
+            "nll": 0.2797690587286852,
+            "conditional_nll": 0.2922084934910254,
+            "brier": 0.1503378837326968,
+            "ece": 0.007767070246191207,
+            "balanced_accuracy": 0.8936666666666667,
+            "macro_f1": 0.8930092532608851,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8235,
+            "nll": 0.6722717024455652,
+            "conditional_nll": 0.8050524183146877,
+            "brier": 0.25841098084993663,
+            "ece": 0.061515529904855065,
+            "balanced_accuracy": 0.8235000000000001,
+            "macro_f1": 0.8227755584379233,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 4630,
+          "widths": [
+            20,
+            16,
+            15
+          ],
+          "joint_kl": 9774.93294481763,
+          "expected_connections": 3668.533883675562,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 12628712832,
+          "proposal_work": 14437165056,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 32000,
+            "main_backward_proxy": 8419141888,
+            "aux_backward_proxy": 4209570944
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 101.57298879399605,
+          "test": {
+            "accuracy": 0.8245,
+            "nll": 0.6664725378128505,
+            "conditional_nll": 0.7623111681202335,
+            "brier": 0.2648137606046025,
+            "ece": 0.06354332960883728,
+            "balanced_accuracy": 0.8244999999999999,
+            "macro_f1": 0.8229538147248097,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "bayes48",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f650e94fa7e8343bc8fd005f315cee086decdc536c73019111bceac77678768c",
+            "validation_sha256": "ae6eade96318d68d8ff5006be380f3c2ba02b77b39cb997b10a9b74f115f9cf5",
+            "evaluation_sha256": "d4e8e0689243064868fd63b9c1420c13864e8a3149f74283de7f40fb3dfe1169"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9826666666666667,
+            "nll": 0.06120758753746708,
+            "conditional_nll": 0.07296712928961278,
+            "brier": 0.029563939248039375,
+            "ece": 0.020706280789795767,
+            "balanced_accuracy": 0.9826666666666666,
+            "macro_f1": 0.9825825530351306,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8565,
+            "nll": 0.6593045514779979,
+            "conditional_nll": 1.0149345111967958,
+            "brier": 0.22470732017905204,
+            "ece": 0.0698349830410321,
+            "balanced_accuracy": 0.8564999999999999,
+            "macro_f1": 0.8564264024266457,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 14496,
+          "widths": [
+            48,
+            48,
+            48
+          ],
+          "joint_kl": 30367.090738512168,
+          "forward_proxy": 29687808000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 98.09979514500446,
+          "test": {
+            "accuracy": 0.844,
+            "nll": 0.6315088412518435,
+            "conditional_nll": 0.9801786845713806,
+            "brier": 0.24009714155047537,
+            "ece": 0.07836606859532347,
+            "balanced_accuracy": 0.844,
+            "macro_f1": 0.8434223431221366,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "logistic01",
+          "block": 2,
+          "split": 20261702,
+          "seed": 10302,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "f650e94fa7e8343bc8fd005f315cee086decdc536c73019111bceac77678768c",
+            "validation_sha256": "ae6eade96318d68d8ff5006be380f3c2ba02b77b39cb997b10a9b74f115f9cf5",
+            "evaluation_sha256": "d4e8e0689243064868fd63b9c1420c13864e8a3149f74283de7f40fb3dfe1169"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8711666666666666,
+            "nll": 0.3671745691559248,
+            "conditional_nll": 0.3671745691559248,
+            "brier": 0.1898156529013023,
+            "ece": 0.041853062208339925,
+            "balanced_accuracy": 0.8711666666666668,
+            "macro_f1": 0.8704346203403661,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8365,
+            "nll": 0.5509506447560235,
+            "conditional_nll": 0.5509506447560235,
+            "brier": 0.24308213633949044,
+            "ece": 0.020124652740711874,
+            "balanced_accuracy": 0.8365,
+            "macro_f1": 0.8357631247944642,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 1960,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            227
+          ],
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 1.8492624050049926,
+          "test": {
+            "accuracy": 0.818,
+            "nll": 0.527091505725301,
+            "conditional_nll": 0.527091505725301,
+            "brier": 0.26269927831884266,
+            "ece": 0.01855948756318067,
+            "balanced_accuracy": 0.818,
+            "macro_f1": 0.8171940281341407,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.03496369656100706,
+          "capacity_reduction": 0.6806015452538632
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.1393810320875496,
+          "capacity_reduction": -1.3622448979591835
+        }
+      }
+    },
+    {
+      "task": "FashionMNIST",
+      "block": 3,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "rcl",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "45d8d256f8b725f28b099a9b1844ea797ff788164125275631d7ead19c99a4b3",
+            "validation_sha256": "c1ac2ac30693ae0c0051192f441fb9adbb12003088cca2de635a9d974c357fd9",
+            "evaluation_sha256": "52176133b3ae3cf288134b108fa2a3cabffb65f91d9bbe58eaaf26d80dc64704"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9275,
+            "nll": 0.21502378959024773,
+            "conditional_nll": 0.22501510288967647,
+            "brier": 0.11065946023123419,
+            "ece": 0.020201864144063667,
+            "balanced_accuracy": 0.9274999999999999,
+            "macro_f1": 0.9275922609262466,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8325,
+            "nll": 0.5450111093937917,
+            "conditional_nll": 0.6081371188485737,
+            "brier": 0.24198659906137437,
+            "ece": 0.06647589747386505,
+            "balanced_accuracy": 0.8325000000000001,
+            "macro_f1": 0.8331666926743079,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 7010,
+          "widths": [
+            25,
+            30,
+            34
+          ],
+          "joint_kl": 11697.053529880171,
+          "expected_connections": 4715.474164811969,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 16177088256,
+          "proposal_work": 18039018240,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 32000,
+            "main_backward_proxy": 10784725504,
+            "aux_backward_proxy": 5392362752
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 115.40704499700223,
+          "test": {
+            "accuracy": 0.8295,
+            "nll": 0.6208885991216746,
+            "conditional_nll": 0.685752402889139,
+            "brier": 0.2593197498910608,
+            "ece": 0.06186236597246156,
+            "balanced_accuracy": 0.8295,
+            "macro_f1": 0.8305511269251677,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "bayes48",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "45d8d256f8b725f28b099a9b1844ea797ff788164125275631d7ead19c99a4b3",
+            "validation_sha256": "c1ac2ac30693ae0c0051192f441fb9adbb12003088cca2de635a9d974c357fd9",
+            "evaluation_sha256": "52176133b3ae3cf288134b108fa2a3cabffb65f91d9bbe58eaaf26d80dc64704"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.979,
+            "nll": 0.0661962658735231,
+            "conditional_nll": 0.07567722363409271,
+            "brier": 0.034176601180027084,
+            "ece": 0.015938881251758293,
+            "balanced_accuracy": 0.9790000000000001,
+            "macro_f1": 0.9790137573219553,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8595,
+            "nll": 0.5854005673394986,
+            "conditional_nll": 0.858865992033227,
+            "brier": 0.21787382234524955,
+            "ece": 0.06977621557860711,
+            "balanced_accuracy": 0.8595,
+            "macro_f1": 0.8600880470542764,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 14496,
+          "widths": [
+            48,
+            48,
+            48
+          ],
+          "joint_kl": 31009.22672243439,
+          "forward_proxy": 29687808000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 97.92509176799649,
+          "test": {
+            "accuracy": 0.8515,
+            "nll": 0.6044925913196739,
+            "conditional_nll": 0.8768576311615732,
+            "brier": 0.2284068872227753,
+            "ece": 0.07171161496292375,
+            "balanced_accuracy": 0.8514999999999999,
+            "macro_f1": 0.8519508061515662,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "logistic01",
+          "block": 3,
+          "split": 20261703,
+          "seed": 10303,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "45d8d256f8b725f28b099a9b1844ea797ff788164125275631d7ead19c99a4b3",
+            "validation_sha256": "c1ac2ac30693ae0c0051192f441fb9adbb12003088cca2de635a9d974c357fd9",
+            "evaluation_sha256": "52176133b3ae3cf288134b108fa2a3cabffb65f91d9bbe58eaaf26d80dc64704"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8726666666666667,
+            "nll": 0.3664070516699242,
+            "conditional_nll": 0.3664070516699242,
+            "brier": 0.1881721056474972,
+            "ece": 0.041090483254391186,
+            "balanced_accuracy": 0.8726666666666667,
+            "macro_f1": 0.8722404912001618,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8365,
+            "nll": 0.5057556539060943,
+            "conditional_nll": 0.5057556539060943,
+            "brier": 0.2439495039796557,
+            "ece": 0.019150002449942187,
+            "balanced_accuracy": 0.8365,
+            "macro_f1": 0.8360390153839351,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 1960,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            219
+          ],
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 1.8080016379972221,
+          "test": {
+            "accuracy": 0.8145,
+            "nll": 0.5228569528792485,
+            "conditional_nll": 0.5228569528792485,
+            "brier": 0.26422966651205837,
+            "ece": 0.02788391301026525,
+            "balanced_accuracy": 0.8145,
+            "macro_f1": 0.8137104686714347,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.01639600780200068,
+          "capacity_reduction": 0.5164183222958058
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.09803164624242611,
+          "capacity_reduction": -2.576530612244898
+        }
+      }
+    },
+    {
+      "task": "FashionMNIST",
+      "block": 4,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "rcl",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "367d8685bad92904870d1e71ce7c7d2b6b6d673bff965274eaf17518f487226c",
+            "validation_sha256": "faa64354c291848cf9e8c0e21ddf898cb2c6a2907224a945202c84cf5ae21110",
+            "evaluation_sha256": "649d1b0876a67bc055a5363b671ad96c4a27b09b2df24be1e6ceebc759ac4b45"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9176666666666666,
+            "nll": 0.22560881449854894,
+            "conditional_nll": 0.23732884541356875,
+            "brier": 0.11919734786848538,
+            "ece": 0.013842155435182784,
+            "balanced_accuracy": 0.9176666666666667,
+            "macro_f1": 0.9162492495116321,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.837,
+            "nll": 0.5186393825586955,
+            "conditional_nll": 0.5793418702381484,
+            "brier": 0.23486794333852343,
+            "ece": 0.05687855056970911,
+            "balanced_accuracy": 0.8370000000000001,
+            "macro_f1": 0.8357351836688794,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 7002,
+          "widths": [
+            25,
+            32,
+            31
+          ],
+          "joint_kl": 11658.251574298116,
+          "expected_connections": 4752.862956936661,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 15187167360,
+          "proposal_work": 17102719104,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 32000,
+            "main_backward_proxy": 10124778240,
+            "aux_backward_proxy": 5062389120
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 111.01895502800471,
+          "test": {
+            "accuracy": 0.8355,
+            "nll": 0.5700572340957508,
+            "conditional_nll": 0.6367365828078543,
+            "brier": 0.240946910777934,
+            "ece": 0.0533781040746104,
+            "balanced_accuracy": 0.8355,
+            "macro_f1": 0.8336497062368291,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "bayes48",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "367d8685bad92904870d1e71ce7c7d2b6b6d673bff965274eaf17518f487226c",
+            "validation_sha256": "faa64354c291848cf9e8c0e21ddf898cb2c6a2907224a945202c84cf5ae21110",
+            "evaluation_sha256": "649d1b0876a67bc055a5363b671ad96c4a27b09b2df24be1e6ceebc759ac4b45"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9846666666666667,
+            "nll": 0.056245415272313797,
+            "conditional_nll": 0.0659232039392606,
+            "brier": 0.02738946606612839,
+            "ece": 0.020096534855203765,
+            "balanced_accuracy": 0.9846666666666668,
+            "macro_f1": 0.9846703045436174,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8605,
+            "nll": 0.5891625715397724,
+            "conditional_nll": 0.8324140658981058,
+            "brier": 0.21539392461172985,
+            "ece": 0.06918534347702915,
+            "balanced_accuracy": 0.8605,
+            "macro_f1": 0.8603940176166087,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 14496,
+          "widths": [
+            48,
+            48,
+            48
+          ],
+          "joint_kl": 31048.91681179262,
+          "forward_proxy": 29687808000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 94.33662567599822,
+          "test": {
+            "accuracy": 0.8495,
+            "nll": 0.6373428555051591,
+            "conditional_nll": 0.9138047419723019,
+            "brier": 0.2293688001455335,
+            "ece": 0.07236289972761563,
+            "balanced_accuracy": 0.8495000000000001,
+            "macro_f1": 0.8494222264910244,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "logistic01",
+          "block": 4,
+          "split": 20261704,
+          "seed": 10304,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "367d8685bad92904870d1e71ce7c7d2b6b6d673bff965274eaf17518f487226c",
+            "validation_sha256": "faa64354c291848cf9e8c0e21ddf898cb2c6a2907224a945202c84cf5ae21110",
+            "evaluation_sha256": "649d1b0876a67bc055a5363b671ad96c4a27b09b2df24be1e6ceebc759ac4b45"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8715,
+            "nll": 0.3739427294924512,
+            "conditional_nll": 0.3739427294924512,
+            "brier": 0.19106961538002562,
+            "ece": 0.04324656864658536,
+            "balanced_accuracy": 0.8714999999999999,
+            "macro_f1": 0.8705690805313229,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.836,
+            "nll": 0.47687036714045417,
+            "conditional_nll": 0.47687036714045417,
+            "brier": 0.23711081869062486,
+            "ece": 0.0137403497055587,
+            "balanced_accuracy": 0.8360000000000001,
+            "macro_f1": 0.8343822577309321,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 1960,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            222
+          ],
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 1.7714171140032704,
+          "test": {
+            "accuracy": 0.8085,
+            "nll": 0.52539450882252,
+            "conditional_nll": 0.52539450882252,
+            "brier": 0.2660045474860208,
+            "ece": 0.017761948968765668,
+            "balanced_accuracy": 0.8085000000000001,
+            "macro_f1": 0.8089903219470529,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": -0.0672856214094083,
+          "capacity_reduction": 0.5169701986754967
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.044662725273230786,
+          "capacity_reduction": -2.5724489795918366
+        }
+      }
+    },
+    {
+      "task": "FashionMNIST",
+      "block": 5,
+      "arms": {
+        "rcl": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "rcl",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "2031cb266d098276d720c588898fe8d71c9ac381bf0e3d6e1cb9d449c2a464ac",
+            "validation_sha256": "be008707e23216c5d8ec42b775582569c03f321959153961bfc0d20bb9911016",
+            "evaluation_sha256": "4caeb98fee54301e6a1f41b3eda06c07ced458b6146023f6ed229b30553cd64f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.9066666666666666,
+            "nll": 0.26099489472611,
+            "conditional_nll": 0.2728933670299613,
+            "brier": 0.13664107801517408,
+            "ece": 0.014342296689638032,
+            "balanced_accuracy": 0.9066666666666666,
+            "macro_f1": 0.906261543216182,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8285,
+            "nll": 0.6122094346407866,
+            "conditional_nll": 0.6666724400465586,
+            "brier": 0.2551066596293603,
+            "ece": 0.05867906381078973,
+            "balanced_accuracy": 0.8285,
+            "macro_f1": 0.8265160240590654,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 6096,
+          "widths": [
+            24,
+            24,
+            24
+          ],
+          "joint_kl": 10395.704036434248,
+          "expected_connections": 4106.414522584482,
+          "risk_checks": 8019,
+          "risk_violations": 0,
+          "forward_proxy": 12622788096,
+          "proposal_work": 14942721024,
+          "mc_counters": {
+            "forward_draws": 64000,
+            "pathwise_draws": 64000,
+            "score_draws": 64000,
+            "aux_draws": 32000,
+            "main_backward_proxy": 8415192064,
+            "aux_backward_proxy": 4207596032
+          },
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 101.08559338000487,
+          "test": {
+            "accuracy": 0.8225,
+            "nll": 0.6019097319824945,
+            "conditional_nll": 0.6523701704632978,
+            "brier": 0.2633623493281889,
+            "ece": 0.0627999391935131,
+            "balanced_accuracy": 0.8225,
+            "macro_f1": 0.8225589028426545,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "bayes": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "bayes48",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "2031cb266d098276d720c588898fe8d71c9ac381bf0e3d6e1cb9d449c2a464ac",
+            "validation_sha256": "be008707e23216c5d8ec42b775582569c03f321959153961bfc0d20bb9911016",
+            "evaluation_sha256": "4caeb98fee54301e6a1f41b3eda06c07ced458b6146023f6ed229b30553cd64f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.981,
+            "nll": 0.062278976855900114,
+            "conditional_nll": 0.07180448019058587,
+            "brier": 0.030480630228915593,
+            "ece": 0.018354570082777057,
+            "balanced_accuracy": 0.9809999999999999,
+            "macro_f1": 0.9810138578409688,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.848,
+            "nll": 0.6835082743535347,
+            "conditional_nll": 0.9800199760840693,
+            "brier": 0.23286480169380644,
+            "ece": 0.08163806233256557,
+            "balanced_accuracy": 0.8480000000000001,
+            "macro_f1": 0.8481956037296264,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 14496,
+          "widths": [
+            48,
+            48,
+            48
+          ],
+          "joint_kl": 30730.21710956051,
+          "forward_proxy": 29687808000,
+          "status": "completed",
+          "train_feasible": true,
+          "wall_seconds": 94.9070974379938,
+          "test": {
+            "accuracy": 0.856,
+            "nll": 0.5672402872001635,
+            "conditional_nll": 0.8342924571482163,
+            "brier": 0.22268912606373836,
+            "ece": 0.07704789069006798,
+            "balanced_accuracy": 0.8559999999999999,
+            "macro_f1": 0.8557578378398931,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        },
+        "logistic": {
+          "protocol": "MC1-v1",
+          "phase": "confirmation",
+          "task": "FashionMNIST",
+          "config": "logistic01",
+          "block": 5,
+          "split": 20261705,
+          "seed": 10305,
+          "steps": 8000,
+          "epsilon": 0.15,
+          "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+          "test_scored": true,
+          "lock_sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1",
+          "hashes": {
+            "train_sha256": "2031cb266d098276d720c588898fe8d71c9ac381bf0e3d6e1cb9d449c2a464ac",
+            "validation_sha256": "be008707e23216c5d8ec42b775582569c03f321959153961bfc0d20bb9911016",
+            "evaluation_sha256": "4caeb98fee54301e6a1f41b3eda06c07ced458b6146023f6ed229b30553cd64f"
+          },
+          "input_dim": 196,
+          "classes": 10,
+          "train": {
+            "accuracy": 0.8733333333333333,
+            "nll": 0.371113725143278,
+            "conditional_nll": 0.371113725143278,
+            "brier": 0.1899607505606494,
+            "ece": 0.0439901612790249,
+            "balanced_accuracy": 0.8733333333333333,
+            "macro_f1": 0.8729956422258678,
+            "n": 6000,
+            "counts": [
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600,
+              600
+            ]
+          },
+          "validation": {
+            "accuracy": 0.8205,
+            "nll": 0.5363668233828897,
+            "conditional_nll": 0.5363668233828897,
+            "brier": 0.25304614726827857,
+            "ece": 0.013910372484953585,
+            "balanced_accuracy": 0.8205,
+            "macro_f1": 0.8202812956628465,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          },
+          "connections": 1960,
+          "widths": [],
+          "joint_kl": null,
+          "iterations": [
+            213
+          ],
+          "status": "completed",
+          "train_feasible": false,
+          "wall_seconds": 1.7373986629972933,
+          "test": {
+            "accuracy": 0.8355,
+            "nll": 0.48391584062968296,
+            "conditional_nll": 0.48391584062968296,
+            "brier": 0.24139316701504207,
+            "ece": 0.013957693804293356,
+            "balanced_accuracy": 0.8355,
+            "macro_f1": 0.8348648872787695,
+            "n": 2000,
+            "counts": [
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "bayes": {
+          "success": false,
+          "nll_gap": 0.03466944478233103,
+          "capacity_reduction": 0.5794701986754967
+        },
+        "logistic": {
+          "success": false,
+          "nll_gap": 0.11799389135281158,
+          "capacity_reduction": -2.110204081632653
+        }
+      }
+    }
+  ],
+  "failures": []
+}

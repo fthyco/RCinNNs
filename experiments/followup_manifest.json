@@ -70,8 +70,27 @@
     }
   ],
   "mc1": {
-    "status": "pending recovery; not included in this snapshot",
-    "run_id": 47141178676
+    "status": "complete",
+    "original_run": 47141178676,
+    "recovery_run": 47150142238,
+    "completed": 45,
+    "original": 33,
+    "recovered": 12,
+    "excluded_cancelled_attempt": 47149359393,
+    "artifacts": [
+      {
+        "file": "mc1-final-summary.json",
+        "sha256": "c2a724a26e1262d5ef10d9480914cb9d976df781f893e7654633376589af8c00"
+      },
+      {
+        "file": "mc1-lock.json",
+        "sha256": "46711d2e1c1554c91424b864f6adb7cbbc1d5a87a9dd6d26b7e1a3b84f363ad1"
+      },
+      {
+        "file": "environment.json",
+        "sha256": "32966d9185150b454ad2f586eacfe1344272c03ff58a9ed25b7034d337435a58"
+      }
+    ]
   },
   "code_verification": {
     "stable_blobs": 22,

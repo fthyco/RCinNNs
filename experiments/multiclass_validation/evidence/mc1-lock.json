@@ -1,0 +1,155 @@
+{
+  "protocol": "MC1-v1",
+  "test_scored": false,
+  "selected": {
+    "Digits10": {
+      "bayes": {
+        "config": "bayes16",
+        "eligible_blocks": 2,
+        "ranking": [
+          {
+            "config": "bayes16",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.137730164308842
+          },
+          {
+            "config": "bayes24",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.12933380291328794
+          },
+          {
+            "config": "bayes48",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.1173253947470295
+          },
+          {
+            "config": "bayes8",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.19366393985431216
+          }
+        ]
+      },
+      "logistic": {
+        "config": "logistic1",
+        "eligible_blocks": 2,
+        "ranking": [
+          {
+            "config": "logistic1",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.11155784120180309
+          },
+          {
+            "config": "logistic10",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.1228905208256254
+          },
+          {
+            "config": "logistic01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.1792811618068536
+          }
+        ]
+      }
+    },
+    "Wine3": {
+      "bayes": {
+        "config": "bayes8",
+        "eligible_blocks": 2,
+        "ranking": [
+          {
+            "config": "bayes8",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.04739811474230685
+          },
+          {
+            "config": "bayes16",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.020452646347006016
+          },
+          {
+            "config": "bayes24",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.011055032828934611
+          },
+          {
+            "config": "bayes48",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.019972640042243667
+          }
+        ]
+      },
+      "logistic": {
+        "config": "logistic10",
+        "eligible_blocks": 2,
+        "ranking": [
+          {
+            "config": "logistic10",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.01711534616111044
+          },
+          {
+            "config": "logistic1",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.03768795624942542
+          },
+          {
+            "config": "logistic01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.12825324234530125
+          }
+        ]
+      }
+    },
+    "FashionMNIST": {
+      "bayes": {
+        "config": "bayes48",
+        "eligible_blocks": 0,
+        "ranking": [
+          {
+            "config": "bayes48",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.5822713588687789
+          },
+          {
+            "config": "bayes16",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.6086335647140846
+          },
+          {
+            "config": "bayes8",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.6149411020992634
+          },
+          {
+            "config": "bayes24",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.6516043315445741
+          }
+        ]
+      },
+      "logistic": {
+        "config": "logistic01",
+        "eligible_blocks": 0,
+        "ranking": [
+          {
+            "config": "logistic01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.4844260622454094
+          },
+          {
+            "config": "logistic1",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.5635723723174013
+          },
+          {
+            "config": "logistic10",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.790362908482913
+          }
+        ]
+      }
+    }
+  },
+  "development_completed": 48,
+  "development_failures": []
+}
