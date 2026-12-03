@@ -82,11 +82,11 @@
       "tabular_completed": 2,
       "tabular_planned_development": 2,
       "tabular_baselines_matched": 10,
-      "tabular_evidence": "experiments/E07_generalization/tabular_seed42_summary.json",
+      "tabular_evidence": "experiments/generalization/development/results/tabular_seed42_summary.json",
       "categorical_completed": 2,
       "categorical_planned_development": 2,
       "categorical_baselines_matched": 4,
-      "categorical_evidence": "experiments/E07_generalization/multiclass_seed42_summary.json",
+      "categorical_evidence": "experiments/generalization/development/results/multiclass_seed42_summary.json",
       "directory": "generalization/development"
     },
     {
@@ -153,8 +153,8 @@
       "primary_success": "0/10",
       "strict_test_matches_at_015": "6/10",
       "strict_matches_less_connections": "6/6",
-      "summary": "experiments/tss/extension/confirmation_32000_summary.json",
-      "artifact_manifest": "experiments/tss/extension/artifact_manifest.json",
+      "summary": "experiments/awn_comparison/extension/confirmation_32000_summary.json",
+      "artifact_manifest": "experiments/awn_comparison/extension/artifact_manifest.json",
       "run_ids": [
         46922804068,
         46926616745
@@ -181,6 +181,83 @@
       "paired_blocks": 5,
       "run_id": 46933401126,
       "directory": "inference"
+    },
+    {
+      "id": "P1",
+      "status": "completed_primary_threshold_met",
+      "complete": 50,
+      "planned": 50,
+      "paired_blocks": 10,
+      "smoke": 4,
+      "development": 20,
+      "primary_success": "9/10",
+      "strict_matches": "6/10",
+      "strict_smaller": "5/6",
+      "exact_one_sided_binomial_p": 0.0107421875,
+      "risk_checks": 640790,
+      "risk_violations": 0,
+      "source_pin": "146462f962c4f5402c6e9841550a2296d459f285",
+      "archived_pin": "9edfd022fb083491063db0dbebbe8acebd430553",
+      "run_ids": [
+        47055382218,
+        47056063353,
+        47057350416
+      ],
+      "summary_artifact": 15696815874,
+      "summary": "experiments/contribution_isolation/evidence/confirmation_summary.json",
+      "directory": "contribution_isolation"
+    },
+    {
+      "id": "P2",
+      "status": "completed_after_acquisition_recovery_mixed_evidence",
+      "complete": 460,
+      "planned": 460,
+      "initial_completed": 454,
+      "recovered": 6,
+      "original_acquisition_failures": 6,
+      "paired_dataset_split_blocks": 20,
+      "smoke": 20,
+      "smoke_duplicate_execution_excluded": 20,
+      "adaptive_feasible": 59,
+      "adaptive_planned": 60,
+      "primary_bayes8_success": 46,
+      "selected_bayes_success": 7,
+      "awn_c_success": 52,
+      "awn_best_success": 34,
+      "selected_mlp_success": 11,
+      "target_response_consistent_datasets": 2,
+      "risk_checks": 481140,
+      "risk_violations": 0,
+      "source_pin": "462b41346d0606b59c65925b164a6cd994014ca9",
+      "archived_pin": "ce6ff380ddc16353218963a27dc7e80eb73067a1",
+      "run_ids": [
+        47060158184,
+        47061077564,
+        47091819011,
+        47092340136
+      ],
+      "summary_artifact": 15712530161,
+      "summary": "experiments/real_data_validation/evidence/dataset_summary.json",
+      "directory": "real_data_validation"
+    },
+    {
+      "id": "P3",
+      "status": "completed_conditional_frontier_evidence",
+      "complete": 50,
+      "planned": 50,
+      "paired_blocks": 5,
+      "smoke": 4,
+      "derived_budget_ceiling_cells_per_block": 66,
+      "risk_checks": 481185,
+      "risk_violations": 0,
+      "source_pin": "9682aebb71a7eda107c00dbae498f86447d9bb8a",
+      "archived_pin": "61dfbe0956e1eaf771b3c42ff331e891eea99313",
+      "run_ids": [
+        47093263600
+      ],
+      "summary_artifact": 15712063558,
+      "summary": "experiments/complexity_frontier/evidence/frontier_summary.json",
+      "directory": "complexity_frontier"
     }
   ],
   "directories": {
@@ -203,7 +280,22 @@
     "Direct AWN comparison": "awn_comparison",
     "Inference efficiency": "inference",
     "Scientific limitations": "limitations",
-    "Numerical validation": "validation"
+    "Numerical validation": "validation",
+    "Contribution isolation": "contribution_isolation",
+    "Real-data validation": "real_data_validation",
+    "Complexity–prediction frontier": "complexity_frontier"
   },
-  "limitations": "Historical revision identifiers are provenance. Distributed source is the supported implementation plus reference dependencies; historical raw artifacts and older model versions are not necessarily available."
+  "limitations": "Historical revision identifiers are provenance. Distributed source is the supported implementation plus reference dependencies; historical raw artifacts and older model versions are not necessarily available.",
+  "current_core_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+  "confirmatory_followup": {
+    "unique_completed_training_trajectories": 560,
+    "not_independent_statistical_trials": true,
+    "includes": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "excludes": "smoke, development, failed acquisition attempts, duplicated analysis selections and all historical campaigns",
+    "overlap_audit": "experiments/EVIDENCE_MAP.md"
+  }
 }

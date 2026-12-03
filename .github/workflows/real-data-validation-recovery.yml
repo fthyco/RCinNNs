@@ -1,0 +1,130 @@
+name: P2 recover interrupted Spambase cells
+on:
+  push:
+    branches: [real-data-validation]
+    paths:
+      - '.github/workflows/real-data-validation-recovery.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        cell:
+          - {block: 3, method: awn_c, epsilon: '0.50', width: 'none'}
+          - {block: 4, method: awn_c, epsilon: '0.50', width: 'none'}
+          - {block: 2, method: bayes, epsilon: '0.15', width: '24'}
+          - {block: 2, method: bayes, epsilon: '0.30', width: '8'}
+          - {block: 1, method: bayes, epsilon: '0.30', width: '24'}
+          - {block: 3, method: bayes, epsilon: '0.30', width: '4'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify original frozen implementation
+        run: git diff --exit-code 462b41346d0606b59c65925b164a6cd994014ca9 HEAD -- code requirements.txt experiments/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Prepare pinned AWN campaign
+        if: matrix.cell.method == 'awn_c'
+        run: |
+          mkdir -p campaign/reference
+          cp -r experiments/awn_comparison/adapter/source campaign/source
+          git clone --no-checkout https://github.com/nec-research/Adaptive-Width-Neural-Networks.git campaign/reference/awn
+          git -C campaign/reference/awn checkout --detach 8f9b23648678990dda9c46d2845d06d14c8431e1
+      - name: Retry only failed data acquisition cells
+        env:
+          BLOCK: ${{ matrix.cell.block }}
+          METHOD: ${{ matrix.cell.method }}
+          EPSILON: ${{ matrix.cell.epsilon }}
+          WIDTH: ${{ matrix.cell.width }}
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          mkdir -p attempts recovered
+          args=()
+          if [[ "$WIDTH" != none ]]; then args+=(--width "$WIDTH"); fi
+          for attempt in 1 2 3; do
+            dest="attempts/attempt-$attempt"
+            if python experiments/real_data_validation/run.py --phase confirmation --task Spambase --block "$BLOCK" --method "$METHOD" --epsilon "$EPSILON" --campaign campaign --out "$dest" "${args[@]}"; then
+              cp -a "$dest" recovered/cell
+              exit 0
+            fi
+            # Retry acquisition errors only; preserve any other failure.
+            if ! grep -q 'RemoteDisconnected' "$dest/failure.json"; then exit 1; fi
+            sleep 5
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p2-recovery-${{ matrix.cell.block }}-${{ matrix.cell.method }}-${{ matrix.cell.epsilon }}-${{ matrix.cell.width }}
+          path: |
+            attempts/
+            recovered/
+          if-no-files-found: warn
+  summarize:
+    needs: recover
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: p2-confirm-*
+          run-id: 47061077564
+          github-token: ${{ github.token }}
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: p2-recovery-*
+          path: recovery
+      - name: Merge successful records without replacing completed original cells
+        run: |
+          python - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          def key(r): return (r['task'],r['block'],r['method'],r['epsilon'],r['width'])
+          old={}
+          failed={}
+          for p in Path('original').rglob('result.json'):
+              r=json.loads(p.read_text()); k=key(r); assert k not in old; old[k]=p
+          for p in Path('original').rglob('failure.json'):
+              r=json.loads(p.read_text()); k=key(r); assert k not in failed and k not in old; failed[k]=p
+              assert 'RemoteDisconnected' in r['error'],r['error']
+          expected={('Spambase',3,'awn_c',.5,None),('Spambase',4,'awn_c',.5,None),('Spambase',2,'bayes',.15,24),('Spambase',2,'bayes',.3,8),('Spambase',1,'bayes',.3,24),('Spambase',3,'bayes',.3,4)}
+          assert len(old)==454 and set(failed)==expected
+          new={}
+          for p in Path('recovery').glob('*/recovered/cell/result.json'):
+              r=json.loads(p.read_text()); k=key(r); assert k in failed and k not in new; new[k]=p
+          # Never count more than one successful run per registered cell.
+          for i,p in enumerate(list(old.values())+list(new.values())):
+              q=Path('merged')/str(i)/'result.json';q.parent.mkdir(parents=True);shutil.copyfile(p,q)
+          for i,k in enumerate(sorted(set(failed)-set(new),key=str)):
+              q=Path('merged')/('failed-'+str(i))/'failure.json';q.parent.mkdir(parents=True);shutil.copyfile(failed[k],q)
+          audit=dict(original_successful=len(old),original_failed=len(failed),recovered=len(new),unresolved=len(failed)-len(new),original_run=47061077564,original_failures=[json.loads(p.read_text()) for p in failed.values()])
+          Path('recovery-audit.json').write_text(json.dumps(audit,indent=2)+'\n')
+          print('P2_RECOVERY',json.dumps({k:v for k,v in audit.items() if k!='original_failures'}))
+          PY
+          python experiments/real_data_validation/summarize.py --records merged --out p2-summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p2-recovered-summary
+          path: |
+            p2-summary.json
+            recovery-audit.json

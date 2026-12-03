@@ -1,0 +1,76 @@
+name: P2 final evidence merge
+on:
+  push:
+    branches: [real-data-validation]
+    paths:
+      - '.github/workflows/real-data-validation-final-merge.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download complete original summary (avoids 100-artifact listing limit)
+        uses: actions/download-artifact@v4
+        with:
+          name: p2-confirmation-summary
+          run-id: 47061077564
+          github-token: ${{ github.token }}
+          path: original
+      - name: Download six completed recovery cells
+        uses: actions/download-artifact@v4
+        with:
+          pattern: p2-recovery-*
+          run-id: 47091819011
+          github-token: ${{ github.token }}
+          path: recovery
+      - name: Verify and merge only previously failed cells
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          def key(r): return (r['task'],r['block'],r['method'],r['epsilon'],r['width'])
+          src=json.loads(Path('original/p2-summary.json').read_text())
+          assert src['protocol']=='P2-v1' and src['completed']==454 and src['failed']==6 and src['missing']==0
+          old={key(r):r for r in src['records']}
+          failed={key(r):r for r in src['failures']}
+          expected={('Spambase',3,'awn_c',.5,None),('Spambase',4,'awn_c',.5,None),('Spambase',2,'bayes',.15,24),('Spambase',2,'bayes',.3,8),('Spambase',1,'bayes',.3,24),('Spambase',3,'bayes',.3,4)}
+          assert len(old)==454 and set(failed)==expected and not set(old)&set(failed)
+          assert all('RemoteDisconnected' in r['error'] for r in failed.values())
+          new={}
+          for p in Path('recovery').rglob('result.json'):
+              if 'recovered' not in p.parts: continue
+              r=json.loads(p.read_text()); k=key(r)
+              assert k in failed and k not in new and r['test_scored'] is True
+              new[k]=r
+          assert set(new)==expected, (set(new),expected)
+          assert not set(old)&set(new)
+          for i,r in enumerate(list(old.values())+list(new.values())):
+              p=Path('merged')/str(i)/'result.json';p.parent.mkdir(parents=True);p.write_text(json.dumps(r,allow_nan=False)+'\n')
+          audit=dict(original_successful=454,original_failed=6,recovered=6,unresolved=0,original_run=47061077564,recovery_run=47091819011,original_failures=list(failed.values()))
+          Path('recovery-audit.json').write_text(json.dumps(audit,indent=2)+'\n')
+          print('P2_RECOVERY 454 preserved; 6 recovered; 460 unique cells')
+          PY
+          python experiments/real_data_validation/summarize.py --records merged --out p2-summary.json
+      - name: Validate final completeness
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('p2-summary.json').read_text())
+          assert d['completed']==460 and d['failed']==0 and d['missing']==0
+          assert d['risk_violations']==0
+          print('P2_FINAL', json.dumps({k:d[k] for k in ('expected','completed','failed','missing','counts_by_method','risk_checks','risk_violations')}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p2-final-summary
+          path: |
+            p2-summary.json
+            recovery-audit.json

@@ -1,0 +1,92 @@
+name: Real data validation confirmation
+on:
+  push:
+    branches: [real-data-validation]
+    paths:
+      - '.github/workflows/real-data-validation-confirmation.yml'
+permissions:
+  contents: read
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [BreastCancer, WineCultivarBinary, Digits9Rare, Spambase]
+        block: [1, 2, 3, 4, 5]
+        method: [rcl, bayes, mlp, awn_c, awn_best]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify frozen implementation
+        run: git diff --exit-code f84e982c324c41af6f51402b3f6c8b82577231e5 HEAD -- code requirements.txt experiments/generalization experiments/awn_comparison experiments/contribution_isolation experiments/real_data_validation/run.py experiments/real_data_validation/PROTOCOL.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Prepare pinned AWN campaign
+        if: startsWith(matrix.method, 'awn')
+        run: |
+          mkdir -p campaign/reference
+          cp -r experiments/awn_comparison/adapter/source campaign/source
+          git clone --no-checkout https://github.com/nec-research/Adaptive-Width-Neural-Networks.git campaign/reference/awn
+          git -C campaign/reference/awn checkout --detach 8f9b23648678990dda9c46d2845d06d14c8431e1
+      - name: Execute all preregistered cells for this group
+        env:
+          TASK: ${{ matrix.task }}
+          BLOCK: ${{ matrix.block }}
+          METHOD: ${{ matrix.method }}
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -uo pipefail
+          failed=0
+          cell() {
+            local target="$1" width="$2"
+            local args=()
+            if [[ "$target" != none ]]; then args+=(--epsilon "$target"); fi
+            if [[ "$width" != none ]]; then args+=(--width "$width"); fi
+            python experiments/real_data_validation/run.py --phase confirmation --task "$TASK" --block "$BLOCK" --method "$METHOD" --campaign campaign --out "runs/p2/$TASK/b$BLOCK/$METHOD/e$target-w$width" "${args[@]}" || failed=1
+          }
+          case "$METHOD" in
+            rcl|awn_c) for e in .15 .30 .50; do cell "$e" none; done ;;
+            bayes) for e in .15 .30 .50; do for w in 2 4 8 24; do cell "$e" "$w"; done; done ;;
+            mlp) for w in 2 4 8 24; do cell none "$w"; done ;;
+            awn_best) cell none none ;;
+            *) exit 2 ;;
+          esac
+          exit "$failed"
+      - name: Archive all cells including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p2-confirm-${{ matrix.task }}-${{ matrix.block }}-${{ matrix.method }}
+          path: runs/p2/
+          if-no-files-found: warn
+  summarize:
+    if: always()
+    needs: confirm
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: p2-confirm-*
+          path: evidence
+      - name: Analyze all registered cells
+        run: |
+          python experiments/real_data_validation/summarize.py --records evidence --out p2-summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p2-confirmation-summary
+          path: p2-summary.json

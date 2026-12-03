@@ -1,0 +1,88 @@
+name: Contribution isolation development
+on:
+  push:
+    branches: [contribution-isolation]
+    paths:
+      - '.github/workflows/contribution-isolation-development.yml'
+permissions:
+  contents: read
+jobs:
+  development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [1, 2]
+        setting:
+          - {arm: awn, config: a1_relu6}
+          - {arm: awn, config: a100_relu6}
+          - {arm: awn, config: a100_relu}
+          - {arm: awn, config: a100_leaky_relu}
+          - {arm: awn_c, config: a1_relu6}
+          - {arm: awn_c, config: a100_relu6}
+          - {arm: awn_c, config: a100_relu}
+          - {arm: awn_c, config: a100_leaky_relu}
+          - {arm: full, config: ''}
+          - {arm: no_search, config: ''}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Prepare pinned AWN campaign
+        run: |
+          mkdir -p campaign/reference
+          cp -r experiments/awn_comparison/adapter/source campaign/source
+          git clone --no-checkout https://github.com/nec-research/Adaptive-Width-Neural-Networks.git campaign/reference/awn
+          git -C campaign/reference/awn checkout --detach 8f9b23648678990dda9c46d2845d06d14c8431e1
+      - name: Run prospective development cell
+        env:
+          ARM: ${{ matrix.setting.arm }}
+          CONFIG: ${{ matrix.setting.config }}
+          BLOCK: ${{ matrix.block }}
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ -n "$CONFIG" ]]; then args+=(--config "$CONFIG"); fi
+          python experiments/contribution_isolation/run.py run --phase development --block "$BLOCK" --arm "$ARM" --campaign campaign --out "runs/p1-development/b${BLOCK}-${ARM}-${CONFIG:-native}" "${args[@]}"
+      - name: Archive development evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-dev-${{ matrix.block }}-${{ matrix.setting.arm }}-${{ matrix.setting.config || 'native' }}
+          path: runs/p1-development/
+          if-no-files-found: warn
+  lock:
+    needs: development
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: p1-dev-*
+          path: runs/p1-development
+      - name: Lock configurations without test scoring
+        run: |
+          python experiments/contribution_isolation/run.py lock --records runs/p1-development --out runs/p1-lock.json
+          cat runs/p1-lock.json
+          cat runs/p1-lock.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-development-lock
+          path: runs/p1-lock.json

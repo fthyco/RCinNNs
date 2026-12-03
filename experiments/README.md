@@ -1,5 +1,15 @@
 # Experimental evidence
 
+## Confirmatory follow-up
+
+- [Contribution isolation](contribution_isolation/) — P1
+- [Real-data validation](real_data_validation/) — P2
+- [Complexity–prediction frontier](complexity_frontier/) — P3
+
+[Evidence map and overlap audit](EVIDENCE_MAP.md)
+
+## Earlier evidence
+
 - [Predictive sufficiency](predictive_sufficiency/)
 - [Finite-budget feasibility](optimization_budget/)
 - [Structural search and auxiliary learning](component_ablation/)
