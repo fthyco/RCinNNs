@@ -1,0 +1,1139 @@
+{
+  "protocol": "CS1-v1",
+  "fixed_config": "20",
+  "expected": 20,
+  "completed": 20,
+  "failed": 0,
+  "train_feasible": {
+    "adaptive": 7,
+    "20": 9
+  },
+  "successes": 2,
+  "denominator": 10,
+  "median_capacity_reduction": -0.302386063914617,
+  "mean_test_nll_gap": 0.03452632498053385,
+  "mean_joint_kl_gap": -461.72718691785104,
+  "blocks": [
+    {
+      "block": 1,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.14654056670824997,
+            "accuracy": 0.9375,
+            "widths": [
+              12,
+              15,
+              21
+            ],
+            "connections": 540,
+            "hidden_connections": 519,
+            "joint_kl": 671.2259622984792,
+            "expected_connections": 475.34721498232426,
+            "work": 5947654912,
+            "proposal_work": 8849622400
+          },
+          "train_feasible": false,
+          "details": {
+            "train": {
+              "nll": 0.14175863461557367,
+              "accuracy": 0.93359375,
+              "conditional_nll": 0.15114880141319814,
+              "brier": 0.045088200719355376,
+              "ece10": 0.017452710042799545,
+              "balanced_accuracy": 0.93359375
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.0072516805878800605,
+            "proposals": 79,
+            "accepted": 12,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 64200,
+              "main_backward_proxy": 4731661824,
+              "aux_backward_proxy": 1215993088
+            }
+          },
+          "test": {
+            "nll": 0.15199035029135008,
+            "accuracy": 0.927978515625,
+            "conditional_nll": 0.1646045785776633,
+            "brier": 0.04862462188368778,
+            "ece10": 0.01949111606358271,
+            "balanced_accuracy": 0.927978515625
+          },
+          "wall_seconds": 294.52001831200005
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.12069029408308754,
+            "accuracy": 0.919921875,
+            "widths": [
+              7,
+              13,
+              18
+            ],
+            "connections": 357,
+            "hidden_connections": 339,
+            "joint_kl": 1094.325643242747,
+            "expected_connections": 343.95588275467213,
+            "work": 5539690240,
+            "proposal_work": 8013022592
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.09862995604076114,
+              "accuracy": 0.93408203125,
+              "conditional_nll": 0.09943938614559283,
+              "brier": 0.03327679455569792,
+              "ece10": 0.014911440783065454,
+              "balanced_accuracy": 0.93408203125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006568147861233609,
+            "proposals": 79,
+            "accepted": 7,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 50840,
+              "main_backward_proxy": 4406945792,
+              "aux_backward_proxy": 1132744448
+            }
+          },
+          "test": {
+            "nll": 0.1157455333600292,
+            "accuracy": 0.9189453125,
+            "conditional_nll": 0.1201729384001862,
+            "brier": 0.03959445990613727,
+            "ece10": 0.01761705138723882,
+            "balanced_accuracy": 0.9189453125
+          },
+          "wall_seconds": 190.851291517
+        }
+      },
+      "jointly_feasible": false,
+      "kl_gap": -423.0996809442678,
+      "capacity_reduction": -0.5126050420168067,
+      "test_nll_gap": 0.03624481693132088
+    },
+    {
+      "block": 2,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.14834964006494578,
+            "accuracy": 0.9306640625,
+            "widths": [
+              13,
+              24,
+              24
+            ],
+            "connections": 938,
+            "hidden_connections": 914,
+            "joint_kl": 619.3931692962298,
+            "expected_connections": 512.1314332460541,
+            "work": 6876795904,
+            "proposal_work": 10128186752
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.13456847410201733,
+              "accuracy": 0.93896484375,
+              "conditional_nll": 0.147507812668415,
+              "brier": 0.040034967209163705,
+              "ece10": 0.03687923677185238,
+              "balanced_accuracy": 0.93896484375
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.0060245945817883895,
+            "proposals": 79,
+            "accepted": 12,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 66692,
+              "main_backward_proxy": 5460145152,
+              "aux_backward_proxy": 1416650752
+            }
+          },
+          "test": {
+            "nll": 0.15082274092027165,
+            "accuracy": 0.927001953125,
+            "conditional_nll": 0.17295579219471513,
+            "brier": 0.04534812392102038,
+            "ece10": 0.031438008673254705,
+            "balanced_accuracy": 0.927001953125
+          },
+          "wall_seconds": 295.91391714
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.0996083450479332,
+            "accuracy": 0.95703125,
+            "widths": [
+              10,
+              23,
+              25
+            ],
+            "connections": 850,
+            "hidden_connections": 825,
+            "joint_kl": 1313.723661098936,
+            "expected_connections": 849.5020881256759,
+            "work": 9699333760,
+            "proposal_work": 13874499712
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.08698929769025839,
+              "accuracy": 0.9619140625,
+              "conditional_nll": 0.09011399816194358,
+              "brier": 0.028001548078770543,
+              "ece10": 0.01268817195820669,
+              "balanced_accuracy": 0.9619140625
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.00778986444924834,
+            "proposals": 79,
+            "accepted": 9,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 61216,
+              "main_backward_proxy": 7834363136,
+              "aux_backward_proxy": 1864970624
+            }
+          },
+          "test": {
+            "nll": 0.09890479697880039,
+            "accuracy": 0.95458984375,
+            "conditional_nll": 0.10361959200024556,
+            "brier": 0.03180799034990708,
+            "ece10": 0.010800996774855876,
+            "balanced_accuracy": 0.95458984375
+          },
+          "wall_seconds": 199.34988515199996
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -694.3304918027062,
+      "capacity_reduction": -0.10352941176470587,
+      "test_nll_gap": 0.051917943941471256
+    },
+    {
+      "block": 3,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.14163143684683904,
+            "accuracy": 0.931640625,
+            "widths": [
+              14,
+              23,
+              18
+            ],
+            "connections": 782,
+            "hidden_connections": 764,
+            "joint_kl": 733.0982463637868,
+            "expected_connections": 552.6110591461619,
+            "work": 8402384256,
+            "proposal_work": 11589736320
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.14541939826098332,
+              "accuracy": 0.92626953125,
+              "conditional_nll": 0.14954820041247657,
+              "brier": 0.04838956716337532,
+              "ece10": 0.013224966184848285,
+              "balanced_accuracy": 0.92626953125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006405220777234599,
+            "proposals": 79,
+            "accepted": 12,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 79748,
+              "main_backward_proxy": 6430602240,
+              "aux_backward_proxy": 1971782016
+            }
+          },
+          "test": {
+            "nll": 0.14486190637809598,
+            "accuracy": 0.927978515625,
+            "conditional_nll": 0.1493151049860451,
+            "brier": 0.04806157921429367,
+            "ece10": 0.012479279317249795,
+            "balanced_accuracy": 0.927978515625
+          },
+          "wall_seconds": 309.45944134900003
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.06277146506237294,
+            "accuracy": 0.970703125,
+            "widths": [
+              10,
+              15,
+              19
+            ],
+            "connections": 474,
+            "hidden_connections": 455,
+            "joint_kl": 1157.6464685818464,
+            "expected_connections": 450.3288706280565,
+            "work": 4026997248,
+            "proposal_work": 6693414016
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.05592807772250366,
+              "accuracy": 0.97265625,
+              "conditional_nll": 0.056233182735339345,
+              "brier": 0.018748788904177666,
+              "ece10": 0.01308193833464565,
+              "balanced_accuracy": 0.97265625
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.008244584581194592,
+            "proposals": 79,
+            "accepted": 9,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 26200,
+              "main_backward_proxy": 3760642048,
+              "aux_backward_proxy": 266355200
+            }
+          },
+          "test": {
+            "nll": 0.062065231596270615,
+            "accuracy": 0.969482421875,
+            "conditional_nll": 0.06360997128912284,
+            "brier": 0.02080999663236943,
+            "ece10": 0.013937082160582832,
+            "balanced_accuracy": 0.969482421875
+          },
+          "wall_seconds": 122.95701734900001
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -424.54822221805966,
+      "capacity_reduction": -0.649789029535865,
+      "test_nll_gap": 0.08279667478182537
+    },
+    {
+      "block": 4,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.14225127280283878,
+            "accuracy": 0.921875,
+            "widths": [
+              15,
+              24,
+              24
+            ],
+            "connections": 990,
+            "hidden_connections": 966,
+            "joint_kl": 616.5845491858514,
+            "expected_connections": 721.3515051751363,
+            "work": 8168202752,
+            "proposal_work": 12603916032
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.12954035073817022,
+              "accuracy": 0.939453125,
+              "conditional_nll": 0.14402876652445304,
+              "brier": 0.03830246456516485,
+              "ece10": 0.032230173226150176,
+              "balanced_accuracy": 0.939453125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006906212455677907,
+            "proposals": 79,
+            "accepted": 8,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 53092,
+              "main_backward_proxy": 6857959680,
+              "aux_backward_proxy": 1310243072
+            }
+          },
+          "test": {
+            "nll": 0.13233518149754728,
+            "accuracy": 0.93896484375,
+            "conditional_nll": 0.1524755548175923,
+            "brier": 0.039762610768414065,
+            "ece10": 0.03143424122672926,
+            "balanced_accuracy": 0.93896484375
+          },
+          "wall_seconds": 297.07681400999996
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.06102078216284598,
+            "accuracy": 0.966796875,
+            "widths": [
+              14,
+              27,
+              32
+            ],
+            "connections": 1302,
+            "hidden_connections": 1270,
+            "joint_kl": 1260.8090363286556,
+            "expected_connections": 1249.725311036637,
+            "work": 8067331328,
+            "proposal_work": 13323438464
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.05697611410759137,
+              "accuracy": 0.96826171875,
+              "conditional_nll": 0.05731301310804607,
+              "brier": 0.019729680802593408,
+              "ece10": 0.005248256722444793,
+              "balanced_accuracy": 0.96826171875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.009124127835958729,
+            "proposals": 79,
+            "accepted": 10,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 30592,
+              "main_backward_proxy": 7500195840,
+              "aux_backward_proxy": 567135488
+            }
+          },
+          "test": {
+            "nll": 0.060670382442116505,
+            "accuracy": 0.964111328125,
+            "conditional_nll": 0.06238490126968667,
+            "brier": 0.02085585933726828,
+            "ece10": 0.006231849253709067,
+            "balanced_accuracy": 0.964111328125
+          },
+          "wall_seconds": 196.74608657099998
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -644.2244871428042,
+      "capacity_reduction": 0.23963133640552992,
+      "test_nll_gap": 0.07166479905543077
+    },
+    {
+      "block": 5,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.11490149850797886,
+            "accuracy": 0.951171875,
+            "widths": [
+              26,
+              17,
+              21
+            ],
+            "connections": 872,
+            "hidden_connections": 851,
+            "joint_kl": 712.5767856504764,
+            "expected_connections": 809.6234036505721,
+            "work": 9684567424,
+            "proposal_work": 14214002176
+          },
+          "train_feasible": false,
+          "details": {
+            "train": {
+              "nll": 0.136671501538841,
+              "accuracy": 0.9326171875,
+              "conditional_nll": 0.153914443823585,
+              "brier": 0.04206117331401215,
+              "ece10": 0.03238625067909663,
+              "balanced_accuracy": 0.9326171875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.008461293009599191,
+            "proposals": 79,
+            "accepted": 11,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 69700,
+              "main_backward_proxy": 7663725568,
+              "aux_backward_proxy": 2020841856
+            }
+          },
+          "test": {
+            "nll": 0.13565618384860292,
+            "accuracy": 0.9287109375,
+            "conditional_nll": 0.14766818410429,
+            "brier": 0.04206528419701402,
+            "ece10": 0.04205330566280038,
+            "balanced_accuracy": 0.9287109375
+          },
+          "wall_seconds": 209.12691752700002
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.09275754318348332,
+            "accuracy": 0.9501953125,
+            "widths": [
+              7,
+              16,
+              22
+            ],
+            "connections": 500,
+            "hidden_connections": 478,
+            "joint_kl": 1046.183662579519,
+            "expected_connections": 486.97591207146263,
+            "work": 4824388992,
+            "proposal_work": 7829669504
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.11106647617510176,
+              "accuracy": 0.94091796875,
+              "conditional_nll": 0.11196162048510251,
+              "brier": 0.038249466312890626,
+              "ece10": 0.011236965424802278,
+              "balanced_accuracy": 0.94091796875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006737123364365716,
+            "proposals": 79,
+            "accepted": 5,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 29524,
+              "main_backward_proxy": 4383964928,
+              "aux_backward_proxy": 440424064
+            }
+          },
+          "test": {
+            "nll": 0.10292728546452326,
+            "accuracy": 0.95068359375,
+            "conditional_nll": 0.1059918106694641,
+            "brier": 0.03480278930897334,
+            "ece10": 0.014159748253266088,
+            "balanced_accuracy": 0.95068359375
+          },
+          "wall_seconds": 218.826768253
+        }
+      },
+      "jointly_feasible": false,
+      "kl_gap": -333.60687692904264,
+      "capacity_reduction": -0.744,
+      "test_nll_gap": 0.03272889838407966
+    },
+    {
+      "block": 6,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.1730161616001793,
+            "accuracy": 0.912109375,
+            "widths": [
+              18,
+              28,
+              17
+            ],
+            "connections": 1033,
+            "hidden_connections": 1016,
+            "joint_kl": 669.609016544428,
+            "expected_connections": 495.7511239361955,
+            "work": 8123908736,
+            "proposal_work": 11564322176
+          },
+          "train_feasible": false,
+          "details": {
+            "train": {
+              "nll": 0.15901412757287786,
+              "accuracy": 0.9267578125,
+              "conditional_nll": 0.1683830276638317,
+              "brier": 0.05089690889883918,
+              "ece10": 0.02509231558062868,
+              "balanced_accuracy": 0.9267578125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006417712954990495,
+            "proposals": 79,
+            "accepted": 10,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 70280,
+              "main_backward_proxy": 6328265216,
+              "aux_backward_proxy": 1795643520
+            }
+          },
+          "test": {
+            "nll": 0.15971498458521277,
+            "accuracy": 0.921142578125,
+            "conditional_nll": 0.16875957761901475,
+            "brier": 0.051970946097862535,
+            "ece10": 0.02905240483761041,
+            "balanced_accuracy": 0.921142578125
+          },
+          "wall_seconds": 297.314829626
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.16345496462905784,
+            "accuracy": 0.900390625,
+            "widths": [
+              24,
+              22,
+              20
+            ],
+            "connections": 1036,
+            "hidden_connections": 1016,
+            "joint_kl": 1063.2320412358365,
+            "expected_connections": 578.125745319603,
+            "work": 8301401600,
+            "proposal_work": 10068365568
+          },
+          "train_feasible": false,
+          "details": {
+            "train": {
+              "nll": 0.15787424414816947,
+              "accuracy": 0.91015625,
+              "conditional_nll": 0.15838990211132142,
+              "brier": 0.05468186134578172,
+              "ece10": 0.01754859363662283,
+              "balanced_accuracy": 0.91015625
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.004717623221938916,
+            "proposals": 79,
+            "accepted": 6,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 119684,
+              "main_backward_proxy": 5658991104,
+              "aux_backward_proxy": 2642410496
+            }
+          },
+          "test": {
+            "nll": 0.1603794164501503,
+            "accuracy": 0.906982421875,
+            "conditional_nll": 0.16157689861787405,
+            "brier": 0.05604789357966489,
+            "ece10": 0.02796869985924256,
+            "balanced_accuracy": 0.906982421875
+          },
+          "wall_seconds": 320.46966419800003
+        }
+      },
+      "jointly_feasible": false,
+      "kl_gap": -393.62302469140855,
+      "capacity_reduction": 0.0028957528957529455,
+      "test_nll_gap": -0.0006644318649375314
+    },
+    {
+      "block": 7,
+      "success": true,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.1324376425715567,
+            "accuracy": 0.94921875,
+            "widths": [
+              12,
+              23,
+              19
+            ],
+            "connections": 756,
+            "hidden_connections": 737,
+            "joint_kl": 691.7572822270131,
+            "expected_connections": 709.6782120306206,
+            "work": 7054329600,
+            "proposal_work": 11024225152
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.11819443975813948,
+              "accuracy": 0.9541015625,
+              "conditional_nll": 0.1316647964888431,
+              "brier": 0.033281598706444454,
+              "ece10": 0.031436547126667935,
+              "balanced_accuracy": 0.9541015625
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006787368021894946,
+            "proposals": 79,
+            "accepted": 15,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 54972,
+              "main_backward_proxy": 5949086208,
+              "aux_backward_proxy": 1105243392
+            }
+          },
+          "test": {
+            "nll": 0.12499662137780278,
+            "accuracy": 0.94921875,
+            "conditional_nll": 0.1404461154519509,
+            "brier": 0.03572161436617648,
+            "ece10": 0.03826624651280211,
+            "balanced_accuracy": 0.94921875
+          },
+          "wall_seconds": 278.19040233399994
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.12978636843982588,
+            "accuracy": 0.923828125,
+            "widths": [
+              20,
+              15,
+              13
+            ],
+            "connections": 548,
+            "hidden_connections": 535,
+            "joint_kl": 1015.0582984011194,
+            "expected_connections": 532.0532440958327,
+            "work": 6699230976,
+            "proposal_work": 10578392448
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.11040038161605284,
+              "accuracy": 0.93896484375,
+              "conditional_nll": 0.1125613085612901,
+              "brier": 0.037335001748717414,
+              "ece10": 0.027029761618350686,
+              "balanced_accuracy": 0.93896484375
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.007670395760222881,
+            "proposals": 79,
+            "accepted": 10,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 44932,
+              "main_backward_proxy": 5677018368,
+              "aux_backward_proxy": 1022212608
+            }
+          },
+          "test": {
+            "nll": 0.12917891296484746,
+            "accuracy": 0.927001953125,
+            "conditional_nll": 0.13753811126380094,
+            "brier": 0.043756038500875005,
+            "ece10": 0.012612206417894165,
+            "balanced_accuracy": 0.927001953125
+          },
+          "wall_seconds": 188.726561784
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -323.3010161741063,
+      "capacity_reduction": -0.3795620437956204,
+      "test_nll_gap": -0.004182291587044681
+    },
+    {
+      "block": 8,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.11040497928271713,
+            "accuracy": 0.9677734375,
+            "widths": [
+              14,
+              17,
+              17
+            ],
+            "connections": 572,
+            "hidden_connections": 555,
+            "joint_kl": 527.0925994517692,
+            "expected_connections": 559.1765287079619,
+            "work": 5276418432,
+            "proposal_work": 8740025344
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.10083863908802265,
+              "accuracy": 0.96630859375,
+              "conditional_nll": 0.10910897438669656,
+              "brier": 0.028062983348137567,
+              "ece10": 0.030986195542469223,
+              "balanced_accuracy": 0.96630859375
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.007654573917342478,
+            "proposals": 79,
+            "accepted": 5,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 21504,
+              "main_backward_proxy": 4946184192,
+              "aux_backward_proxy": 330234240
+            }
+          },
+          "test": {
+            "nll": 0.11831499419492371,
+            "accuracy": 0.956298828125,
+            "conditional_nll": 0.12960725551408958,
+            "brier": 0.03410641832507008,
+            "ece10": 0.025948103138620685,
+            "balanced_accuracy": 0.956298828125
+          },
+          "wall_seconds": 284.331581249
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.0747157865716851,
+            "accuracy": 0.97265625,
+            "widths": [
+              20,
+              10,
+              25
+            ],
+            "connections": 515,
+            "hidden_connections": 490,
+            "joint_kl": 1114.50946305187,
+            "expected_connections": 514.9986533793162,
+            "work": 5594063744,
+            "proposal_work": 8761563776
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.07279492784223905,
+              "accuracy": 0.96826171875,
+              "conditional_nll": 0.07299378162912579,
+              "brier": 0.02426928280894178,
+              "ece10": 0.018828080069197367,
+              "balanced_accuracy": 0.96826171875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.009278336045603353,
+            "proposals": 79,
+            "accepted": 9,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 42272,
+              "main_backward_proxy": 4925003008,
+              "aux_backward_proxy": 669060736
+            }
+          },
+          "test": {
+            "nll": 0.09010640035902509,
+            "accuracy": 0.95947265625,
+            "conditional_nll": 0.09120378096200404,
+            "brier": 0.03038733384934861,
+            "ece10": 0.02507339689734434,
+            "balanced_accuracy": 0.95947265625
+          },
+          "wall_seconds": 284.065775193
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -587.4168636001008,
+      "capacity_reduction": -0.11067961165048534,
+      "test_nll_gap": 0.028208593835898618
+    },
+    {
+      "block": 9,
+      "success": true,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.1354114325138768,
+            "accuracy": 0.9287109375,
+            "widths": [
+              13,
+              20,
+              29
+            ],
+            "connections": 895,
+            "hidden_connections": 866,
+            "joint_kl": 673.4557795891744,
+            "expected_connections": 832.2188697137465,
+            "work": 9506294784,
+            "proposal_work": 13792972928
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.13859549837131252,
+              "accuracy": 0.93408203125,
+              "conditional_nll": 0.14865099231791787,
+              "brier": 0.04349028980132944,
+              "ece10": 0.02530325638985316,
+              "balanced_accuracy": 0.93408203125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006418689122089982,
+            "proposals": 79,
+            "accepted": 11,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 65720,
+              "main_backward_proxy": 7572704256,
+              "aux_backward_proxy": 1933590528
+            }
+          },
+          "test": {
+            "nll": 0.1435793100998105,
+            "accuracy": 0.9248046875,
+            "conditional_nll": 0.1527695999257661,
+            "brier": 0.04624328424113426,
+            "ece10": 0.02950314247272938,
+            "balanced_accuracy": 0.9248046875
+          },
+          "wall_seconds": 322.98763650800004
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.12429282068355174,
+            "accuracy": 0.9150390625,
+            "widths": [
+              9,
+              17,
+              21
+            ],
+            "connections": 549,
+            "hidden_connections": 528,
+            "joint_kl": 976.4405985862363,
+            "expected_connections": 548.8238930182425,
+            "work": 4992232576,
+            "proposal_work": 8238189312
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.13040207129910275,
+              "accuracy": 0.9169921875,
+              "conditional_nll": 0.13073437712904057,
+              "brier": 0.046281252128151096,
+              "ece10": 0.010428297227502648,
+              "balanced_accuracy": 0.9169921875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.006940971421117714,
+            "proposals": 79,
+            "accepted": 8,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 41188,
+              "main_backward_proxy": 4384004608,
+              "aux_backward_proxy": 608227968
+            }
+          },
+          "test": {
+            "nll": 0.1312726071327306,
+            "accuracy": 0.91455078125,
+            "conditional_nll": 0.13185037121803153,
+            "brier": 0.04637221088413804,
+            "ece10": 0.01513053837598477,
+            "balanced_accuracy": 0.91455078125
+          },
+          "wall_seconds": 282.227122409
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -302.9848189970619,
+      "capacity_reduction": -0.6302367941712204,
+      "test_nll_gap": 0.012306702967079919
+    },
+    {
+      "block": 10,
+      "success": false,
+      "arms": {
+        "adaptive": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.14004739354754234,
+            "accuracy": 0.9453125,
+            "widths": [
+              9,
+              17,
+              31
+            ],
+            "connections": 729,
+            "hidden_connections": 698,
+            "joint_kl": 541.3719024627583,
+            "expected_connections": 711.3287229649883,
+            "work": 6294270464,
+            "proposal_work": 10086797056
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.11423565997928821,
+              "accuracy": 0.95654296875,
+              "conditional_nll": 0.12406656036441382,
+              "brier": 0.03250998533824992,
+              "ece10": 0.02710156990366303,
+              "balanced_accuracy": 0.95654296875
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.007879799888335648,
+            "proposals": 79,
+            "accepted": 8,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 32648,
+              "main_backward_proxy": 5681086976,
+              "aux_backward_proxy": 613183488
+            }
+          },
+          "test": {
+            "nll": 0.13135568380215315,
+            "accuracy": 0.951416015625,
+            "conditional_nll": 0.148516362576544,
+            "brier": 0.037766373256328555,
+            "ece10": 0.02799590037017194,
+            "balanced_accuracy": 0.951416015625
+          },
+          "wall_seconds": 283.179077336
+        },
+        "fixed": {
+          "terminal": {
+            "step": 32000,
+            "nll": 0.10145802841075004,
+            "accuracy": 0.9453125,
+            "widths": [
+              17,
+              16,
+              17
+            ],
+            "connections": 595,
+            "hidden_connections": 578,
+            "joint_kl": 1031.5082891417105,
+            "expected_connections": 570.194546114106,
+            "work": 5125645312,
+            "proposal_work": 8404526336
+          },
+          "train_feasible": true,
+          "details": {
+            "train": {
+              "nll": 0.08801881082062225,
+              "accuracy": 0.95361328125,
+              "conditional_nll": 0.08850017267846039,
+              "brier": 0.030228582170551167,
+              "ece10": 0.004744907324414551,
+              "balanced_accuracy": 0.95361328125
+            },
+            "step_checks": 32079,
+            "step_violations": 0,
+            "max_risk": 0.00853244587755042,
+            "proposals": 79,
+            "accepted": 7,
+            "mc_counters": {
+              "forward_draws": 256000,
+              "pathwise_draws": 256000,
+              "score_draws": 256000,
+              "aux_draws": 32056,
+              "main_backward_proxy": 4707046144,
+              "aux_backward_proxy": 418599168
+            }
+          },
+          "test": {
+            "nll": 0.09711414044193889,
+            "accuracy": 0.949462890625,
+            "conditional_nll": 0.09793814030745222,
+            "brier": 0.03328718962994469,
+            "ece10": 0.004709632443657101,
+            "balanced_accuracy": 0.949462890625
+          },
+          "wall_seconds": 165.51848918499996
+        }
+      },
+      "jointly_feasible": true,
+      "kl_gap": -490.13638667895225,
+      "capacity_reduction": -0.22521008403361353,
+      "test_nll_gap": 0.03424154336021426
+    }
+  ],
+  "failures": []
+}

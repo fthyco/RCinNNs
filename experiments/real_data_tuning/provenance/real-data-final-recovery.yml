@@ -1,0 +1,76 @@
+name: RT1 final recovery
+on:
+  push:
+    branches: [real-data-tuning]
+    paths:
+      - '.github/workflows/real-data-final-recovery.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: rt1-recovered-lock
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47133948555
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rt1-recovered-confirm-*
+          path: evidence
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47133948555
+      - name: Prepare pinned AWN
+        run: |
+          mkdir -p campaign/reference
+          cp -r experiments/awn_comparison/adapter/source campaign/source
+          git clone --no-checkout https://github.com/nec-research/Adaptive-Width-Neural-Networks.git campaign/reference/awn
+          git -C campaign/reference/awn checkout --detach 8f9b23648678990dda9c46d2845d06d14c8431e1
+      - name: Recover only the missing pre-training acquisition cell
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=[json.loads(p.read_text()) for p in Path('evidence').rglob('record.json')]
+          assert len(rows)==119 and all(r['phase']=='confirmation' and r['test_scored'] for r in rows)
+          key=lambda r:(r['task'],r['epsilon'],r['block'],r['method'])
+          missing=('Spambase',.50,2,'awn_c')
+          assert len({key(r) for r in rows})==119 and missing not in {key(r) for r in rows}
+          PY
+          for attempt in 1 2 3; do
+            if python experiments/real_data_tuning/run.py run --phase confirmation --task Spambase --block 2 --method awn_c --epsilon .50 --lock rt1-lock.json --out "recovery/attempt-$attempt"; then
+              cp -r "recovery/attempt-$attempt" evidence/recovered
+              break
+            fi
+            python - "$attempt" <<'PY'
+          import sys,json
+          from pathlib import Path
+          r=json.loads((Path('recovery')/('attempt-'+sys.argv[1])/'failure.json').read_text())
+          assert 'hashes' not in r and any(s in r['error'] for s in ('RemoteDisconnected','URLError','TimeoutError','HTTPError')),r
+          PY
+          done
+          python experiments/real_data_tuning/run.py summarize --records evidence --lock rt1-lock.json --out rt1-final-summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rt1-final-recovery-audit
+          path: recovery/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rt1-final-summary
+          path: rt1-final-summary.json

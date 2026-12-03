@@ -1,0 +1,59 @@
+{
+  "protocol": "CS1-v1",
+  "test_scored": false,
+  "selected_fixed": "20",
+  "development_completed": 22,
+  "development_failures": [],
+  "ranking": [
+    {
+      "config": "20",
+      "jointly_eligible": 2,
+      "completed": 2
+    },
+    {
+      "config": "10",
+      "jointly_eligible": 2,
+      "completed": 2
+    },
+    {
+      "config": "50",
+      "jointly_eligible": 2,
+      "completed": 2
+    },
+    {
+      "config": "100",
+      "jointly_eligible": 2,
+      "completed": 2
+    },
+    {
+      "config": "75",
+      "jointly_eligible": 2,
+      "completed": 2
+    },
+    {
+      "config": "2",
+      "jointly_eligible": 1,
+      "completed": 2
+    },
+    {
+      "config": "5",
+      "jointly_eligible": 1,
+      "completed": 2
+    },
+    {
+      "config": "30",
+      "jointly_eligible": 1,
+      "completed": 2
+    },
+    {
+      "config": "3",
+      "jointly_eligible": 0,
+      "completed": 2
+    },
+    {
+      "config": "1",
+      "jointly_eligible": 0,
+      "completed": 2
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "stable_pin": "7b5e935293344544c45cb7da4ff1fb8499fbdab7",
+  "experiment_base": "4a16a57e9b7dc536f4b0e9d66a351524ca13c80f",
+  "studies": [
+    {
+      "folder": "inclusion_weighting",
+      "source_commit": "abcdb03293212e746885ab97d6263ffdc285f636",
+      "artifacts": [
+        {
+          "name": "iw1-summary",
+          "run_id": 47124297319,
+          "file": "iw1-summary.json",
+          "sha256": "2d83c0f4f21682550efd9b5f2b1b4e6d2a641f0c75ee32a134c1bfb051151b2f"
+        }
+      ]
+    },
+    {
+      "folder": "bayesian_pruning",
+      "source_commit": "664e07556649f3c7033e4bd26813288a56fc69ad",
+      "artifacts": [
+        {
+          "name": "bp1-summary",
+          "run_id": 47125169564,
+          "file": "bp1-summary.json",
+          "sha256": "dda1ce66f7b527be9fb9a5c21df353c1c43a7267c7065bc8b663a3874dc770f1"
+        },
+        {
+          "name": "bp1-lock",
+          "run_id": 47125169564,
+          "file": "bp1-lock.json",
+          "sha256": "81aeca877e064fb7fcdaa36cc40200ee504b2f6b9edad9d5911fecad00784dae"
+        }
+      ]
+    },
+    {
+      "folder": "real_data_tuning",
+      "source_commit": "057cf68d534a71662aff1d1cde58af886958fcda",
+      "artifacts": [
+        {
+          "name": "rt1-final-summary",
+          "run_id": 47140802205,
+          "file": "rt1-final-summary.json",
+          "sha256": "b5a8bfefbccf6d49a6963c823f85b9e0b988ef6ff0212ead59541b641d92c902"
+        },
+        {
+          "name": "rt1-recovered-lock",
+          "run_id": 47133948555,
+          "file": "rt1-lock.json",
+          "sha256": "f03ead108e28d37c658e035d7ceae1571ce818e58b74e5f27fc25cf4f8ca3670"
+        }
+      ]
+    },
+    {
+      "folder": "controller_sweep",
+      "source_commit": "2c24a5bb5a3c51cae453a0208c0808c321b30203",
+      "artifacts": [
+        {
+          "name": "cs1-summary",
+          "run_id": 47134257048,
+          "file": "cs1-summary.json",
+          "sha256": "a144e627971d80d5798da73f3d9532d3d79ad3f03b7c80e4818acdbfa249577a"
+        },
+        {
+          "name": "cs1-lock",
+          "run_id": 47134257048,
+          "file": "cs1-lock.json",
+          "sha256": "8d5622d93cef5db6228638710ac84c4ae0a26daa39192d2f8f0052bf388c73e2"
+        }
+      ]
+    }
+  ],
+  "mc1": {
+    "status": "pending recovery; not included in this snapshot",
+    "run_id": 47141178676
+  },
+  "code_verification": {
+    "stable_blobs": 22,
+    "all_stable_blobs_identical": true,
+    "extra_comparator_blobs": {
+      "code/fixed_bayesian.py": "d22bc219fc09dc45dedfbdb012caddafadf313e6",
+      "code/fixed_mlp.py": "62dc6f2bcfee383ed3c7fed37673270ec999f863",
+      "code/tabular_data.py": "1d0515913c37fb2152ce22c92e8298c8602fd204"
+    }
+  }
+}

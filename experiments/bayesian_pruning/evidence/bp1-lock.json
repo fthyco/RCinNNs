@@ -1,0 +1,25 @@
+{
+  "protocol": "BP1-v1",
+  "config": "w48_p01",
+  "test_scored": false,
+  "eligible_development_blocks": 2,
+  "development_records": 10,
+  "ranking": [
+    {
+      "config": "w48_p01",
+      "eligible": 2
+    },
+    {
+      "config": "w48_p05",
+      "eligible": 2
+    },
+    {
+      "config": "w24_p01",
+      "eligible": 1
+    },
+    {
+      "config": "w24_p05",
+      "eligible": 0
+    }
+  ]
+}

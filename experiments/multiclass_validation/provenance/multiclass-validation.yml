@@ -1,0 +1,173 @@
+name: Multiclass validation
+on:
+  push:
+    branches: [multiclass-validation]
+    paths:
+      - '.github/workflows/multiclass-validation.yml'
+      - 'experiments/multiclass_validation/**'
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - run: python experiments/multiclass_validation/run.py check --out runs/checks
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-checks
+          path: runs/
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [Digits10,Wine3,FashionMNIST]
+        config: [rcl,bayes8,logistic1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Acquire official Fashion-MNIST
+        if: matrix.task == 'FashionMNIST'
+        run: |
+          mkdir -p fashion
+          for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+            curl --fail --location --retry 3 --retry-all-errors --max-time 120 "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/$f" -o "fashion/$f"
+          done
+      - run: python experiments/multiclass_validation/run.py run --phase smoke --task "${{ matrix.task }}" --config "${{ matrix.config }}" --out runs/smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-smoke-${{ matrix.task }}-${{ matrix.config }}
+          path: runs/
+  development:
+    needs: [smoke,checks]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        task: [Digits10,Wine3,FashionMNIST]
+        block: [1,2]
+        config: [rcl,bayes8,bayes16,bayes24,bayes48,logistic01,logistic1,logistic10]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Acquire official Fashion-MNIST
+        if: matrix.task == 'FashionMNIST'
+        run: |
+          mkdir -p fashion
+          for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+            curl --fail --location --retry 3 --retry-all-errors --max-time 120 "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/$f" -o "fashion/$f"
+          done
+      - run: python experiments/multiclass_validation/run.py run --phase development --task "${{ matrix.task }}" --block "${{ matrix.block }}" --config "${{ matrix.config }}" --out runs/dev
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-dev-${{ matrix.task }}-${{ matrix.block }}-${{ matrix.config }}
+          path: runs/
+  lock:
+    needs: development
+    if: always() && needs.development.result != 'skipped' && needs.development.result != 'cancelled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: mc1-dev-*
+          path: evidence
+      - run: python experiments/multiclass_validation/run.py lock --records evidence --out mc1-lock.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mc1-lock
+          path: mc1-lock.json
+  confirmation:
+    needs: lock
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        task: [Digits10,Wine3,FashionMNIST]
+        block: [1,2,3,4,5]
+        config: [rcl,bayes,logistic]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Acquire official Fashion-MNIST
+        if: matrix.task == 'FashionMNIST'
+        run: |
+          mkdir -p fashion
+          for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+            curl --fail --location --retry 3 --retry-all-errors --max-time 120 "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/$f" -o "fashion/$f"
+          done
+      - uses: actions/download-artifact@v4
+        with:
+          name: mc1-lock
+      - run: python experiments/multiclass_validation/run.py run --phase confirmation --task "${{ matrix.task }}" --block "${{ matrix.block }}" --config "${{ matrix.config }}" --lock mc1-lock.json --out runs/confirm
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-confirm-${{ matrix.task }}-${{ matrix.block }}-${{ matrix.config }}
+          path: runs/
+  summary:
+    needs: confirmation
+    if: always() && needs.confirmation.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: mc1-lock
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: mc1-confirm-*
+          path: evidence
+      - run: python experiments/multiclass_validation/run.py summarize --records evidence --lock mc1-lock.json --out mc1-summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-summary
+          path: mc1-summary.json

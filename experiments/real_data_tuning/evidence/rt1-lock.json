@@ -1,0 +1,447 @@
+{
+  "protocol": "RT1-v1",
+  "test_scored": false,
+  "development_records": 144,
+  "selected": {
+    "BreastCancer": {
+      "0.15": {
+        "config": "s1_r6_lr003",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.09788039365602641
+          },
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.1692722776481157
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.1681211780298426
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.09477800324260273
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.13651391488926862
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.13388260314484704
+          }
+        ]
+      },
+      "0.3": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.21352499390732899
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.19403132611169488
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.09702762490242994
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0983446712363443
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.13326958856182486
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.13210765921956177
+          }
+        ]
+      },
+      "0.5": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.21351972391716528
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.19438522562024796
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.09857446683745597
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.10023387275153567
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.13893671459151516
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.13569491147015694
+          }
+        ]
+      }
+    },
+    "WineCultivarBinary": {
+      "0.15": {
+        "config": "s100_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0020539906164118546
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.002750480255281472
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0022091412136173855
+          },
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.15429233853769786
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.1467237425089444
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.1594965418846798
+          }
+        ]
+      },
+      "0.3": {
+        "config": "s1_r6_lr003",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.22604150986314775
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0020766575659390317
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.002352785938165659
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0021545984183307934
+          },
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.3181849735039858
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.31112681010930676
+          }
+        ]
+      },
+      "0.5": {
+        "config": "s1_r6_lr003",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.2263940342500783
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.002098311096360477
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0027237360423004097
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.0021230803761130277
+          },
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.372663769183115
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.6379521876390339
+          }
+        ]
+      }
+    },
+    "Digits9Rare": {
+      "0.15": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06850287314016723
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06924951402293576
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.046608151356390334
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.02159531924183274
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.03176243090420942
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.024450938196179398
+          }
+        ]
+      },
+      "0.3": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06748465098791984
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06915413634741965
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.046649518923782655
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.02207098665886784
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.023254607800337723
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.023473276860861696
+          }
+        ]
+      },
+      "0.5": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06938396347451238
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.06913946408526096
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.04670245771800403
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.02147142288683301
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.021977436743892426
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.023965622551228367
+          }
+        ]
+      }
+    },
+    "Spambase": {
+      "0.15": {
+        "config": "s1_r6_lr003",
+        "eligible_blocks": 0,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.16851814870742
+          },
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.18168448467876494
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.19166327935536506
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.2715637876937397
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.2914198200679807
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.32754453564158464
+          }
+        ]
+      },
+      "0.3": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.1868612416820245
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.19649619296414278
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.17375105196825122
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.28458358504270853
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 1,
+            "mean_validation_nll": 0.28402202341057864
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 0,
+            "mean_validation_nll": 0.36091969527927953
+          }
+        ]
+      },
+      "0.5": {
+        "config": "s1_r6_lr01",
+        "eligible_blocks": 2,
+        "all_configs": [
+          {
+            "config": "s1_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.1918809984179624
+          },
+          {
+            "config": "s1_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.20203487186169447
+          },
+          {
+            "config": "s1_r6_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.16948890204018952
+          },
+          {
+            "config": "s100_r_lr003",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.2940767448077299
+          },
+          {
+            "config": "s100_r_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.37564519632185744
+          },
+          {
+            "config": "s100_r6_lr01",
+            "eligible_blocks": 2,
+            "mean_validation_nll": 0.31012390885945984
+          }
+        ]
+      }
+    }
+  }
+}

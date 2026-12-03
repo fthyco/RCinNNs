@@ -1,0 +1,140 @@
+name: Recover missing categorical confirmations
+on:
+  push:
+    branches: [multiclass-validation]
+    paths:
+      - '.github/workflows/multiclass-recovery.yml'
+concurrency:
+  group: mc1-local-recovery
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+env:
+  RCL_PYTHON: '/home/malik/repos/rand/.venv.bak.py312/bin/python'
+  PYTHONNOUSERSITE: '1'
+  CUDA_VISIBLE_DEVICES: ''
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  recover:
+    runs-on: [self-hosted, linux, x64, rclinnns]
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        block: [2,3,4,5]
+        config: [rcl,bayes,logistic]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare and verify rand environment
+        run: |
+          set -euo pipefail
+          test -x "$RCL_PYTHON"
+          mkdir -p runs
+          "$RCL_PYTHON" - <<'PY'
+          import sys, importlib.util, subprocess
+          from pathlib import Path
+          expected=Path("/home/malik/repos/rand/.venv.bak.py312").resolve()
+          assert Path(sys.prefix).resolve()==expected, (sys.prefix,expected)
+          assert sys.version_info[:2]==(3,12),sys.version
+          import torch
+          assert torch.__version__=="2.14.0+cu130",torch.__version__
+          packages={"numpy":"numpy==2.3.5","scipy":"scipy==1.17.0","sklearn":"scikit-learn==1.8.0","numba":"numba==0.65.1"}
+          missing=[requirement for module,requirement in packages.items() if importlib.util.find_spec(module) is None]
+          if missing:
+              subprocess.check_call([sys.executable,"-m","pip","install",*missing])
+          else:
+              print("All required modules already installed")
+          PY
+          "$RCL_PYTHON" - <<'PY' | tee runs/environment.json
+          import sys,json,platform,torch,numpy,scipy,sklearn,numba
+          assert sys.version_info[:2]==(3,12),sys.version
+          assert torch.__version__=="2.14.0+cu130",torch.__version__
+          assert float(torch.tensor([1.,2.],device="cpu").sum())==3.
+          print(json.dumps(dict(python=sys.version,executable=sys.executable,torch=str(torch.__version__),numpy=numpy.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__,numba=numba.__version__,device="cpu",platform=platform.platform()),indent=2))
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: mc1-lock
+          run-id: 47141178676
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Acquire checksum-pinned data
+        run: |
+          mkdir -p fashion
+          for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+            curl --fail --location --retry 3 --retry-all-errors --max-time 120 "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/$f" -o "fashion/$f"
+          done
+      - run: |
+          "$RCL_PYTHON" experiments/multiclass_validation/run.py run --phase confirmation --task FashionMNIST --block "${{ matrix.block }}" --config "${{ matrix.config }}" --lock mc1-lock.json --out runs/recover
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-recovery-${{ matrix.block }}-${{ matrix.config }}
+          path: runs/
+  summary:
+    needs: recover
+    if: always() && needs.recover.result != 'skipped' && needs.recover.result != 'cancelled'
+    runs-on: [self-hosted, linux, x64, rclinnns]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare and verify rand environment
+        run: |
+          set -euo pipefail
+          test -x "$RCL_PYTHON"
+          mkdir -p runs
+          "$RCL_PYTHON" - <<'PY'
+          import sys, importlib.util, subprocess
+          from pathlib import Path
+          expected=Path("/home/malik/repos/rand/.venv.bak.py312").resolve()
+          assert Path(sys.prefix).resolve()==expected, (sys.prefix,expected)
+          assert sys.version_info[:2]==(3,12),sys.version
+          import torch
+          assert torch.__version__=="2.14.0+cu130",torch.__version__
+          packages={"numpy":"numpy==2.3.5","scipy":"scipy==1.17.0","sklearn":"scikit-learn==1.8.0","numba":"numba==0.65.1"}
+          missing=[requirement for module,requirement in packages.items() if importlib.util.find_spec(module) is None]
+          if missing:
+              subprocess.check_call([sys.executable,"-m","pip","install",*missing])
+          else:
+              print("All required modules already installed")
+          PY
+          "$RCL_PYTHON" - <<'PY' | tee runs/environment.json
+          import sys,json,platform,torch,numpy,scipy,sklearn,numba
+          assert sys.version_info[:2]==(3,12),sys.version
+          assert torch.__version__=="2.14.0+cu130",torch.__version__
+          assert float(torch.tensor([1.,2.],device="cpu").sum())==3.
+          print(json.dumps(dict(python=sys.version,executable=sys.executable,torch=str(torch.__version__),numpy=numpy.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__,numba=numba.__version__,device="cpu",platform=platform.platform()),indent=2))
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: mc1-lock
+          run-id: 47141178676
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: mc1-confirm-*
+          path: evidence/original
+          run-id: 47141178676
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: mc1-recovery-*
+          path: evidence/recovery
+      - run: |
+          "$RCL_PYTHON" - <<'PY'
+          from pathlib import Path
+          import json
+          r=[json.loads(p.read_text()) for p in Path('evidence/original').rglob('record.json')]
+          assert len(r)==33 and all(v['test_scored'] for v in r)
+          assert all(v['task']!='FashionMNIST' or v['block']==1 for v in r)
+          PY
+          "$RCL_PYTHON" experiments/multiclass_validation/run.py summarize --records evidence --lock mc1-lock.json --out mc1-final-summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mc1-final-summary
+          path: |
+            mc1-final-summary.json
+            runs/environment.json
