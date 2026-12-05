@@ -1,6 +1,6 @@
 # P1 — Independent contribution isolation: results
 
-Executed on 3 December 2026. Protocol P1-v1 unchanged. Smoke: [4/4](https://github.com/fthyco/RCLinNNs/actions/runs/47055382218). Development: [20/20 and frozen lock](https://github.com/fthyco/RCLinNNs/actions/runs/47056063353). Confirmation: [50/50 and summary](https://github.com/fthyco/RCLinNNs/actions/runs/47057350416). Summary archived from the successful summarize job's printed JSON (job 144088565270); the original artifact ID is 15696815874, ZIP SHA256 f7ddf5677ec4d54669ccd4b955bf2024919afe3436668cf044c60a3738c2fe7f. Raw per-run artifacts remain in Actions; they were not independently replayed or copied in this archival step.
+Executed on 3 December 2026. Protocol P1-v1 unchanged. Smoke: [4/4](https://github.com/fthyco/RCinNNs/actions/runs/47055382218). Development: [20/20 and frozen lock](https://github.com/fthyco/RCinNNs/actions/runs/47056063353). Confirmation: [50/50 and summary](https://github.com/fthyco/RCinNNs/actions/runs/47057350416). Summary archived from the successful summarize job's printed JSON (job 144088565270); the original artifact ID is 15696815874, ZIP SHA256 f7ddf5677ec4d54669ccd4b955bf2024919afe3436668cf044c60a3738c2fe7f. Raw per-run artifacts remain in Actions; they were not independently replayed or copied in this archival step.
 
 ## Primary outcome
 
@@ -24,6 +24,6 @@ AWN-C improves terminal NLL in all ten blocks vs native AWN at matched settings;
 
 Full vs no-search: final conditional training feasibility 10/10 vs 5/10. Full has lower terminal test NLL in 7/10 (mean paired difference -0.0738376) and +5.6226 pp mean terminal accuracy, but fewer terminal connections in only 3/10. Of 7 jointly eligible selected pairs, full smaller in 1/7. Structural intervention improves reliability in this experiment; not an isolated proof that it minimizes capacity. Observed risk ledger: 0 violations in 640790 checks across full and no-search; checks are not independent trials.
 
-Interpretation: evidence of system-level added value beyond this particular AWN feedback-constraint adaptation under a locked protocol on SpiralHard. The comparison changes multiple structural and probabilistic components; the AWN-native CE and RCL expected conditional loss are different training quantities. Equal updates are not equal compute, connection counts are not total memory or time, and novelty/priority and generalization to real data remain distinct questions.
+Interpretation: evidence of system-level added value beyond this particular AWN feedback-constraint adaptation under a locked protocol on SpiralHard. The comparison changes multiple structural and probabilistic components; the AWN-native CE and RCinNNs expected conditional loss are different training quantities. Equal updates are not equal compute, connection counts are not total memory or time, and novelty/priority and generalization to real data remain distinct questions.
 
 The archive does not establish global optimality or superiority over all constrained architectural learners.

@@ -11,7 +11,7 @@ permissions:
   contents: read
   actions: read
 env:
-  RCL_PYTHON: '/home/malik/repos/rand/.venv.bak.py312/bin/python'
+  RCinNNs_PYTHON: '/home/malik/repos/rand/.venv.bak.py312/bin/python'
   PYTHONNOUSERSITE: '1'
   CUDA_VISIBLE_DEVICES: ''
   OMP_NUM_THREADS: '1'
@@ -32,9 +32,9 @@ jobs:
       - name: Prepare and verify rand environment
         run: |
           set -euo pipefail
-          test -x "$RCL_PYTHON"
+          test -x "$RCinNNs_PYTHON"
           mkdir -p runs
-          "$RCL_PYTHON" - <<'PY'
+          "$RCinNNs_PYTHON" - <<'PY'
           import sys, importlib.util, subprocess
           from pathlib import Path
           expected=Path("/home/malik/repos/rand/.venv.bak.py312").resolve()
@@ -49,7 +49,7 @@ jobs:
           else:
               print("All required modules already installed")
           PY
-          "$RCL_PYTHON" - <<'PY' | tee runs/environment.json
+          "$RCinNNs_PYTHON" - <<'PY' | tee runs/environment.json
           import sys,json,platform,torch,numpy,scipy,sklearn,numba
           assert sys.version_info[:2]==(3,12),sys.version
           assert torch.__version__=="2.14.0+cu130",torch.__version__
@@ -68,7 +68,7 @@ jobs:
             curl --fail --location --retry 3 --retry-all-errors --max-time 120 "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/$f" -o "fashion/$f"
           done
       - run: |
-          "$RCL_PYTHON" experiments/multiclass_validation/run.py run --phase confirmation --task FashionMNIST --block "${{ matrix.block }}" --config "${{ matrix.config }}" --lock mc1-lock.json --out runs/recover
+          "$RCinNNs_PYTHON" experiments/multiclass_validation/run.py run --phase confirmation --task FashionMNIST --block "${{ matrix.block }}" --config "${{ matrix.config }}" --lock mc1-lock.json --out runs/recover
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -83,9 +83,9 @@ jobs:
       - name: Prepare and verify rand environment
         run: |
           set -euo pipefail
-          test -x "$RCL_PYTHON"
+          test -x "$RCinNNs_PYTHON"
           mkdir -p runs
-          "$RCL_PYTHON" - <<'PY'
+          "$RCinNNs_PYTHON" - <<'PY'
           import sys, importlib.util, subprocess
           from pathlib import Path
           expected=Path("/home/malik/repos/rand/.venv.bak.py312").resolve()
@@ -100,7 +100,7 @@ jobs:
           else:
               print("All required modules already installed")
           PY
-          "$RCL_PYTHON" - <<'PY' | tee runs/environment.json
+          "$RCinNNs_PYTHON" - <<'PY' | tee runs/environment.json
           import sys,json,platform,torch,numpy,scipy,sklearn,numba
           assert sys.version_info[:2]==(3,12),sys.version
           assert torch.__version__=="2.14.0+cu130",torch.__version__
@@ -123,14 +123,14 @@ jobs:
           pattern: mc1-recovery-*
           path: evidence/recovery
       - run: |
-          "$RCL_PYTHON" - <<'PY'
+          "$RCinNNs_PYTHON" - <<'PY'
           from pathlib import Path
           import json
           r=[json.loads(p.read_text()) for p in Path('evidence/original').rglob('record.json')]
           assert len(r)==33 and all(v['test_scored'] for v in r)
           assert all(v['task']!='FashionMNIST' or v['block']==1 for v in r)
           PY
-          "$RCL_PYTHON" experiments/multiclass_validation/run.py summarize --records evidence --lock mc1-lock.json --out mc1-final-summary.json
+          "$RCinNNs_PYTHON" experiments/multiclass_validation/run.py summarize --records evidence --lock mc1-lock.json --out mc1-final-summary.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

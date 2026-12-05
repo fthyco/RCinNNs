@@ -1,4 +1,6 @@
 # IW1 — inclusion weighting isolation (prospective)
+
+**Recorded status:** 27/30 confirmation cells completed; three scientific failures retained. See [follow-up results](../FOLLOWUP_EVIDENCE.md). The remaining text preserves the original prospective design and conditions.
 Stable pin 7b5e935293344544c45cb7da4ff1fb8499fbdab7; all 22 stable code blobs checked identical to experiment base 4a16a57e9b7dc536f4b0e9d66a351524ca13c80f. No modifications to stable code.
 
 Question: does the inclusion-weighted parameter KL contribute to the attained quality–capacity tradeoff when all other mechanisms are retained?

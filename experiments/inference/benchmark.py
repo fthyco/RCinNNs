@@ -1,4 +1,4 @@
-"""Paired inference latency: frozen AWN, fresh MC and cached MC RCL."""
+"""Paired inference latency: frozen AWN, fresh MC and cached MC RCinNNs."""
 import argparse, copy, hashlib, json, math, os, platform, random, statistics, sys, time
 from pathlib import Path
 for key in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS'):

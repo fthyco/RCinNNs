@@ -1,7 +1,7 @@
 # E10 — independent held-out evaluation protocol
 
 ## E10 — independent held-out confirmation
-Status: COMPLETED, smoke and 20/20 full cells. See [RESULTS.md](RESULTS.md) and [run 46875077736](https://github.com/fthyco/RCLinNNs/actions/runs/46875077736). Raw durable archive remains open.
+Status: COMPLETED, smoke and 20/20 full cells. See [RESULTS.md](RESULTS.md) and [run 46875077736](https://github.com/fthyco/RCinNNs/actions/runs/46875077736). Raw durable archive remains open.
 - Five independent paired SpiralHard blocks. Same class geometry and noise as development; independent RNG streams for train/validation/test, 7200/800/2000 points, balanced classes. Train-only normalization. Model seeds 42,123,456,789,1000 assigned one per data block; report variation across paired blocks, not isolated seed effects.
 - Frozen Stable algorithm: 8000 updates, epsilon .15, joint risk .01, original audited proposals and optimizer. No changes to source code. Fixed Bayesian widths 24 and 32 (historical G73 runner), deterministic 24-wide MLP at historical selected lr .003; all use 8000 updates, shared data and batch-index schedule. These are preselected reference cells, not proof of optimally tuned baselines. Equal updates are not equal compute.
 - Test data generated only after final training and final parameter hash; never passed to training. No checkpoint selection by test; 256 MC evaluation draws for Bayesian models. No post-test hyperparameter changes in this confirmatory cohort.

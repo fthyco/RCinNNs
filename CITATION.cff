@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the specific revision."
+title: "RCinNNs: Representational Complexity in Neural Networks"
+type: software
+authors:
+  - family-names: Fathy
+    given-names: Muhammad
+repository-code: "https://github.com/fthyco/RCinNNs"

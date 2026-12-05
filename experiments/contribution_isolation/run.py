@@ -1,4 +1,4 @@
-"""Prospective P1: native AWN objective vs feedback-weighted AWN, full vs no-search RCL."""
+"""Prospective P1: native AWN objective vs feedback-weighted AWN, full vs no-search RCinNNs."""
 import argparse, copy, hashlib, json, math, sys, time, traceback
 from pathlib import Path
 from statistics import median, mean

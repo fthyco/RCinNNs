@@ -1,6 +1,6 @@
 # Tss training-budget audit (prospective, after 8000-update development)
 
-The 8000-update development phase completed all 16 cells (run 46922804068); its primary overlap gate failed: RCL r15 achieved .15 validation NLL in both blocks, AWN best candidate a100_leaky_relu in one of two. AWN second block NLL was still falling (.3330 at 6400, .2161 at 8000). No confirmation test was scored. Original lock remains archived.
+The 8000-update development phase completed all 16 cells (run 46922804068); its primary overlap gate failed: RCinNNs r15 achieved .15 validation NLL in both blocks, AWN best candidate a100_leaky_relu in one of two. AWN second block NLL was still falling (.3330 at 6400, .2161 at 8000). No confirmation test was scored. Original lock remains archived.
 
 Purpose: avoid mistaking unequal convergence rates for representational economy. One fixed extension to 32000 updates for BOTH methods, same two development blocks, using only previously selected primary configs r15 and a100_leaky_relu (four new trajectories). No further configuration search. Fresh deterministic training with longer planned horizon, not checkpoint continuation; original 8000 results retained. Same batch schedule, data, checkpoint cadence, model code and target. Equal updates are not equal compute; still not original AWN published full training protocol. No test scoring during development.
 

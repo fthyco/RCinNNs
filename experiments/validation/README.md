@@ -18,7 +18,7 @@ The original validation applies to the 73-file pinned checkout c42ca65d3586e04fa
 
 ## Post-cleanup execution verification
 
-[Actions run 46939802730](https://github.com/fthyco/RCLinNNs/actions/runs/46939802730) completed successfully. Two 8000-update seed-42 replays on the same CPU runner matched all ten recorded fields exactly between the reduced stable and full experiment checkouts. Both passed all 20 historical numerical checkpoints, 19 proposal decisions, 38 exact screening ranks and 8019 risk checks without violations. Both retained the historical 4/10 bitwise-field match; this is not historical bitwise parity. Source checks 22/22 and 73/73; repair 3/3 and smoke ranks 2/2 each. T1–T3 source/manifests and G1, E10, AWN/inference smoke checks passed. See cleanup_replay.json for exact tested commits and artifact references. No full campaign rerun or new scientific claim.
+[Actions run 46939802730](https://github.com/fthyco/RCinNNs/actions/runs/46939802730) completed successfully. Two 8000-update seed-42 replays on the same CPU runner matched all ten recorded fields exactly between the reduced stable and full experiment checkouts. Both passed all 20 historical numerical checkpoints, 19 proposal decisions, 38 exact screening ranks and 8019 risk checks without violations. Both retained the historical 4/10 bitwise-field match; this is not historical bitwise parity. Source checks 22/22 and 73/73; repair 3/3 and smoke ranks 2/2 each. T1–T3 source/manifests and G1, E10, AWN/inference smoke checks passed. See cleanup_replay.json for exact tested commits and artifact references. No full campaign rerun or new scientific claim.
 
 ## Current source layout
 
@@ -26,7 +26,7 @@ The recorded verification above applies to the tested source revisions. The curr
 
 ## Descriptive-module refactor
 
-[Actions run 46954280375](https://github.com/fthyco/RCLinNNs/actions/runs/46954280375) successfully verified the renamed layout on 2 December 2026.
+[Actions run 46954280375](https://github.com/fthyco/RCinNNs/actions/runs/46954280375) successfully verified the renamed layout on 2 December 2026.
 
 - Pinned stable: `400d5f29f4e9c166652999b56f8bf43b1bff2828`; experiment: `6bf0f643c7559342599019a799993627ad14e1b2`.
 - Ubuntu 24.04, Python 3.13.5, PyTorch 2.10.0 CPU; pinned requirements. Fresh installation and compilation passed.

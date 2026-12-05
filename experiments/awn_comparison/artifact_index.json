@@ -3,7 +3,7 @@
   "runs": [
     {
       "run_id": 46922804068,
-      "run_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068",
+      "run_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068",
       "artifacts": [
         {
           "id": 15630925999,
@@ -12,7 +12,7 @@
           "sha256": "sha256:ce04078585825b6bc2ed50b4e718b9d8e2a7409409b346b7c0d1ce34747f59a7",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630925999"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630925999"
         },
         {
           "id": 15630796567,
@@ -21,7 +21,7 @@
           "sha256": "sha256:98fd9a79ad59021301030107e121dc036bcfedb5151132ac2084bd75d5cd61c4",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630796567"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630796567"
         },
         {
           "id": 15630755787,
@@ -30,7 +30,7 @@
           "sha256": "sha256:492660d667f79b5346e80e2e16a0e32c9c366091947d45bf0bdb71c31beffaa8",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630755787"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630755787"
         },
         {
           "id": 15630370834,
@@ -39,7 +39,7 @@
           "sha256": "sha256:42563aeb9b0b0fc4d37d112db008ea74ee9e2d6c11ed3b88dba00cfa2a4e7452",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630370834"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630370834"
         },
         {
           "id": 15630162262,
@@ -48,7 +48,7 @@
           "sha256": "sha256:ee3b1af518a75c2fe45ccc69ef7723238a89ff6ece8e577c8fc52a062de2881e",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630162262"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630162262"
         },
         {
           "id": 15630111197,
@@ -57,7 +57,7 @@
           "sha256": "sha256:106611e51d81b3f89857525d93141ac0dc5c5cee0b90b222db2f89ebe26484d3",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630111197"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630111197"
         },
         {
           "id": 15630006308,
@@ -66,7 +66,7 @@
           "sha256": "sha256:3b97e8ea343e9347ad7429ef89c56c7505b4f9ee5d440dc99a231f47b9ce6c1c",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15630006308"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15630006308"
         },
         {
           "id": 15629936460,
@@ -75,7 +75,7 @@
           "sha256": "sha256:d2ac11fecd852b568769ac5f46b5f73d09c324be7b95b920545afcfc51742a44",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629936460"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629936460"
         },
         {
           "id": 15629890710,
@@ -84,7 +84,7 @@
           "sha256": "sha256:758206e1963519037ca64ecd01e8127083df8c023508ec29ad691c82c39b8dfc",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629890710"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629890710"
         },
         {
           "id": 15629871432,
@@ -93,7 +93,7 @@
           "sha256": "sha256:af53c7d08f27678eb3d371d5bfaff13bd4c1029cfcaa3f442b37e5332524630c",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629871432"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629871432"
         },
         {
           "id": 15629815632,
@@ -102,7 +102,7 @@
           "sha256": "sha256:b56d99aaad4690c76af0987952e2a024dd6a03786b2357486eff655c471c547a",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629815632"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629815632"
         },
         {
           "id": 15629506534,
@@ -111,7 +111,7 @@
           "sha256": "sha256:f454c2f58275b54b4e66d5877f16b7c603da07aed38c01d19539253bbd6f72a5",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629506534"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629506534"
         },
         {
           "id": 15629456852,
@@ -120,7 +120,7 @@
           "sha256": "sha256:550a08f757d1ec3e4df3796bbdf622492aff710eb483fe829a4a3e1c8e7565d9",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629456852"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629456852"
         },
         {
           "id": 15629372262,
@@ -129,7 +129,7 @@
           "sha256": "sha256:b20ea31a021f7cb59bfea5a33b12165edbf48e9684f3c24dca5b725aa5bcfae8",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629372262"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629372262"
         },
         {
           "id": 15629197312,
@@ -138,7 +138,7 @@
           "sha256": "sha256:6c1034a940e5e86eb63b82ad40eea6756ca854a1a8fade7c2983a8aceb5ec030",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15629197312"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15629197312"
         },
         {
           "id": 15628692865,
@@ -147,7 +147,7 @@
           "sha256": "sha256:075e88fe1a18e57f8e46e810a82b46ea5fd24a0cd7a2083a5c8ba6a1927a5fba",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15628692865"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15628692865"
         },
         {
           "id": 15628657967,
@@ -156,13 +156,13 @@
           "sha256": "sha256:a6c973ab1a9589675c90bee68d38081a98aaf3d8fe683866f96f48424f93b103",
           "expired": false,
           "expires_at": "2027-03-02T16:08:42Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46922804068/artifacts/15628657967"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46922804068/artifacts/15628657967"
         }
       ]
     },
     {
       "run_id": 46926616745,
-      "run_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745",
+      "run_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745",
       "artifacts": [
         {
           "id": 15634165337,
@@ -171,7 +171,7 @@
           "sha256": "sha256:39dce0c71cdd5a131e8aa8cf79643065f1a45048c7f3400269e8f2df18931915",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15634165337"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15634165337"
         },
         {
           "id": 15634130580,
@@ -180,7 +180,7 @@
           "sha256": "sha256:03424059a208acacccf31d5248262100ae2057dd29a51be8043a78dbc22f0f1d",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15634130580"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15634130580"
         },
         {
           "id": 15633985418,
@@ -189,7 +189,7 @@
           "sha256": "sha256:2013304c0328f6b898232bd1a474431615c3d8386b9e8fa4e3fb69fa2f4716b0",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15633985418"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15633985418"
         },
         {
           "id": 15633440925,
@@ -198,7 +198,7 @@
           "sha256": "sha256:0682409f4dc9696cb9ecb6c781d454cfb4ed1fd5916bc727a074853e485a49e8",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15633440925"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15633440925"
         },
         {
           "id": 15633420446,
@@ -207,7 +207,7 @@
           "sha256": "sha256:1044bfd79711b517fb5a33d5a1b7f083383516a0ec54dc6bbccb765e247031e3",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15633420446"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15633420446"
         },
         {
           "id": 15633410473,
@@ -216,7 +216,7 @@
           "sha256": "sha256:35b53701ad22d643c4bc288c7feab55951291f282871ee1a09159434cd84ed95",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15633410473"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15633410473"
         },
         {
           "id": 15633351281,
@@ -225,7 +225,7 @@
           "sha256": "sha256:5934d56bd27ef2726f58b588ab3a7b7f61da7fc00accc0bb481de3fe5e1700e2",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15633351281"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15633351281"
         },
         {
           "id": 15632261279,
@@ -234,7 +234,7 @@
           "sha256": "sha256:2cce2b85aba7804b6ce455af231087f0b3a638054e4c3dc3c12abd8216676cd9",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15632261279"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15632261279"
         },
         {
           "id": 15632109027,
@@ -243,7 +243,7 @@
           "sha256": "sha256:a10fc057ee3a7f25d381ab1c29990acfb33f782c25afa5853ed6d16dfe0ff174",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15632109027"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15632109027"
         },
         {
           "id": 15631716536,
@@ -252,7 +252,7 @@
           "sha256": "sha256:a84ffb9f3d351d917c86fc883e82774dd865b893fb2df5ef10a9056c2a73fc53",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15631716536"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15631716536"
         },
         {
           "id": 15631637197,
@@ -261,7 +261,7 @@
           "sha256": "sha256:fe717af2848cb6d6c0d7068974630ba33b6878b6002bc38b24db365a4606e261",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15631637197"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15631637197"
         },
         {
           "id": 15631063974,
@@ -270,7 +270,7 @@
           "sha256": "sha256:846db1bd2c2326e7032411a3326aff9f6f3311f21a384395c1fd423ae0c22b8a",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15631063974"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15631063974"
         },
         {
           "id": 15630239895,
@@ -279,7 +279,7 @@
           "sha256": "sha256:13df1b9f871959191547d070dbf538d1c6456d53181595c328e65697311b250e",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15630239895"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15630239895"
         },
         {
           "id": 15629739372,
@@ -288,7 +288,7 @@
           "sha256": "sha256:4d71b5126afa0d9710b8ba5e1f02a8844d43d66e92ffcdded8aeb9fa9757b50e",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15629739372"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15629739372"
         },
         {
           "id": 15629604828,
@@ -297,7 +297,7 @@
           "sha256": "sha256:9cd3ec15e95f59b7651de4b03c7c74c883c1dd962cf2e3fa082079621c7ab939",
           "expired": false,
           "expires_at": "2027-03-02T16:33:37Z",
-          "download_url": "https://github.com/fthyco/RCLinNNs/actions/runs/46926616745/artifacts/15629604828"
+          "download_url": "https://github.com/fthyco/RCinNNs/actions/runs/46926616745/artifacts/15629604828"
         }
       ]
     }

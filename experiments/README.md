@@ -5,6 +5,13 @@
 - [Contribution isolation](contribution_isolation/) — P1
 - [Real-data validation](real_data_validation/) — P2
 - [Complexity–prediction frontier](complexity_frontier/) — P3
+- [Inclusion weighting](inclusion_weighting/) — IW1
+- [Bayesian pruning](bayesian_pruning/) — BP1
+- [Dataset-specific AWN-C tuning](real_data_tuning/) — RT1
+- [Fixed multiplier sweep](controller_sweep/) — CS1
+- [Multiclass validation](multiclass_validation/) — MC1
+
+[Confirmation ledger](CONFIRMATION_LEDGER.md) · [Follow-up results](FOLLOWUP_EVIDENCE.md) · [Verified overlap audit](confirmation_overlap_audit.json)
 
 [Evidence map and overlap audit](EVIDENCE_MAP.md)
 
