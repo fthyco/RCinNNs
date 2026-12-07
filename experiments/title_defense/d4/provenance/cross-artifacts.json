@@ -1,0 +1,98 @@
+{
+  "run": 47851340194,
+  "attempt": 1,
+  "commit": "e00ab79e594aa8b731616ca6d1cc4ce0d1559492",
+  "artifacts": [
+    {
+      "id": 16075870995,
+      "name": "d4-crossed-summary",
+      "digest": "sha256:b85535d99f18966d2236e3e670e0df4f6737b7d28e25019538d27a9c03a199a1",
+      "size_in_bytes": 11589717,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16075770182,
+      "name": "d4-crossed-Sparse8-12003",
+      "digest": "sha256:63a766e61e75015ee92348c53f9c250417d6af296368dae7af2282c7fad3e9fb",
+      "size_in_bytes": 2202925,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16075455082,
+      "name": "d4-crossed-Sparse2-12005",
+      "digest": "sha256:72483ae2997b09242beaba6426037ee2a026fb9beea3766e23c6eaf6af496cbc",
+      "size_in_bytes": 2100519,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16075261528,
+      "name": "d4-crossed-Sparse8-12002",
+      "digest": "sha256:6047359f2d94a261553bd47a232a1fd3e131e3c053846b6e1a93093413f8029a",
+      "size_in_bytes": 2279561,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16074822467,
+      "name": "d4-crossed-Sparse8-12001",
+      "digest": "sha256:cd1dbd13d31ad41ef996ce6888085b48484cc7f6d70b4fb27d9a5da1ad9fd327",
+      "size_in_bytes": 2271166,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16074511127,
+      "name": "d4-crossed-Sparse2-12001",
+      "digest": "sha256:0922b6d349bf97cd21ef606e2a6097602a8a3b33e8a00a28225675370a367e74",
+      "size_in_bytes": 1995906,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16074436605,
+      "name": "d4-crossed-Sparse2-12004",
+      "digest": "sha256:f0eba003ab6f3219e0cfc5a202841275276af3aa7acc74a7e41d7ac2dc0ab52d",
+      "size_in_bytes": 2260671,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16074081961,
+      "name": "d4-crossed-Sparse8-12004",
+      "digest": "sha256:9251923d4063a0299d4280c8d5c85e34213b25c3c23aaf6b8d829888e22627e4",
+      "size_in_bytes": 2110176,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16073612587,
+      "name": "d4-crossed-Sparse2-12002",
+      "digest": "sha256:55bdaba05921c83d2ce178829d1c7cf9074f1ca30d0eb7408377045b25ceb35a",
+      "size_in_bytes": 2262618,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16073279591,
+      "name": "d4-crossed-Sparse8-12005",
+      "digest": "sha256:a0b5c16d267a878c9a14dd92e4b293a30864fbed087682c32f2f2690c66449de",
+      "size_in_bytes": 2241925,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16073224622,
+      "name": "d4-crossed-Sparse2-12003",
+      "digest": "sha256:b2dc0c259dc0064ea62691743b0b4a63e577a81f1f4fb81b271cbf0b7fff3854",
+      "size_in_bytes": 2286497,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16072668905,
+      "name": "d4-smoke",
+      "digest": "sha256:23990f7dfc080f77dc0bf6427283032709443ac7104af402e3601f186089cb46",
+      "size_in_bytes": 159895,
+      "expires_at": "2027-03-07T15:13:14Z"
+    },
+    {
+      "id": 16072374307,
+      "name": "d4-diagonal",
+      "digest": "sha256:f6323fd693ecdfd8bc9e8b735254960d205b3e33e934405da5beeaeb2bb1f328",
+      "size_in_bytes": 2228126,
+      "expires_at": "2027-03-07T15:13:14Z"
+    }
+  ]
+}

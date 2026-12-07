@@ -1,0 +1,119 @@
+{
+  "protocol": "D4-init-training-cross-v1",
+  "run": 47851340194,
+  "attempt": 1,
+  "commit": "e00ab79e594aa8b731616ca6d1cc4ce0d1559492",
+  "registered": 50,
+  "completed": 50,
+  "reused": 10,
+  "new_completed": 40,
+  "train_test_feasible": 50,
+  "step_checks": 1603950,
+  "new_step_checks": 1283160,
+  "step_violations": 0,
+  "max_risk": 0.00968013713068705,
+  "parity_max_law_error": 8.881784197001252e-16,
+  "summary_json_sha256": "d903c46bbe154e92d84ab574dce48ad7360ab27ecccbc4c1a035dba80bd860ea",
+  "endpoints_json_sha256": "0e2d8137acb273e73810806f1ea20ba12fb4f458d5a8958ca1840ec74932a392",
+  "panels": [
+    {
+      "task": "Sparse2",
+      "I_init_nats": 0.7569559851561654,
+      "I_training_nats": 0.28148382913797665,
+      "I_joint_identity_nats": 1.3121104728995743,
+      "I_init_given_training_nats": 1.0306266437615976,
+      "I_training_given_init_nats": 0.5551544877434089,
+      "conditional_dependence_nats": 0.2736706586054325,
+      "init_holdout_training_log_gain": 0.01644315624334301,
+      "init_holdout_training_accuracy": 0.37689145558957166,
+      "training_holdout_init_log_gain": -1.0106070604462682,
+      "training_holdout_init_accuracy": 0.16891610429407936,
+      "init_dominant_checkpoints": 80,
+      "min_tv_gap": 0.04952192006435785,
+      "mean_joint_kl": 124.3797404039411,
+      "mean_test_nll": 0.008699135618603072,
+      "selected_checkpoints": [
+        [
+          400,
+          0.23489402864811035,
+          0.1853721085837525
+        ],
+        [
+          800,
+          0.3345192277045043,
+          0.2796964660732092
+        ],
+        [
+          4000,
+          0.352312364678077,
+          0.24607955095414907
+        ],
+        [
+          8000,
+          0.3774470811895212,
+          0.26327735090208376
+        ],
+        [
+          16000,
+          0.43957834163895165,
+          0.23597751293513955
+        ],
+        [
+          32000,
+          0.39807846911665107,
+          0.23870416294948804
+        ]
+      ]
+    },
+    {
+      "task": "Sparse8",
+      "I_init_nats": 1.016146310256844,
+      "I_training_nats": 0.3596457617780615,
+      "I_joint_identity_nats": 1.469386797461496,
+      "I_init_given_training_nats": 1.1097410356834345,
+      "I_training_given_init_nats": 0.45324048720465204,
+      "conditional_dependence_nats": 0.09359472542659031,
+      "init_holdout_training_log_gain": 0.7782822719926981,
+      "init_holdout_training_accuracy": 0.615763116240247,
+      "training_holdout_init_log_gain": -0.7584071293358478,
+      "training_holdout_init_accuracy": 0.2572996224659506,
+      "init_dominant_checkpoints": 80,
+      "min_tv_gap": 0.13805465645274784,
+      "mean_joint_kl": 125.97963402468845,
+      "mean_test_nll": 0.01027332027075127,
+      "selected_checkpoints": [
+        [
+          400,
+          0.2993320873024237,
+          0.1190295316041502
+        ],
+        [
+          800,
+          0.44751845245880184,
+          0.309463796006054
+        ],
+        [
+          4000,
+          0.36244351866976154,
+          0.1256945751895856
+        ],
+        [
+          8000,
+          0.39094016571983814,
+          0.16390913953061007
+        ],
+        [
+          16000,
+          0.5133375954766296,
+          0.20151913701855256
+        ],
+        [
+          32000,
+          0.5410425708258761,
+          0.17874445878335013
+        ]
+      ]
+    }
+  ],
+  "verification": "Verified summary and smoke ZIP SHA-256 against provider; audited 50 unique endpoints, data fingerprints, 4000 checkpoint laws, terminal equality, predictive feasibility and recorded risk checks. Independently recomputed six MI quantities and all 160 pairs of checkpoint means; maximum MI discrepancy 4.44e-16, TV exact. CV scores copied from verified summary. Individual raw training ZIPs not separately downloaded for this audit."
+}
