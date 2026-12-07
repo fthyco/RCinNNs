@@ -1,0 +1,449 @@
+{
+  "scope": "Revised six-condition cohort; original ten-condition protocol interrupted; exploratory/revised, not original confirmation.",
+  "run": 47808024288,
+  "attempt": 1,
+  "source_commit": "d85b7893048c262dc4c8cc762520ad800f35b35a",
+  "run_conclusion": "cancelled",
+  "registered": 600,
+  "recorded": 600,
+  "completed": 587,
+  "representation_infeasible": 13,
+  "train_feasible": 476,
+  "full_train_feasible": 98,
+  "full_train_and_test_feasible": 89,
+  "step_checks": 18807068,
+  "step_violations": 0,
+  "maximum_recorded_risk": 0.009940104534430505,
+  "artifacts": 120,
+  "downloaded_manifest_fnv64": "ee3121924c80cbb0",
+  "downloaded_manifest_sha256": "d2749b729086e8022457d651feac8c3bbf62f9450eed9c6cf9ea39ec39baf371",
+  "primary": [
+    {
+      "pathway": "gradient",
+      "control": "decoupled",
+      "observed_pairs": 55,
+      "tv_gt_005": 54,
+      "median_tv": 0.433347,
+      "matched_quality": 41,
+      "both_train_feasible": 41,
+      "matched_lower_kl": 29,
+      "matched_lower_expected": 40,
+      "matched_lower_physical": 40,
+      "median_delta_kl": -1.005026,
+      "median_delta_expected": -7.466952,
+      "median_delta_physical": -27,
+      "median_delta_test_nll": 0.00018,
+      "nominal_p": 4.8614808359492834e-11,
+      "nominal_holm_p": null
+    },
+    {
+      "pathway": "gradient",
+      "control": "uniform",
+      "observed_pairs": 60,
+      "tv_gt_005": 54,
+      "median_tv": 0.339374,
+      "matched_quality": 41,
+      "both_train_feasible": 41,
+      "matched_lower_kl": 36,
+      "matched_lower_expected": 2,
+      "matched_lower_physical": 2,
+      "median_delta_kl": -1.673129,
+      "median_delta_expected": 1.718328,
+      "median_delta_physical": 9,
+      "median_delta_test_nll": -0.000081,
+      "nominal_p": 4.8614808359492834e-11,
+      "nominal_holm_p": 9.722961671898567e-11
+    },
+    {
+      "pathway": "gradient",
+      "control": "shuffled",
+      "observed_pairs": 60,
+      "tv_gt_005": 53,
+      "median_tv": 0.337222,
+      "matched_quality": 40,
+      "both_train_feasible": 42,
+      "matched_lower_kl": 32,
+      "matched_lower_expected": 3,
+      "matched_lower_physical": 3,
+      "median_delta_kl": -1.268354,
+      "median_delta_expected": 1.472683,
+      "median_delta_physical": 11,
+      "median_delta_test_nll": -0.000181,
+      "nominal_p": 3.8359591371384116e-10,
+      "nominal_holm_p": 3.8359591371384116e-10
+    },
+    {
+      "pathway": "gradient",
+      "control": "size",
+      "observed_pairs": 60,
+      "tv_gt_005": 56,
+      "median_tv": 0.339005,
+      "matched_quality": 40,
+      "both_train_feasible": 40,
+      "matched_lower_kl": 35,
+      "matched_lower_expected": 2,
+      "matched_lower_physical": 5,
+      "median_delta_kl": -2.019739,
+      "median_delta_expected": 2.018344,
+      "median_delta_physical": 13,
+      "median_delta_test_nll": -0.000068,
+      "nominal_p": 4.542251991201951e-13,
+      "nominal_holm_p": null
+    },
+    {
+      "pathway": "joint",
+      "control": "decoupled",
+      "observed_pairs": 53,
+      "tv_gt_005": 53,
+      "median_tv": 0.605514,
+      "matched_quality": 41,
+      "both_train_feasible": 48,
+      "matched_lower_kl": 30,
+      "matched_lower_expected": 41,
+      "matched_lower_physical": 39,
+      "median_delta_kl": -2.250249,
+      "median_delta_expected": -14.133293,
+      "median_delta_physical": -40,
+      "median_delta_test_nll": -0.000059,
+      "nominal_p": 3.8359591371384116e-10,
+      "nominal_holm_p": null
+    },
+    {
+      "pathway": "joint",
+      "control": "uniform",
+      "observed_pairs": 60,
+      "tv_gt_005": 60,
+      "median_tv": 0.394936,
+      "matched_quality": 42,
+      "both_train_feasible": 52,
+      "matched_lower_kl": 36,
+      "matched_lower_expected": 4,
+      "matched_lower_physical": 8,
+      "median_delta_kl": -1.509742,
+      "median_delta_expected": 4.278621,
+      "median_delta_physical": 16,
+      "median_delta_test_nll": -0.000048,
+      "nominal_p": 8.673617379884035e-19,
+      "nominal_holm_p": 3.469446951953614e-18
+    },
+    {
+      "pathway": "joint",
+      "control": "shuffled",
+      "observed_pairs": 60,
+      "tv_gt_005": 58,
+      "median_tv": 0.386766,
+      "matched_quality": 42,
+      "both_train_feasible": 49,
+      "matched_lower_kl": 34,
+      "matched_lower_expected": 4,
+      "matched_lower_physical": 6,
+      "median_delta_kl": -1.115444,
+      "median_delta_expected": 3.752252,
+      "median_delta_physical": 15.5,
+      "median_delta_test_nll": -0.000147,
+      "nominal_p": 1.5881393422567669e-15,
+      "nominal_holm_p": 4.764418026770301e-15
+    },
+    {
+      "pathway": "joint",
+      "control": "size",
+      "observed_pairs": 59,
+      "tv_gt_005": 59,
+      "median_tv": 0.404712,
+      "matched_quality": 40,
+      "both_train_feasible": 52,
+      "matched_lower_kl": 33,
+      "matched_lower_expected": 3,
+      "matched_lower_physical": 2,
+      "median_delta_kl": -1.721913,
+      "median_delta_expected": 4.461136,
+      "median_delta_physical": 16,
+      "median_delta_test_nll": -0.000021,
+      "nominal_p": 5.2909066017292616e-17,
+      "nominal_holm_p": null
+    }
+  ],
+  "per_task_primary": [
+    {
+      "task": "Linear",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Linear",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Linear",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 10,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Linear",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 9,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Parity4",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 7,
+      "matched": 1,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Parity4",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 7,
+      "matched": 0,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Parity4",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 2,
+      "matched_lower_kl": 2,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Parity4",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 2,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Teacher",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 9,
+      "matched": 0,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Teacher",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 0,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Teacher",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 0,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Teacher",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 0,
+      "matched_lower_kl": 0,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Sparse2",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 8,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Sparse2",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 7,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Sparse2",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 7,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Sparse2",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 7,
+      "matched_lower_expected": 2
+    },
+    {
+      "task": "Sparse8",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 9,
+      "matched": 10,
+      "matched_lower_kl": 10,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Sparse8",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 9,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Sparse8",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 2
+    },
+    {
+      "task": "Sparse8",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 1
+    },
+    {
+      "task": "Redundant",
+      "pathway": "gradient",
+      "control": "uniform",
+      "tv_gt_005": 9,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Redundant",
+      "pathway": "gradient",
+      "control": "shuffled",
+      "tv_gt_005": 7,
+      "matched": 10,
+      "matched_lower_kl": 7,
+      "matched_lower_expected": 2
+    },
+    {
+      "task": "Redundant",
+      "pathway": "joint",
+      "control": "uniform",
+      "tv_gt_005": 10,
+      "matched": 10,
+      "matched_lower_kl": 8,
+      "matched_lower_expected": 0
+    },
+    {
+      "task": "Redundant",
+      "pathway": "joint",
+      "control": "shuffled",
+      "tv_gt_005": 9,
+      "matched": 10,
+      "matched_lower_kl": 9,
+      "matched_lower_expected": 1
+    }
+  ],
+  "full_feasibility": [
+    [
+      "Linear",
+      10,
+      10
+    ],
+    [
+      "Parity4",
+      2,
+      10
+    ],
+    [
+      "Teacher",
+      1,
+      5
+    ],
+    [
+      "Sparse2",
+      10,
+      10
+    ],
+    [
+      "Sparse8",
+      10,
+      10
+    ],
+    [
+      "Redundant",
+      10,
+      10
+    ]
+  ],
+  "failures": [
+    [
+      "Teacher",
+      "joint",
+      "decoupled",
+      7
+    ],
+    [
+      "Teacher",
+      "gradient",
+      "decoupled",
+      3
+    ],
+    [
+      "Parity4",
+      "gradient",
+      "decoupled",
+      2
+    ],
+    [
+      "Teacher",
+      "joint",
+      "size",
+      1
+    ]
+  ],
+  "notes": [
+    "Six cases chosen by scientific scope before this audit; original pooled 100-block endpoint not fulfilled. Nominal p values are not original confirmatory results.",
+    "Full vs uniform and shuffled preserve per-tensor coefficient totals at each control's current state; no matched total across diverged trajectories. Gradient-only vs joint differ in proposal availability and thus are not a pure interaction estimate.",
+    "No universal economy: matched full often has lower native joint KL but usually more expected connections than uniform/shuffled. Full vs decoupled supports both in many matched cases.",
+    "Teacher and Parity4 gradient often infeasible; Teacher has no matched-quality primary comparisons. Dataset panel restricted to synthetic binary MLPs.",
+    "Endpoint files remain in expiring original artifacts; this repository summary is not a complete raw trace archive."
+  ]
+}
