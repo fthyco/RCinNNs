@@ -1,6 +1,6 @@
 # CS1 — tuned fixed multiplier comparison
 
-**Recorded status:** 20/20 confirmation cells completed. See [follow-up results](../FOLLOWUP_EVIDENCE.md). The remaining text preserves the original prospective design and conditions.
+**Recorded status:** 20/20 confirmation cells completed. See [follow-up results](https://github.com/fthyco/RCinNNs/blob/a8b41541520deeaa97ec85d90c2137f30cb5b93b/experiments/FOLLOWUP_EVIDENCE.md). The remaining text preserves the original prospective design and conditions.
 Source: stable 7b5e935293344544c45cb7da4ff1fb8499fbdab7; experiment base 4a16a57e9b7dc536f4b0e9d66a351524ca13c80f. E04 is a separate historical development diagnostic (fixed 1,10,100; 5 seeds). Do not reuse those endpoints as fresh observations.
 
 Question: does feedback control add value beyond a validation/development-selected constant multiplier? Same model, initializer, optimizer, EMA, epsilon-dependent auxiliary exposure and allocation, proposal acceptance and safety repair. Replace only exposed multiplier by a constant in both ordinary objective and structural scoring, matching E04. Thus a hybrid fixed-multiplier control, not pure ELBO. Test EMA and internal update parity, constant exposed lambda. 

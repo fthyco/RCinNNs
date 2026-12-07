@@ -168,7 +168,7 @@ See `T2C_CONTINUATION.md` for limitations.
   "status": "descriptive only until all ten paired blocks per m are completed; no confirmatory inference",
   "new_feasible": 9
 }
-See T2A_CONTINUATION.md.
+See [original continuation](https://github.com/fthyco/RCinNNs/blob/a8b41541520deeaa97ec85d90c2137f30cb5b93b/experiments/complexity_characterization/uncertainty_distribution/results/t2a_continuation.md).
 
 
 # T2.A latest increment
@@ -197,7 +197,7 @@ See T2A_CONTINUATION.md.
   "status": "descriptive only until all ten paired blocks per m are completed; no confirmatory inference",
   "new_feasible": 9
 }
-See T2A_B03.md.
+See [original block-three report](https://github.com/fthyco/RCinNNs/blob/a8b41541520deeaa97ec85d90c2137f30cb5b93b/experiments/complexity_characterization/uncertainty_distribution/results/t2a_b03.md).
 
 
 # T2.A latest increment

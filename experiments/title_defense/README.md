@@ -2,7 +2,7 @@
 
 Research thesis: *Neural Architecture as a Learned Realization of Representational Information*. This room records the current mechanism-focused studies; [consolidated evidence](../../RESULTS.md) is the current numerical narrative.
 
-Execution: [emergence](https://github.com/fthyco/RCinNNs/tree/emergence). Original registration and intermediate decisions are frozen in [EMERGENCE_PLAN.md](EMERGENCE_PLAN.md) and study-specific registrations, not current status pages.
+Execution: [emergence](https://github.com/fthyco/RCinNNs/tree/emergence). Original registration and intermediate decisions are frozen in [original research plan](https://github.com/fthyco/RCinNNs/blob/a8b41541520deeaa97ec85d90c2137f30cb5b93b/experiments/title_defense/EMERGENCE_PLAN.md) and study-specific registrations, not current status pages.
 
 | Stage | Status and source |
 |---|---|

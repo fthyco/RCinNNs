@@ -51,7 +51,7 @@ python experiments/real_data_validation/run.py --phase smoke --task BreastCancer
 python experiments/complexity_frontier/run.py --phase smoke --arm rcl --epsilon .15 --campaign "$CAMPAIGN" --out runs/p3_smoke
 ```
 
-P1: development matrix then lock then independent confirmation and summarize; retain the original lock from run 47056063353. P2: use the complete registered 460-cell matrix; original run 47061077564 plus recovery 47091819011 and final merge 47092340136. P3: run all four arms and targets over five independent synthetic blocks, then summarize. No test-driven selection. Historical Actions run IDs are provenance, not instructions to rerun deleted workflows. Do not count recovery attempts as new scientific studies. See EVIDENCE_MAP.md for artifact provenance and overlap exclusions.
+P1: development matrix then lock then independent confirmation and summarize; retain the original lock from run 47056063353. P2: use the complete registered 460-cell matrix; original run 47061077564 plus recovery 47091819011 and final merge 47092340136. P3: run all four arms and targets over five independent synthetic blocks, then summarize. No test-driven selection. Historical Actions run IDs are provenance, not instructions to rerun deleted workflows. Do not count recovery attempts as new scientific studies. See the [historical evidence map](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/EVIDENCE_MAP.md) for artifact provenance and overlap exclusions.
 
 ## Read-only evidence validation
 
