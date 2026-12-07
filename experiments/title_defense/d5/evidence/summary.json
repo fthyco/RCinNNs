@@ -1,0 +1,79 @@
+{
+  "scope": "D1 frozen terminal latent laws",
+  "source_run": 47808024288,
+  "source_commit": "d85b7893048c262dc4c8cc762520ad800f35b35a",
+  "registered": 600,
+  "complete": 587,
+  "excluded_representation_infeasible": 13,
+  "new_training": 0,
+  "manifest_fingerprint": "ee3121924c80cbb0",
+  "local_output_sha256": "d29ab0a1024362242dcc9e53631f5b70e51de07f6d051d9a88cd5d9ad16cefe8",
+  "groups": [
+    {
+      "name": "all",
+      "n": 587,
+      "base_risk_median": 0.0008604029359776848,
+      "base_risk_max": 0.007312983794512887,
+      "median_physical": 59,
+      "median_latent_kl": 9.995023462605108,
+      "median_width_kl": 4.145541529754777,
+      "plus1": {
+        "physical_ratio": 1.5128205128205128,
+        "expected_increase": 0.006396300094557716,
+        "joint_tv": 0.0008604029359776844,
+        "max_joint_tv": 0.007312983794512888,
+        "width_kl_increase": 2.970287055028786
+      },
+      "cap96": {
+        "physical_ratio": 334.4,
+        "expected_increase": 0.006508529672981211,
+        "joint_tv": 0.0008604029359776844,
+        "max_joint_tv": 0.007312983794512888,
+        "width_kl_increase": 2.9720244329130745
+      }
+    },
+    {
+      "name": "full",
+      "n": 120,
+      "median_physical": 58,
+      "median_latent_kl": 8.966636074084152,
+      "median_width_kl": 3.925915069413359,
+      "plus1": {
+        "physical_ratio": 1.5283094098883572,
+        "expected_increase": 0.00825873274892075,
+        "joint_tv": 0.0015603747648370646,
+        "max_joint_tv": 0.005224211303512602,
+        "width_kl_increase": 2.8537063764805666
+      },
+      "cap96": {
+        "physical_ratio": 345.9310344827586,
+        "expected_increase": 0.009145296932313585,
+        "joint_tv": 0.0015603747648370646,
+        "max_joint_tv": 0.005224211303512602,
+        "width_kl_increase": 2.8565871781705514
+      }
+    },
+    {
+      "name": "full_feasible",
+      "n": 89,
+      "median_physical": 55,
+      "median_latent_kl": 8.053890070296097,
+      "median_width_kl": 3.4387307844737647,
+      "plus1": {
+        "physical_ratio": 1.5517241379310345,
+        "expected_increase": 0.009435909723620739,
+        "joint_tv": 0.0020330413165378742,
+        "max_joint_tv": 0.005224211303512602,
+        "width_kl_increase": 3.071285037741454
+      },
+      "cap96": {
+        "physical_ratio": 364.8,
+        "expected_increase": 0.010331991380105876,
+        "joint_tv": 0.0020330413165378742,
+        "max_joint_tv": 0.005224211303512602,
+        "width_kl_increase": 3.0741090293537665
+      }
+    }
+  ],
+  "limitations": "Frozen-law retrospective analysis, no weight replay or NLL comparison at new capacities. Latent KL unchanged; conditional active-weight KL not evaluated for new coordinates."
+}
