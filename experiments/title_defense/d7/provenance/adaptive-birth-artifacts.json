@@ -1,0 +1,78 @@
+{
+  "run": 47876305500,
+  "source": "da47bffc5b6102032484ea01576a9c6a7af49864",
+  "artifacts": [
+    {
+      "id": 16086295703,
+      "name": "d7-adaptive-birth-CNN-0.5-shuffled",
+      "digest": "sha256:09dcc3d5736aa4f12127771a68d482b94f8e8d6018f9dd32444aa416a6f33f25",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16086175478,
+      "name": "d7-adaptive-birth-Attention-0.5-uniform",
+      "digest": "sha256:a849c76e28328f5d8f88da673780a58cb6c0c8101e3f4aeeb40f0dd7773a1509",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16086126327,
+      "name": "d7-adaptive-birth-Attention-0.5-full",
+      "digest": "sha256:2fa41afabb54244c298e7e2223c050bb35d0bb1b55e8aec09c1e68507737dc4d",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16085596251,
+      "name": "d7-adaptive-birth-CNN-0.5-uniform",
+      "digest": "sha256:ecb8fce32c27c181443b098dae5d6b58768e9093c11389d9c7172668af7612b1",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16085273515,
+      "name": "d7-adaptive-birth-CNN-0.1-shuffled",
+      "digest": "sha256:f1dafd547e2c91bf03a15cf3aecaabff38ce3671e74f253233b7b30dda9ac772",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16085119583,
+      "name": "d7-adaptive-birth-Attention-0.1-uniform",
+      "digest": "sha256:6d1907be5a393feffd8371fe8dc5ca352e1e10563291d4889d9511383d001bfc",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16085007167,
+      "name": "d7-adaptive-birth-CNN-0.5-full",
+      "digest": "sha256:4548e89f18f03e9a021f3330dcdda66a6efb97c5bd4b3a7b3d73c48f131c2274",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16084892458,
+      "name": "d7-adaptive-birth-Attention-0.1-full",
+      "digest": "sha256:63b12a59b6c3a0eded189bf73ffca277b43d26392b35df6401934a3d79a75d1c",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16084543622,
+      "name": "d7-adaptive-birth-Attention-0.5-shuffled",
+      "digest": "sha256:ba6e1714f061a5f24460da7899e871614aee482330288d89b0ea9217929937c0",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16084408543,
+      "name": "d7-adaptive-birth-CNN-0.1-uniform",
+      "digest": "sha256:8338b4d61c6e26133175862e0ae0d89e14f5434512df85c39bb8d07809fb0296",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16083838550,
+      "name": "d7-adaptive-birth-CNN-0.1-full",
+      "digest": "sha256:65d90918ed8befb4e99781983c05b16c8192f2a2788c18d29c549ec2cc6f9b7a",
+      "expires_at": "2027-03-07T17:14:23Z"
+    },
+    {
+      "id": 16083194789,
+      "name": "d7-adaptive-birth-Attention-0.1-shuffled",
+      "digest": "sha256:f0b7e42ea6acdbc2e1190be9b96b9b4be77cfda471c32ea6b3f505fffcdda14b",
+      "expires_at": "2027-03-07T17:14:23Z"
+    }
+  ]
+}
