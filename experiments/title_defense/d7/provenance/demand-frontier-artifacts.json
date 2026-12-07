@@ -1,0 +1,102 @@
+{
+  "run": 47878621570,
+  "source": "4984174a36c5452b750b46c7e7d331305f577bfd",
+  "artifacts": [
+    {
+      "id": 16087455739,
+      "name": "d7-demand-Digits9Strict-Attention-8",
+      "digest": "sha256:a0e47f215c600486c2f91e41274fa8d40cc9ca5d514b07025267f17de792ffe6",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16087365013,
+      "name": "d7-demand-Digits9Strict-CNN-8",
+      "digest": "sha256:28256c8f198d48c72b2c3a136f3ecf6b03d091b79a70f2b6747b258bf34782ea",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16087206098,
+      "name": "d7-demand-Digits9Strict-Attention-4",
+      "digest": "sha256:817c160c0b378160039207a3c802be90623272743c870a130a9293c374c777d8",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086975497,
+      "name": "d7-demand-DigitsParity-Attention-4",
+      "digest": "sha256:0277c131c8df5a8493ed4d61c56a917ea426cc95db28005ca8a65db67653cc89",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086950783,
+      "name": "d7-demand-Digits9Strict-Attention-2",
+      "digest": "sha256:63f897312a2c1a4e2054bdb32808297f2793ac9eaf297ed5d3ea552610472cad",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086921170,
+      "name": "d7-demand-DigitsParity-Attention-8",
+      "digest": "sha256:7d5bdc3102bc892f499cf9ffb255b2a31e54a697f691e27044a2991dc3a90f62",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086835693,
+      "name": "d7-demand-DigitsParity-Attention-1",
+      "digest": "sha256:3511f85956b25698d084b0eacfdaf04e0ad11821714227740b79bd8e105e2429",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086601266,
+      "name": "d7-demand-Digits9Strict-CNN-2",
+      "digest": "sha256:7515ceb97348b66263841dcb8f22557e00158daf14a4c0d50c22a2a12934304a",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086497218,
+      "name": "d7-demand-DigitsParity-CNN-1",
+      "digest": "sha256:d56927c1acbb3d4c628af93d71b7b1ff1b2b338987f4b07032c59f820509165c",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086486080,
+      "name": "d7-demand-Digits9Strict-Attention-1",
+      "digest": "sha256:152139b6417670699257dc4188b2cc202c351f43359392ee05d2c4f59815164b",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16086016816,
+      "name": "d7-demand-DigitsParity-CNN-4",
+      "digest": "sha256:30bae2505af2f9ece00288676fa90b18b5c8d712ff00e43ce4cd18eabef918f1",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16085709923,
+      "name": "d7-demand-DigitsParity-Attention-2",
+      "digest": "sha256:1a0c54ffe1ab09f9e2523d35bb3c0853320672181dfad41e43f504f84bc51c0f",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16085677366,
+      "name": "d7-demand-DigitsParity-CNN-2",
+      "digest": "sha256:6f2b797424ea7f3b76b4d1967ed0f4f40001b4a31f7c100becc38f7db8f286d4",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16085523616,
+      "name": "d7-demand-Digits9Strict-CNN-4",
+      "digest": "sha256:fe056af42d894426709dac1e4a3a34f2cfafc4549f4b2672dc1e19f7296381a0",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16084998856,
+      "name": "d7-demand-DigitsParity-CNN-8",
+      "digest": "sha256:590b9fce9797d44e9f5d64f1b018de0673a22a46112abafa0f2f45ca3471a8b6",
+      "expires_at": "2027-03-07T17:25:41Z"
+    },
+    {
+      "id": 16084254602,
+      "name": "d7-demand-Digits9Strict-CNN-1",
+      "digest": "sha256:64f6fff9517345b475e1271979d59a9ddcb079922af41fd79c2096723eb0ca60",
+      "expires_at": "2027-03-07T17:25:41Z"
+    }
+  ]
+}
