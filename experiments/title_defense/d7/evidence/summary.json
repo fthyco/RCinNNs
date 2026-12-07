@@ -1,0 +1,132 @@
+{
+  "protocol": "D7-transfer-v1",
+  "run": 47866424405,
+  "attempt": 1,
+  "commit": "1ef254e8ea3a3f4f4956e1286c627cd6ca3bf0e0",
+  "registered": 60,
+  "completed": 60,
+  "reused": 0,
+  "train_test_feasible": 60,
+  "step_checks": 481140,
+  "step_violations": 0,
+  "max_risk": 0.009999864129678904,
+  "summary_json_sha256": "5678165396452abb7953b071d7a2166e29a27fb77dec18d53a4ad49b8c5657db",
+  "endpoints_json_sha256": "2a5dc1d544835a87a68a1a4d5985c6a5ef890dd237772456559fc3ae85e998dc",
+  "contrasts": [
+    {
+      "family": "CNN",
+      "control": "uniform",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 0,
+      "median_tv": 0.006500946784944842,
+      "matched_quality": 10,
+      "useful_kl": 7,
+      "useful_parameters": 3,
+      "median_delta_kl": -0.22640553729201685,
+      "p_holm_nominal": 1
+    },
+    {
+      "family": "CNN",
+      "control": "shuffled",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 0,
+      "median_tv": 0.005143584997878269,
+      "matched_quality": 10,
+      "useful_kl": 7,
+      "useful_parameters": 3,
+      "median_delta_kl": -0.38330992785638784,
+      "p_holm_nominal": 1
+    },
+    {
+      "family": "Attention",
+      "control": "uniform",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 0,
+      "median_tv": 0.006641486782004364,
+      "matched_quality": 10,
+      "useful_kl": 5,
+      "useful_parameters": 1,
+      "median_delta_kl": -0.18261876126399557,
+      "p_holm_nominal": 1
+    },
+    {
+      "family": "Attention",
+      "control": "shuffled",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 0,
+      "median_tv": 0.004636472465176124,
+      "matched_quality": 9,
+      "useful_kl": 4,
+      "useful_parameters": 0,
+      "median_delta_kl": -0.1961007676181623,
+      "p_holm_nominal": 1
+    }
+  ],
+  "panels": [
+    {
+      "family": "CNN",
+      "arm": "full",
+      "mean_test_nll": 0.06849305880482393,
+      "mean_test_balanced_accuracy": 0.9140432098765434,
+      "mean_native_joint_kl": 116.07512650295584
+    },
+    {
+      "family": "CNN",
+      "arm": "uniform",
+      "mean_test_nll": 0.06842573039617149,
+      "mean_test_balanced_accuracy": 0.9140432098765434,
+      "mean_native_joint_kl": 116.20805130102903
+    },
+    {
+      "family": "CNN",
+      "arm": "shuffled",
+      "mean_test_nll": 0.06818720312587473,
+      "mean_test_balanced_accuracy": 0.9141975308641976,
+      "mean_native_joint_kl": 116.32774412021948
+    },
+    {
+      "family": "Attention",
+      "arm": "full",
+      "mean_test_nll": 0.09859711169728305,
+      "mean_test_balanced_accuracy": 0.8686728395061728,
+      "mean_native_joint_kl": 198.47057226377882
+    },
+    {
+      "family": "Attention",
+      "arm": "uniform",
+      "mean_test_nll": 0.10036903711415253,
+      "mean_test_balanced_accuracy": 0.8683641975308642,
+      "mean_native_joint_kl": 198.11701845362455
+    },
+    {
+      "family": "Attention",
+      "arm": "shuffled",
+      "mean_test_nll": 0.10002870086532159,
+      "mean_test_balanced_accuracy": 0.8709876543209877,
+      "mean_native_joint_kl": 198.09103277847763
+    }
+  ],
+  "diagnostics": {
+    "max_pair_tv": 0.0176236892410427,
+    "cnn_modal_widths": {
+      "2,2": 24,
+      "3,2": 6
+    },
+    "attention_modal_one_head": 30,
+    "attention_allocated_one_head": 28,
+    "attention_p_one_min": 0.9894093767444717,
+    "attention_p_one_mean": 0.9964173655128581,
+    "attention_p_one_max": 0.9999976995746973,
+    "bypass_increases": 30,
+    "bypass_nll_increase_median": 0.17154564461648558,
+    "accepted_proposals": {
+      "CNN": 1,
+      "Attention": 11
+    }
+  },
+  "verification": "Verified aggregate, smoke and data ZIP SHA-256, 60 unique endpoints, 11 data-cache NPZ digests and 33 partition hashes, exhaustive disjoint index partitions, endpoint data linkage, law normalization, risk totals, and recomputed all 40 TV, KL, NLL, parameter and matched-quality contrasts. Six smoke endpoints complete, no test scored, zero recorded step violations. Individual 20 raw training ZIPs not downloaded or independently replayed."
+}

@@ -1,0 +1,168 @@
+{
+  "run": 47866424405,
+  "attempt": 1,
+  "commit": "1ef254e8ea3a3f4f4956e1286c627cd6ca3bf0e0",
+  "artifacts": [
+    {
+      "id": 16082510102,
+      "name": "d7-transfer-records-CNN-1",
+      "digest": "sha256:cd996302c17c9bf436775504909932b16bb232279c85f8116fe90cab6ae8a787",
+      "size_in_bytes": 198703,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16082510069,
+      "name": "d7-transfer-records-CNN-3",
+      "digest": "sha256:1e99ba473afab201312843fceeed5fe5be1c547eed83f9f4eef4f797457a2e32",
+      "size_in_bytes": 198354,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16082460097,
+      "name": "d7-transfer-records-Attention-2",
+      "digest": "sha256:9e52cebba9cc3070f672a4736a9de609e598af29e9636100fc98a3319170689a",
+      "size_in_bytes": 59272,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16082365444,
+      "name": "d7-transfer-records-Attention-9",
+      "digest": "sha256:8b0fda8d870db605b2a7407d84b2fc7d798f677c8700be5a8b8ef5e58a0abd45",
+      "size_in_bytes": 82372,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16082230299,
+      "name": "d7-transfer-records-CNN-7",
+      "digest": "sha256:b24740dda658294b077af6b7bc65990af318bc134e27ae8b4bbe946abab992cd",
+      "size_in_bytes": 198595,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081930816,
+      "name": "d7-transfer-summary",
+      "digest": "sha256:46be79000180d4cb1174edcfde9b2abf4bd2acc2019542e56c7e7a5208909588",
+      "size_in_bytes": 103756,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081791888,
+      "name": "d7-transfer-records-CNN-9",
+      "digest": "sha256:fd6632d8896bd8079069bc01357733aa9f4fa6421d913afcd992245f2c06974e",
+      "size_in_bytes": 199245,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081610741,
+      "name": "d7-transfer-smoke",
+      "digest": "sha256:80130ebcfc48fbc52b13a0e7f1e6979297f15a2aa1690ba40e922e4ce72b06aa",
+      "size_in_bytes": 70901,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081392768,
+      "name": "d7-transfer-records-Attention-4",
+      "digest": "sha256:77e206550130edc92b37f154ca2e517bc7e2b193fd93a7799e26c45d5df1f35b",
+      "size_in_bytes": 74690,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081327934,
+      "name": "d7-transfer-records-CNN-6",
+      "digest": "sha256:fd0e1658e89e1ab31d703919d1be12d5dd2f58fcae8cd98639b8b61833909e1e",
+      "size_in_bytes": 198024,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081166449,
+      "name": "d7-transfer-records-Attention-5",
+      "digest": "sha256:26a04a2b0dcd742d4ad787d822e089833800010b89c6d890ac3e24b761d32605",
+      "size_in_bytes": 79595,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081151912,
+      "name": "d7-transfer-records-CNN-8",
+      "digest": "sha256:b088af3e0bd7d4877e55180bfc213ce666bafd55c95950fcd1a1ec916cc52c9d",
+      "size_in_bytes": 198395,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081142222,
+      "name": "d7-transfer-records-CNN-2",
+      "digest": "sha256:20da8801445c9b96a9c7b0d56af85530e9ea888e55e52dc80be7e83af52061b6",
+      "size_in_bytes": 191347,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081141969,
+      "name": "d7-transfer-records-Attention-1",
+      "digest": "sha256:ce9c2a8238c0c7d13b8661898d6259621812912e2b12db7d1442e6cb7b7695e3",
+      "size_in_bytes": 84493,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081123332,
+      "name": "d7-transfer-records-CNN-4",
+      "digest": "sha256:c2a69970ed50e8933926c76e64420111ff4495283d558ab74394766975c0e917",
+      "size_in_bytes": 198810,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16081006691,
+      "name": "d7-transfer-records-CNN-10",
+      "digest": "sha256:e1527a52d8c2b99724a1985f7c8ebd3e438cc07d6eeecb2bd05213838f60171d",
+      "size_in_bytes": 197152,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16080782020,
+      "name": "d7-transfer-records-Attention-3",
+      "digest": "sha256:b7e164a7ad695437e753b4e62265b520e3f0289465c859a61c46812309faf863",
+      "size_in_bytes": 63402,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16080617425,
+      "name": "d7-transfer-records-Attention-8",
+      "digest": "sha256:2930cf701a4f9d4766888fb2bf7d1eaa344e2a77a3241b9b769d6cc5a60a8dad",
+      "size_in_bytes": 87109,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16080482638,
+      "name": "d7-transfer-records-CNN-5",
+      "digest": "sha256:7c4bd6ea0ac0f2fb6d56f12d6a5bec09459da67d9025444b29d28b6388b31a09",
+      "size_in_bytes": 198645,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16080334937,
+      "name": "d7-transfer-records-Attention-6",
+      "digest": "sha256:0b45e75edfc5870f93f3760602982433f1f3c01662ab7908dba9dca81bcbf74f",
+      "size_in_bytes": 80812,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16079992845,
+      "name": "d7-transfer-data",
+      "digest": "sha256:253c548b8aca45803db96408462c4c4723743cb6af35aa6308f34c360c91d246",
+      "size_in_bytes": 1588085,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16079933192,
+      "name": "d7-transfer-records-Attention-10",
+      "digest": "sha256:b58c38667b54629d32412ea1e72c86ee3f625a6927ac0fa07119d2e1324ead26",
+      "size_in_bytes": 80306,
+      "expires_at": "2027-03-07T16:26:18Z"
+    },
+    {
+      "id": 16078704936,
+      "name": "d7-transfer-records-Attention-7",
+      "digest": "sha256:69b869c25da403ebec315b4be5822b1ae40d48004e80f286ec0a361a484a7035",
+      "size_in_bytes": 79710,
+      "expires_at": "2027-03-07T16:26:18Z"
+    }
+  ]
+}
