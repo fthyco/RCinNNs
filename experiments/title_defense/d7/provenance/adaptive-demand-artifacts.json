@@ -1,0 +1,114 @@
+{
+  "run": 47883875253,
+  "source": "0a580789c9c40c6a92beec709ec14fdfe7545dce",
+  "artifacts": [
+    {
+      "id": 16089905273,
+      "name": "d7-adaptive-demand-B-0.1-full",
+      "digest": "sha256:60b7807b4a4642b45c02116502a28de77832f03682dc7071de79cf4c733e20c5",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089790014,
+      "name": "d7-adaptive-demand-C-0.5-full",
+      "digest": "sha256:7546fb3fcb008df0f4e5fcb598e0d36f3741021d17440d8a6f95e92fe23a3318",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089521210,
+      "name": "d7-adaptive-demand-C-0.1-full",
+      "digest": "sha256:6afb61b7ca9061b1a383e3b3d467d06f13fb05bed1e3b4de5415bd6630eee701",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089500257,
+      "name": "d7-adaptive-demand-C-0.5-uniform",
+      "digest": "sha256:e2b7d49a43d2792f9d694064ea3f940db3c9b4b2ed5f835e3dd8953de2154948",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089490454,
+      "name": "d7-adaptive-demand-B-0.5-full",
+      "digest": "sha256:05942db582b280943f0a1d3a85ddcfc4f71aa45756b8515a8ead76be69901a78",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089421552,
+      "name": "d7-adaptive-demand-C-0.5-shuffled",
+      "digest": "sha256:24cccb046aa8f5f3c90d1c1f53e0d23070bad003d514e004976cf4cea813ee80",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089081206,
+      "name": "d7-adaptive-demand-A-0.1-full",
+      "digest": "sha256:9e53c02810e7c6494c4b75ed54bbfeea60ae693af538c5391225108b025d7fa0",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16089062144,
+      "name": "d7-adaptive-demand-B-0.1-uniform",
+      "digest": "sha256:e94608aeb18deb6f4fbe08b596d20fcbc1515c35bd6096d9eb7c29a25589735e",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16088537699,
+      "name": "d7-adaptive-demand-C-0.1-uniform",
+      "digest": "sha256:7c5785e73f2c3df2fa8ec45afe668c07051ea4c034e47c0a5be6dbb45247c8ca",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16088412901,
+      "name": "d7-adaptive-demand-A-0.5-full",
+      "digest": "sha256:e8d485edf3c36f32d6e01372ddb0620cd35a7c10e1cbb96d67582bc195e07f5b",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16088277456,
+      "name": "d7-adaptive-demand-C-0.1-shuffled",
+      "digest": "sha256:34b8c3295022253f128ec1f07e4e1755300199e47b4f4a37964fcf2f57a0e32a",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16087374277,
+      "name": "d7-adaptive-demand-B-0.5-uniform",
+      "digest": "sha256:1d8c575bb17618343e94dadad8d17420e326b3e161c5b1c6cd282f17ca7b0b43",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16087134048,
+      "name": "d7-adaptive-demand-A-0.5-uniform",
+      "digest": "sha256:7e6f7f844dfe070ef86502bc5e062ca0b330cdf80dd21dd7a3955209e4947636",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16086969876,
+      "name": "d7-adaptive-demand-B-0.5-shuffled",
+      "digest": "sha256:bcf87a6fde102424fc1e26408a2680aa35c9f0cf6cdd3a89a5cb1cc24cd804ef",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16086884923,
+      "name": "d7-adaptive-demand-A-0.1-uniform",
+      "digest": "sha256:af600357fd77d27eff508df8c75af3a4ac0384602766aae5549084599c593bbf",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16086884910,
+      "name": "d7-adaptive-demand-A-0.5-shuffled",
+      "digest": "sha256:54a9da15b5d16602316635d7ed2d425d4f263c280aba73c37b957ab1dc3f8f9f",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16086839492,
+      "name": "d7-adaptive-demand-B-0.1-shuffled",
+      "digest": "sha256:24aaf5be1a4739af5f890aa80aeda92c4e544e9e0b0a887a6b2bc5f277fc5a40",
+      "expires_at": "2027-03-07T17:52:04Z"
+    },
+    {
+      "id": 16086679543,
+      "name": "d7-adaptive-demand-A-0.1-shuffled",
+      "digest": "sha256:f36e98be46a53127ef96ffce03f97aabb405340f23e4832a49cf33d9552b2601",
+      "expires_at": "2027-03-07T17:52:04Z"
+    }
+  ]
+}
