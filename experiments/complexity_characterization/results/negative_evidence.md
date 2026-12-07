@@ -82,80 +82,19 @@ T1 independent continuation: 30/30 new T1.A full-budget runs verified; historica
 
 ## T1.A follow-up
 
-30/30 verified T1.A runs; 10/10 complete paired blocks. 6/10 complete blocks satisfy predictive feasibility and monotone KL. 9/9 prospective blocks observed; 5/9 observed prospective composite successes.
-
-| m | Runs | Feasible | Mean joint KL (all) | Mean conditional NLL |
-| --- | --- | --- | --- | --- |
-| 1 | 10 | 10 | 83.627 | 0.021197 |
-| 2 | 10 | 10 | 294.027 | 0.061536 |
-| 4 | 10 | 6 | 719.096 | 0.216191 |
-
-| Block | Prospective | m1 KL | m2 KL | m4 KL | All feasible | Composite success |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | False | 84.489 | 284.472 | 592.381 | True | True |
-| 2 | True | 71.815 | 294.010 | 729.062 | True | True |
-| 3 | True | 84.671 | 229.174 | 722.807 | True | True |
-| 4 | True | 79.925 | 313.430 | 756.263 | True | True |
-| 5 | True | 83.184 | 259.954 | 922.628 | True | True |
-| 6 | True | 80.601 | 295.178 | 212.820 | False | False |
-| 7 | True | 90.234 | 312.971 | 779.180 | False | False |
-| 8 | True | 89.802 | 268.104 | 713.535 | False | False |
-| 9 | True | 78.860 | 305.795 | 908.035 | True | True |
-| 10 | True | 92.684 | 377.187 | 854.247 | False | False |
-
-Risk checks: 240,570; violations: 0. Verified input pairing and independent train/validation/evaluation x on all ten planned blocks. Stable files: 73/73 SHA-1 git blob matches.
-
-Complete prospective sample: see t1_followup_summary.json for exact binomial test and paired bootstrap analysis. Block 1 was observed before analysis freeze and excluded from prospective inference. The second functional family and compatible baselines remain unexecuted in this follow-up. Neither global optimality nor DIVA-specific novelty follows from this experiment.
-
+Identical historical section consolidated into [the canonical report](../functional_complexity/results/RESULTS.md). [Original complete snapshot](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/negative_evidence.md).
 
 ## T1.B — independent 2D teacher family
 
-30/30 verified new full-budget runs; 10/10 complete blocks, 5/10 composite successes. 240,570 representation risk checks, 0 violations. 73/73 frozen source files match. All 10 blocks observed; prespecified inference is in t1b_summary.json. 
-
-| m | Completed | Feasible | Mean joint KL | Mean conditional NLL | Feasible mean KL |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 10 | 10 | 206.61991 | 0.06389 | 206.61991 |
-| 2 | 10 | 8 | 513.08420 | 0.13293 | 546.37380 |
-| 4 | 10 | 6 | 817.67360 | 0.17838 | 895.70360 |
-
-| Block | m1 KL | m2 KL | m4 KL | All feasible | Monotonic |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 179.59555 | 585.58671 | 741.90188 | False | True |
-| 2 | 178.91776 | 551.09089 | 428.20797 | False | False |
-| 3 | 206.49507 | 174.26490 | 1290.11025 | False | False |
-| 4 | 309.06453 | 464.72468 | 1115.57218 | True | True |
-| 5 | 168.51479 | 545.02088 | 243.01425 | False | False |
-| 6 | 209.47598 | 633.94468 | 1106.50521 | True | True |
-| 7 | 217.85692 | 416.94728 | 872.76013 | True | True |
-| 8 | 224.37030 | 499.76439 | 790.38165 | True | True |
-| 9 | 192.96577 | 586.66621 | 841.18197 | False | True |
-| 10 | 178.94240 | 672.83140 | 747.10054 | True | True |
-
-| Run | NLL | Joint KL | Status |
-| --- | --- | --- | --- |
-| I1B_b01_m2 | 0.19102 | 585.58671 | predictively_infeasible |
-| I1B_b02_m4 | 0.32663 | 428.20797 | predictively_infeasible |
-| I1B_b03_m2 | 0.31274 | 174.26490 | predictively_infeasible |
-| I1B_b03_m4 | 0.19049 | 1290.11025 | predictively_infeasible |
-| I1B_b05_m4 | 0.44011 | 243.01425 | predictively_infeasible |
-| I1B_b09_m4 | 0.17536 | 841.18197 | predictively_infeasible |
-
-All levels preselected with a frozen existing generator. Total positive mass .25; region count and boundary geometry vary. No Stable changes. T1.C, T2 independent confirmation, T3 evidence-quality, structural-reset and AWN controls remain unexecuted. Full T123 campaign remains partial.
-
+Identical historical section consolidated into [the canonical report](../functional_complexity/results/RESULTS.md). [Original complete snapshot](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/negative_evidence.md).
 
 ## T1.C — Fixed Bayesian reference, 16 units per hidden layer
 
-60/60 new full-budget verified runs, 210 cumulative full-budget runs. Both task families use exactly paired train/validation/population fingerprints, 8,000 updates, N=2048, predictive threshold .15, MC8 training/MC256 population, three hidden layers. Fixed width 16 chosen prospectively without tuning. All audits recompute parameter KL from checkpoints and match dataset hashes. Structural KL is absent in fixed reference; no numerical subtraction of the two KL definitions. Stable source: 73/73 exact Git-blob SHA1 matches. AWN original repository identified at https://github.com/nec-research/Adaptive-Width-Neural-Networks ; container git fetch failed with DNS resolution and no compatible native executable was recovered from archived source; AWN not executed. No claim about AWN.
+Identical historical section consolidated into [the canonical report](../functional_complexity/results/RESULTS.md). [Original complete snapshot](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/negative_evidence.md).
 
 ### oscillatory
 
-10/10 complete paired blocks; fixed parameter KL strictly increasing in 10/10, fixed composite success 3/10. Prespecified trend tests in t1c_summary.json.
-
-| m | Pairs | Fixed feasible | DIVA feasible | Fixed parameter KL | DIVA joint KL (separate definition) | Fixed NLL | DIVA NLL | Fixed work | DIVA work incl. proposals | Fixed connections | DIVA connections |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | 10 | 10 | 157.70205 | 83.62652 | 0.02109 | 0.02120 | 1146880000.00000 | 292364748.80000 | 560.00000 | 44.10000 |
-| 2 | 10 | 10 | 10 | 494.69831 | 294.02749 | 0.08614 | 0.06154 | 1146880000.00000 | 1229661260.80000 | 560.00000 | 183.10000 |
-| 4 | 10 | 3 | 6 | 1076.35417 | 719.09587 | 0.23268 | 0.21619 | 1146880000.00000 | 4176732748.80000 | 560.00000 | 675.60000 |
+Identical historical section consolidated into [the canonical report](../functional_complexity/results/RESULTS.md). [Original complete snapshot](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/negative_evidence.md).
 
 ### teacher
 

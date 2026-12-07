@@ -80,24 +80,5 @@ DIVA gain over restart minus fixed warm-start gain = 0.002963 NLL (exploratory 9
 
 # T3.A — Independent evidence quality
 
-80/80 primary runs audited, 20/20 supplemental weighting controls audited; 92 new full-budget runs; 550 cumulative. Stable 73/73 exact. Eight previous primary runs reused. Fixed N and nominal likelihood scale 2048, 8000 updates, epsilon .15, paired class counts and validation/population samples. All outcomes retained.
-
-| m | Evidence | n | Joint KL | Conditional NLL | Marginal NLL | Feasible | Unique | Multiplicity ESS | Occupied bins /64 | Effective scale |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | representative | 10 | 82.0510 | 0.02471 | 0.02126 | 10 | 2048.00 | 2048.00 | 64.00 | 2048.000 |
-| 1 | redundant | 10 | 81.9840 | 0.02920 | 0.02476 | 10 | 128.00 | 127.91 | 57.20 | 2048.000 |
-| 1 | undercovered | 10 | 52.5860 | 0.12397 | 0.06709 | 10 | 2048.00 | 2048.00 | 18.00 | 2048.000 |
-| 1 | informative | 10 | 121.9097 | 0.01151 | 0.01030 | 10 | 2048.00 | 2048.00 | 18.40 | 2048.000 |
-| 2 | representative | 10 | 255.7792 | 0.06617 | 0.05573 | 10 | 2048.00 | 2048.00 | 64.00 | 2048.000 |
-| 2 | redundant | 10 | 269.1136 | 0.12060 | 0.10526 | 9 | 128.00 | 127.88 | 56.40 | 22323.200 |
-| 2 | undercovered | 10 | 169.8996 | 0.19973 | 0.10908 | 0 | 2048.00 | 2048.00 | 19.80 | 2048.000 |
-| 2 | informative | 10 | 394.3917 | 0.07260 | 0.07148 | 9 | 2048.00 | 2048.00 | 20.80 | 22323.200 |
-
-Complete blocks: {'1': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], '2': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}. Primary statistical results (only complete 10-block levels): [{"m": 1, "statistic": 27.47999999999999, "p": 4.669409820165777e-06, "kendall_w": 0.9159999999999997, "holm_p": 9.338819640331554e-06}, {"m": 2, "statistic": 23.519999999999982, "p": 3.1460475581458465e-05, "kendall_w": 0.7839999999999994, "holm_p": 3.1460475581458465e-05}]. Additional summaries and confidence intervals are exploratory.
-
-Same-support weighting control: {"n_audited": 20, "n_paired": 20, "n_audit_failed": 0, "complete": true, "feasible": 19, "risk_checks": 160380, "risk_violations": 0, "effects": [{"m": 1, "metric": "joint_kl", "n": 10, "mean": 10.457870181917142, "ci95_low": 7.279719380359898, "ci95_high": 13.39056742554641}, {"m": 1, "metric": "nll", "n": 10, "mean": -0.0027928479764844473, "ci95_low": -0.009464675416417568, "ci95_high": 0.0024727383154320316}, {"m": 1, "metric": "marginal_nll", "n": 10, "mean": -0.0029205825685743006, "ci95_low": -0.009021734146594818, "ci95_high": 0.002248362220508988}, {"m": 1, "metric": "multiplicity_ess", "n": 10, "mean": -27.4172819817897, "ci95_low": -28.165958330555718, "ci95_high": -26.80542686783362}, {"m": 1, "metric": "mean_boundary_distance", "n": 10, "mean": -0.03645591112513204, "ci95_low": -0.037544283092046216, "ci95_high": -0.03545382265310258}, {"m": 1, "metric": "effective_scale", "n": 10, "mean": 0.0, "ci95_low": 0.0, "ci95_high": 0.0}, {"m": 1, "metric": "physical_connections", "n": 10, "mean": 0.0, "ci95_low": -10.0, "ci95_high": 10.702499999999963}, {"m": 1, "metric": "work", "n": 10, "mean": -7241702.4, "ci95_low": -55357489.599999994, "ci95_high": 41962927.99999999}, {"m": 2, "metric": "joint_kl", "n": 10, "mean": 31.114761381186696, "ci95_low": -18.620844874481495, "ci95_high": 85.06607105892863}, {"m": 2, "metric": "nll", "n": 10, "mean": -0.00984441735041908, "ci95_low": -0.1327841937463783, "ci95_high": 0.10760710330615395}, {"m": 2, "metric": "marginal_nll", "n": 10, "mean": -0.006233997531834415, "ci95_low": -0.13370066930568705, "ci95_high": 0.11680703386025697}, {"m": 2, "metric": "multiplicity_ess", "n": 10, "mean": -26.80508835155597, "ci95_low": -27.52658992129684, "ci95_high": -26.047711179482455}, {"m": 2, "metric": "mean_boundary_distance", "n": 10, "mean": -0.017551215301848215, "ci95_low": -0.018216320595537946, "ci95_high": -0.01694645469133603}, {"m": 2, "metric": "effective_scale", "n": 10, "mean": 0.0, "ci95_low": -60825.60000000002, "ci95_high": 60825.60000000002}, {"m": 2, "metric": "physical_connections", "n": 10, "mean": 10.3, "ci95_low": -24.6, "ci95_high": 45.7}, {"m": 2, "metric": "work", "n": 10, "mean": 140450035.2, "ci95_low": -31578378.88, "ci95_high": 336436955.52}], "interpretation": "Exploratory paired weighting-only intervention at fixed 128-point support, not causal decomposition of the hard support interventions or control of adaptive likelihood multiplier."}. Hard support interventions violate positivity; no claim of causal coverage isolation. Adaptive multiplier is an endogenous response, not held fixed. Multiplicity ESS is a proxy, not statistical ESS.
-
-Interrupted/failed: [].
-
-See t3a_runs.csv, t3a_profile_summary.csv, t3a_paired_effects.csv, t3a_weight_audit.csv (if executed), and t3a_summary.json.
+Identical historical section consolidated into [the canonical report](../../evidence_content/results/RESULTS.md). [Original complete snapshot](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/sequential_adaptation/results/RESULTS.md).
 

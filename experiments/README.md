@@ -1,46 +1,15 @@
 # Experimental evidence
 
-## Current study
+The single current narrative and latest-first study index is [RESULTS.md](../RESULTS.md). Do not combine counts from the following groups without the explicit reuse rules.
 
-- [Emergence — D1–D7](title_defense/) (execution branch retains its historical name until D1 review)
-- [Evidence cleanup and historical snapshots](CLEANUP.md)
+| Area | Source |
+|---|---|
+| Central mechanism, mathematical basis, dynamics and realization | [D1–D6](title_defense/) |
+| Other architecture-family development and validation | [D7 archive](title_defense/d7/) |
+| Historical controlled comparisons and follow-ups | [Historical ledger](CONFIRMATION_LEDGER.md), [original overlap map](https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/EVIDENCE_MAP.md) |
+| T1–T3 characterization | [Specialized reports](complexity_characterization/) |
+| All earlier E/G/T/P studies | [Consolidated results](../RESULTS.md#2-december-and-earlier--characterization-and-developmental-evidence), [historical registry](registry.json) |
+| Evidence integrity and cleanup | [Cleanup](CLEANUP_20261207.md), [inventory](EVIDENCE_CATALOG.json), [older cleanup](CLEANUP.md) |
+| Reproduction and availability | [Reproduce](REPRODUCE.md), [availability](validation/ARTIFACT_AVAILABILITY.md) |
 
-## Confirmatory follow-up
-
-- [Contribution isolation](contribution_isolation/) — P1
-- [Real-data validation](real_data_validation/) — P2
-- [Complexity–prediction frontier](complexity_frontier/) — P3
-- [Inclusion weighting](inclusion_weighting/) — IW1
-- [Bayesian pruning](bayesian_pruning/) — BP1
-- [Dataset-specific AWN-C tuning](real_data_tuning/) — RT1
-- [Fixed multiplier sweep](controller_sweep/) — CS1
-- [Multiclass validation](multiclass_validation/) — MC1
-
-[Confirmation ledger](CONFIRMATION_LEDGER.md) · [Follow-up results](FOLLOWUP_EVIDENCE.md) · [Verified overlap audit](confirmation_overlap_audit.json)
-
-[Evidence map and overlap audit](EVIDENCE_MAP.md)
-
-## Earlier evidence
-
-- [Predictive sufficiency](predictive_sufficiency/)
-- [Finite-budget feasibility](optimization_budget/)
-- [Structural search and auxiliary learning](component_ablation/)
-- [Predictive controller](predictive_controller/)
-- [Fixed Bayesian pilot](fixed_bayesian_pilot/)
-- [Fixed Bayesian frontier](fixed_bayesian_comparison/)
-- [Generalization](generalization/)
-- [AWN-style diagnostic](awn_diagnostic/)
-- [Penalized objective](regularization_comparison/)
-- [Independent held-out evaluation](independent_heldout/)
-- [Allocation and screening](structural_screening/)
-- [Competitive baselines](competitive_baselines/)
-- [Functional complexity](complexity_characterization/functional_complexity/)
-- [Uncertainty distribution](complexity_characterization/uncertainty_distribution/)
-- [Evidence content](complexity_characterization/evidence_content/)
-- [Sequential adaptation](complexity_characterization/sequential_adaptation/)
-- [Direct AWN comparison](awn_comparison/)
-- [Inference efficiency](inference/)
-- [Scientific limitations](limitations/)
-- [Numerical validation](validation/)
-
-[Reproduction](REPRODUCE.md) · [Registry](registry.json)
+This directory retains original study paths and source/provenance records. Use the canonical report for each result rather than duplicate cumulative sections.

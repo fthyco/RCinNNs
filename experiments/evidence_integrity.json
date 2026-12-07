@@ -1,13 +1,13 @@
 {
-  "scope": "Tracked blobs after documentation cleanup and restoration of original recorded evidence; audit entry points and reproduction guide excluded. Nine superseded cumulative summaries intentionally retired; see experiments/CLEANUP.md for original blob identities and immutable base snapshot.",
+  "scope": "Protected tracked evidence after 7 December 2026 documentation consolidation. Original integrity at pre-consolidation snapshot; changed documentation explicitly recorded; unchanged source, numerical data, raw records and provenance protected. Excludes this manifest itself and pre-existing audit/reproduction exclusions.",
   "pre_cleanup_commit": "ac1f66213ff6f7abba213538f490e42e82195fe0",
   "pre_rename_commit": "01db76599613b381e9433ce0512b87634edb9237",
   "protected_blobs": {
     ".gitignore": "1d239269fc202380e89062fe916b644cc06c5ae3",
     "CITATION.cff": "328033456b2c4a29e8bd3e92d11a5a514ac309f8",
-    "README.md": "46142bb94ad530eba925ffbe9c6523762d2e028d",
+    "README.md": "c023c504a398de4153ab60efa4823e634a8f499b",
     "REFERENCES.md": "47f9df175b48038e8fd6c936c54ba3b355886c7f",
-    "RESULTS.md": "d482da47c663ad65acdb8d4c327434ed8f1a2114",
+    "RESULTS.md": "7c93e3ca3f399311f70f2343b4ecf28f7aef9b10",
     "THEORY.md": "cadd979b0d05e97341a40086dadcd71fe06db53d",
     "code/adaptive_capacity.py": "e01eba23ba8a58b94dc3eb5da6d59fe4101c3d53",
     "code/binary_training.py": "fbb20efa86b37cff0fdf0323e29f161d4951f67e",
@@ -35,9 +35,9 @@
     "code/synthetic_data.py": "7ce4e71b286a9f088b1387b88cd99354bc6b15c9",
     "code/tabular_data.py": "1d0515913c37fb2152ce22c92e8298c8602fd204",
     "experiments/CONFIRMATION_LEDGER.md": "4a3da212df5620105d467f97a180eeb9c614421f",
-    "experiments/EVIDENCE_MAP.md": "fe69453de4d3b0c31610b36e928e332805d81e80",
+    "experiments/EVIDENCE_MAP.md": "7300019fb4a4d8bf06f6b71229cb766492f41cc0",
     "experiments/FOLLOWUP_EVIDENCE.md": "2e5da45226c06d2a0bf73bdba728418702777495",
-    "experiments/README.md": "d404ae49bdc190a90b7b1bbfc6db3d8baa59e288",
+    "experiments/README.md": "f546ce877ebe7274d773c5d9ec183798df8ebb6f",
     "experiments/awn_comparison/EVIDENCE.md": "1c0868ca75e4bc436082b663aefcd6f197e98b1f",
     "experiments/awn_comparison/README.md": "1449acce46d4d9ccb033efe55ebe78dfffa762d7",
     "experiments/awn_comparison/adapter/source/layout.py": "29c0e37bef50dab1b9228ae953c8d1d8367b573d",
@@ -99,12 +99,12 @@
     "experiments/complexity_characterization/functional_complexity/README.md": "763dc501c399896a9bf60fe5b64e85c17c3ee90c",
     "experiments/complexity_characterization/functional_complexity/analysis/teacher_trends.py": "150f0ea9106f95cdb6c15b2c55c9eb86d0b59c43",
     "experiments/complexity_characterization/functional_complexity/results/RESULTS.md": "1f6fde3e660fae066e135f894d98d402cfa5d0e3",
-    "experiments/complexity_characterization/results/baseline_comparisons.md": "80068ef4c6308fc58c161566526c67d72d9c85a6",
-    "experiments/complexity_characterization/results/final_contribution_verdict.md": "b7a5d2419754fcca4e6e1daf8a4454f0b4663e0e",
-    "experiments/complexity_characterization/results/negative_evidence.md": "1d1d27e574511d7be68b3133ccd711f25b21b8b5",
-    "experiments/complexity_characterization/results/reference_audit.md": "72053a47a5689fef1b93aa2a0fd11773ed51835e",
-    "experiments/complexity_characterization/results/stable_integrity_report.md": "aab49ff88d2a585f073b2fbb0a16776ae4793fb9",
-    "experiments/complexity_characterization/results/statistical_confirmation.md": "8ecde4aebd99124f965d8a7a1742f80c07a44060",
+    "experiments/complexity_characterization/results/baseline_comparisons.md": "d12b00d3b742cce6c238de6554cc055beb8fd5a6",
+    "experiments/complexity_characterization/results/final_contribution_verdict.md": "ea47157d742dc223cc2eb99e566ae8c231574ece",
+    "experiments/complexity_characterization/results/negative_evidence.md": "2772785af7170b2997877f38b6b8358dadfbb157",
+    "experiments/complexity_characterization/results/reference_audit.md": "b896a62756db5f9335c9980d1f6f5af70ff8b451",
+    "experiments/complexity_characterization/results/stable_integrity_report.md": "596eee878f9c1d4e27b75db23334225671cbbb6e",
+    "experiments/complexity_characterization/results/statistical_confirmation.md": "9e00c887bdaaf25148c2b4ebb33d657dfe334ae3",
     "experiments/complexity_characterization/results/tests/I2_b03_m2_boundary_1796138072929376222/config.json": "0468b135a5c35591583d841f6d6709b415c7c8f2",
     "experiments/complexity_characterization/results/tests/interruption_history/I2_b04_m1_boundary_1796139097021103166/config.json": "bc3600a951f947f502353927448b79ff8c91280f",
     "experiments/complexity_characterization/results/tests/interruption_history/I2_b04_m1_heterogeneous_1796139097024272422/config.json": "ff8a343c70d2691a342452879b1e8ca4d59866e8",
@@ -122,7 +122,7 @@
     "experiments/complexity_characterization/sequential_adaptation/README.md": "ca4fe30a2c614bcbd62511a6de8999bb35573b03",
     "experiments/complexity_characterization/sequential_adaptation/analysis/retention_controls.py": "0d241277663932291742d48adf5b58ca58c118ca",
     "experiments/complexity_characterization/sequential_adaptation/analysis/structural_reset.py": "bc9e94b1af39495eab720c4c971237c8d366c033",
-    "experiments/complexity_characterization/sequential_adaptation/results/RESULTS.md": "675890590e572c8a20dd0dcb3d5f4906f93551da",
+    "experiments/complexity_characterization/sequential_adaptation/results/RESULTS.md": "d678c279a278d485813970634221eb1d25d1ca5c",
     "experiments/complexity_characterization/shared/EXPERIMENT_MANIFEST.csv": "a05d521344d4971d5560faf2e6946bd7e2ddc46e",
     "experiments/complexity_characterization/shared/README.md": "217bdfd4e4698c8fde561d38e44a11ca8bb3464f",
     "experiments/complexity_characterization/shared/analyze.py": "9b9922d31f918d65b814728427b9ae9fdb91768d",
@@ -1033,7 +1033,61 @@
     "run.py": "7106af84d8adf60f51b65d5e3907a6e0cb612e3f",
     "source_manifest.json": "ec82af3f96d7c14176174f816f35c1890aaaaeb2",
     "tests/test_risk_repair.py": "f86136b7db0584baba2cff5d0cab08d842c79b16",
-    "verify.py": "e541709ea5b6d220f03880f4385932b926264a05"
+    "verify.py": "e541709ea5b6d220f03880f4385932b926264a05",
+    "experiments/title_defense/README.md": "407c0f0e1fe284843bb62e4ed6406946e72cec08",
+    "experiments/CLEANUP_20261207.md": "45457452997f59a5f747a9316171f252379ead15",
+    "experiments/EVIDENCE_CATALOG.json": "6f643c6d2fdad98fbebfa2e053191386d3a11231",
+    "experiments/title_defense/EMERGENCE_PLAN.md": "8240bde58af5c18ff06b30cc520f9f44e2aa9c2b",
+    "experiments/title_defense/d1/PROTOCOL.md": "413d463efafe599b24725bd28f341e31ea5d0557",
+    "experiments/title_defense/d1/V2_REGISTRATION.md": "9b493b7c49269a9cf0cb1ab6e3c4d17395925232",
+    "experiments/title_defense/d1/evidence/CORE_RESULTS.md": "3181666cbe3f35acb835de80a9c01591d8da1ead",
+    "experiments/title_defense/d1/evidence/RESULTS.md": "c3ee1ccecbbb5edf390c5239e162eb3f9f9428d8",
+    "experiments/title_defense/d1/evidence/core-summary.json": "cf43f4d57497edafb66c99501c517de4ee7c4a3c",
+    "experiments/title_defense/d1/evidence/smoke-47803498621-1.json": "d2d5854984728f69157fb687ebb9f70d0d22ba96",
+    "experiments/title_defense/d1/provenance/cancelled-47804322570-1.json": "ecf43f02230561d82a9369bd3a3f8608f364a0eb",
+    "experiments/title_defense/d1/provenance/core-artifacts.json": "a232c360bd8c550825f0559a7663ba00779eb1c4",
+    "experiments/title_defense/d1/provenance/d1-causal.yml": "737cad4d7018e44b1af8382d56b868d4891098e8",
+    "experiments/title_defense/d2/CROSS_REGISTRATION.md": "be6097a8de4a1afec0c21046c49b7590a931f1fe",
+    "experiments/title_defense/d2/d2_analysis.py": "36971a2deeda71e66defb5de01974ce8bf74f37b",
+    "experiments/title_defense/d2/evidence/CROSS_RESULTS.md": "76d8cfcb3e6e3fb0cf04462fc98af16f77c3e7be",
+    "experiments/title_defense/d2/evidence/RESULTS.md": "d78d20fc74868987b3e5e9248a7b00f3a78d5193",
+    "experiments/title_defense/d2/evidence/cross-summary.json": "44cf58826f22a29d1313b76b60c806ea5ef2b8b1",
+    "experiments/title_defense/d2/evidence/panels.csv": "dd18f7337cf1bc7cff98b7a665633d20174f8f25",
+    "experiments/title_defense/d2/provenance/cross-artifacts.json": "88ee6ce786ea26b596c0b6b0dd3e881bd7437354",
+    "experiments/title_defense/d3/REVIEW.md": "f30920f272c9fbb27eae7b4228f3b6171eaa202d",
+    "experiments/title_defense/d4/CROSS_REGISTRATION.md": "8bbc783f7ca3f1504bb682b3ba5d878759f3b439",
+    "experiments/title_defense/d4/SOURCE_AUDIT.md": "d6d6ec88426dca77a8b3119349bf1f2d980ee865",
+    "experiments/title_defense/d4/evidence/CROSS_RESULTS.md": "ed1103c7c313eeca8c00de801e16487b0eb6e5b8",
+    "experiments/title_defense/d4/evidence/TRAJECTORY_RESULTS.md": "97c448538ce5b41aaaab0f85cb4599a158f08ea4",
+    "experiments/title_defense/d4/evidence/checkpoint_summary.csv": "a8d54a9d66bb120246d8556f8a21893505bd3bc9",
+    "experiments/title_defense/d4/evidence/cross-summary.json": "c3cc7a9ce4d85bbd0b729d0d42aeee897a02bc14",
+    "experiments/title_defense/d4/provenance/cross-artifacts.json": "84f3cd85b6b0a3ecc7ed9a2a4cbc4744f069a67b",
+    "experiments/title_defense/d5/d5_realization.py": "6f45f1c3ccb5c37145a3da5e91d824477aaac37d",
+    "experiments/title_defense/d5/evidence/RESULTS.md": "d90de4471814f3dee7c6f2d17d6638b7fd233ae8",
+    "experiments/title_defense/d5/evidence/summary.json": "0af224cbd7d003de4851aa616c2df9b759b4ba99",
+    "experiments/title_defense/d6/REGISTRATION.md": "21308da2e3458687ae08b2662c7b5d41cfc9abb9",
+    "experiments/title_defense/d6/REVIEW_AND_PLAN.md": "ed763e24ca84fc45512814b2fea3160237dd2408",
+    "experiments/title_defense/d6/evidence/RESULTS.md": "c96408cf1919ed9b1b2ec83814443c29aac951e1",
+    "experiments/title_defense/d6/evidence/summary.json": "32675a280ef186d50e16e6b9c5b021154e5f50c7",
+    "experiments/title_defense/d6/provenance/artifacts.json": "3a1c019fcdc1f2139b21b617f02cc6854e1eaf95",
+    "experiments/title_defense/d7/ATTENTION_DEVELOPMENT.md": "a70c7f3171f94af21e4a129e06e95e9e6f6d68ea",
+    "experiments/title_defense/d7/DEVELOPMENT_CHECKS.md": "638ae8a74314c5f6899059ff3bec634f3939fc26",
+    "experiments/title_defense/d7/REGISTRATION.md": "1bc29b6193158b64ba4d7b16370e9a1f33a21bd4",
+    "experiments/title_defense/d7/REVIEW_AND_PLAN.md": "86f92be5f59b39bd769d35f4220017d00adbd6e9",
+    "experiments/title_defense/d7/evidence/ADAPTIVE_BIRTH_RESULTS.md": "88a97315d80a73659fc646cc93e57b30ea4029b5",
+    "experiments/title_defense/d7/evidence/ADAPTIVE_DEMAND_RESULTS.md": "3d5158ba474d81d9f8060543baa656c278745c05",
+    "experiments/title_defense/d7/evidence/BIRTH_PROBE_RESULTS.md": "2ad51337231238274bbb2867b73ca20a84842303",
+    "experiments/title_defense/d7/evidence/BIRTH_SCALES_RESULTS.md": "d6fe92543174ecbe6966c4228e0e95ff849dc79f",
+    "experiments/title_defense/d7/evidence/DEMAND_FRONTIER_RESULTS.md": "8c01293b7c7d6a1ae45c069f35052182ea9cbd46",
+    "experiments/title_defense/d7/evidence/DEMAND_REPEATED_RESULTS.md": "bbd759448a5da8cf42e83cbacd7eee197b5abacc",
+    "experiments/title_defense/d7/evidence/DIAGNOSIS.md": "9c0a017a1fec20994756572bdf46bd7f8f04cb3b",
+    "experiments/title_defense/d7/evidence/RESULTS.md": "48bb5d9c10c33aa3b6838730910ff9879fd7dd2d",
+    "experiments/title_defense/d7/evidence/summary.json": "d23291473326856a66fd3e87adf89766f1103439",
+    "experiments/title_defense/d7/provenance/adaptive-birth-artifacts.json": "50d69f0a6d16d410b39bf25be85b39182ef13fea",
+    "experiments/title_defense/d7/provenance/adaptive-demand-artifacts.json": "ab2e136917d604c468bae90a78a3396300268ae4",
+    "experiments/title_defense/d7/provenance/artifacts.json": "53c595bc080a83cd808d779102c2192917d49165",
+    "experiments/title_defense/d7/provenance/demand-frontier-artifacts.json": "5438d677b7e2c9271d6a9d10896cf84ea1a0dadb",
+    "experiments/title_defense/d7/provenance/demand-repeated-artifacts.json": "9818fee979885ae94d8e2408c3d00c3ff5c45402"
   },
   "retired_snapshots": {
     "base_commit": "f8f1f968b330e5d3059c485dda884b0c48e98147",
@@ -1093,5 +1147,95 @@
         "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_sufficiency/results/cumulative_seeds42_123_456_789.json"
       }
     ]
+  },
+  "consolidation": {
+    "snapshot": "9f7fa71812886413872044fddb299fafa56c91e1",
+    "original_integrity_blob": "3fc15f6fe4e7e3fce7da56e91749bfc24b32e53d",
+    "retired_documentation": [
+      {
+        "path": "README.md",
+        "original_blob": "46142bb94ad530eba925ffbe9c6523762d2e028d",
+        "current_blob": "c023c504a398de4153ab60efa4823e634a8f499b",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/README.md"
+      },
+      {
+        "path": "RESULTS.md",
+        "original_blob": "d482da47c663ad65acdb8d4c327434ed8f1a2114",
+        "current_blob": "7c93e3ca3f399311f70f2343b4ecf28f7aef9b10",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/RESULTS.md"
+      },
+      {
+        "path": "experiments/EVIDENCE_MAP.md",
+        "original_blob": "fe69453de4d3b0c31610b36e928e332805d81e80",
+        "current_blob": "7300019fb4a4d8bf06f6b71229cb766492f41cc0",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/EVIDENCE_MAP.md"
+      },
+      {
+        "path": "experiments/README.md",
+        "original_blob": "d404ae49bdc190a90b7b1bbfc6db3d8baa59e288",
+        "current_blob": "f546ce877ebe7274d773c5d9ec183798df8ebb6f",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/README.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/baseline_comparisons.md",
+        "original_blob": "80068ef4c6308fc58c161566526c67d72d9c85a6",
+        "current_blob": "d12b00d3b742cce6c238de6554cc055beb8fd5a6",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/baseline_comparisons.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/final_contribution_verdict.md",
+        "original_blob": "b7a5d2419754fcca4e6e1daf8a4454f0b4663e0e",
+        "current_blob": "ea47157d742dc223cc2eb99e566ae8c231574ece",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/final_contribution_verdict.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/negative_evidence.md",
+        "original_blob": "1d1d27e574511d7be68b3133ccd711f25b21b8b5",
+        "current_blob": "2772785af7170b2997877f38b6b8358dadfbb157",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/negative_evidence.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/reference_audit.md",
+        "original_blob": "72053a47a5689fef1b93aa2a0fd11773ed51835e",
+        "current_blob": "b896a62756db5f9335c9980d1f6f5af70ff8b451",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/reference_audit.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/stable_integrity_report.md",
+        "original_blob": "aab49ff88d2a585f073b2fbb0a16776ae4793fb9",
+        "current_blob": "596eee878f9c1d4e27b75db23334225671cbbb6e",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/stable_integrity_report.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/results/statistical_confirmation.md",
+        "original_blob": "8ecde4aebd99124f965d8a7a1742f80c07a44060",
+        "current_blob": "9e00c887bdaaf25148c2b4ebb33d657dfe334ae3",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/results/statistical_confirmation.md"
+      },
+      {
+        "path": "experiments/complexity_characterization/sequential_adaptation/results/RESULTS.md",
+        "original_blob": "675890590e572c8a20dd0dcb3d5f4906f93551da",
+        "current_blob": "d678c279a278d485813970634221eb1d25d1ca5c",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/complexity_characterization/sequential_adaptation/results/RESULTS.md"
+      },
+      {
+        "path": "experiments/title_defense/README.md",
+        "original_blob": "fa4bf56136da22a9371d8a4015d8d1a67e3e54cf",
+        "current_blob": "407c0f0e1fe284843bb62e4ed6406946e72cec08",
+        "original_url": "https://github.com/fthyco/RCinNNs/blob/9f7fa71812886413872044fddb299fafa56c91e1/experiments/title_defense/README.md"
+      }
+    ],
+    "added_documentation": [
+      {
+        "path": "experiments/CLEANUP_20261207.md",
+        "blob": "45457452997f59a5f747a9316171f252379ead15"
+      },
+      {
+        "path": "experiments/EVIDENCE_CATALOG.json",
+        "blob": "6f643c6d2fdad98fbebfa2e053191386d3a11231"
+      }
+    ],
+    "stable_head_at_audit": "66419130e5459cf3779aaedd4b051a2dadffa716",
+    "emergence_head_at_audit": "c302f7a1869c19b7850ea631aaba1aa1ba7ea5b6"
   }
 }
