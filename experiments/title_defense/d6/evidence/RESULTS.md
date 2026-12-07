@@ -1,0 +1,17 @@
+# D6 — real-world mechanism confirmation (closed)
+
+[Run 47858396676](https://github.com/fthyco/RCinNNs/actions/runs/47858396676), attempt 1, source dfbdf3a0cfa3b4fe3a10c50ffa9646ffe1898cf7. All 32 jobs completed successfully. 90/90 registered novel trajectories complete, no missing or representation-infeasible cells; all meet train conditional NLL and test marginal ceiling. All 60 prespecified pairs also meet the registered absolute test NLL gap <= .015. No reused trajectories; nine smoke cells excluded. Zero recorded risk violations in 721710 checks; maximum .0096682791263204.
+
+| Dataset | Control | TV > .05 /10 | Median TV | Nominal Holm p | Full lower KL /10 | Full fewer expected connections /10 | Median Full-control KL | Median Full-control test NLL |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Spambase | uniform | 5/10 | 0.043163 | 1 | 7/10 | 0/10 | -0.120119 | -0.00014683 |
+| Spambase | shuffled | 5/10 | 0.043127 | 1 | 6/10 | 1/10 | -0.324248 | -0.00004192 |
+| BreastCancer | uniform | 10/10 | 0.189295 | 0.005859375 | 10/10 | 0/10 | -1.057646 | 0.00027082 |
+| BreastCancer | shuffled | 9/10 | 0.209411 | 0.04296875 | 10/10 | 0/10 | -1.256018 | 0.00023793 |
+| Digits9Rare | uniform | 9/10 | 0.181793 | 0.04296875 | 9/10 | 0/10 | -1.312441 | 0.00011717 |
+| Digits9Rare | shuffled | 10/10 | 0.185540 | 0.005859375 | 9/10 | 0/10 | -0.855192 | -0.00010940 |
+
+48/60 pairs exceed the TV threshold, 51/60 Full lower native joint KL, 1/60 fewer expected connections (59/60 larger expected counts). Full has lower mean native KL than both controls in all three datasets, but effect small in Spambase. Median KL reductions range .1201–1.3124 nats; maximum absolute paired test NLL gap .00321839. Four BreastCancer/Digits9Rare contrasts meet nominal adjusted .05 criterion; Spambase 5/10 against each control, adjusted p=1. This supports transfer of within-model coordinate-information sensitivity and information/size distinction beyond synthetic data, not universal sensitivity. Mean KL and NLL by arm in machine-readable summary. Predictive differences small under observed evaluation; not statistical equivalence or a baseline superiority claim. Repeated stratified splits overlap, the two comparisons share Full, and fixed seeds do not establish independent population trials. Holm-binomial results are nominal conditional seed-block-model diagnostics, not population inference. No pooling as 60 independent tests. Selection of targets and datasets documented prospectively; do not omit weak Spambase outcome.
+
+## Audit and provenance
+Aggregate ZIP 16077741816 and cache ZIP 16077692026 SHA-256 matched provider. 33 prepared splits (three smoke, 30 main): every NPZ digest and all 99 transformed partition fingerprints recomputed; index partitions exhaustive and disjoint. All 90 endpoint keys and seed/split settings, cache linkage, normalization of 3x96 law, native KL sum, feasibility, zero risk violations and all six contrasts independently verified. Did not independently download 30 individual raw ZIPs or reconstruct the historical source data from scratch; verified cache and aggregate, raw source fingerprint acceptance executed in successful preflight. Summary and endpoint JSON hashes in archived summary, 33 artifact IDs and digests in manifest. Aggregate artifact includes full terminal laws; expires March 7 2027. Repository archive contains key numeric summary, not raw trajectories. D6 closed within registered scope. No additional D6 training, no D7 launch, stable unchanged.

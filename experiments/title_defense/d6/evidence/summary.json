@@ -1,0 +1,206 @@
+{
+  "protocol": "D6-real-v1",
+  "run": 47858396676,
+  "attempt": 1,
+  "commit": "dfbdf3a0cfa3b4fe3a10c50ffa9646ffe1898cf7",
+  "registered": 90,
+  "completed": 90,
+  "reused": 0,
+  "train_test_feasible": 90,
+  "step_checks": 721710,
+  "step_violations": 0,
+  "max_risk": 0.0096682791263204,
+  "summary_json_sha256": "9587b54b599e2a3b19ada80fc64166c95ee2d18f989e5baf77303436ab166b72",
+  "endpoints_json_sha256": "c1a6e03533f2de9127c07eb02a5dec7237e88283bfd25d2951c31632e5d07c66",
+  "panels": [
+    {
+      "task": "Spambase",
+      "arm": "full",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.19656071806648084,
+      "mean_native_joint_kl": 208.00622184572677
+    },
+    {
+      "task": "Spambase",
+      "arm": "uniform",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.19694397761962304,
+      "mean_native_joint_kl": 208.07896271862555
+    },
+    {
+      "task": "Spambase",
+      "arm": "shuffled",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.19684493074053025,
+      "mean_native_joint_kl": 208.31420822650512
+    },
+    {
+      "task": "BreastCancer",
+      "arm": "full",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.07868081595031515,
+      "mean_native_joint_kl": 55.58377691432312
+    },
+    {
+      "task": "BreastCancer",
+      "arm": "uniform",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.07832611225265759,
+      "mean_native_joint_kl": 56.8294067331755
+    },
+    {
+      "task": "BreastCancer",
+      "arm": "shuffled",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.0785427295745689,
+      "mean_native_joint_kl": 56.96518745651143
+    },
+    {
+      "task": "Digits9Rare",
+      "arm": "full",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.060276564224509235,
+      "mean_native_joint_kl": 133.8606227251766
+    },
+    {
+      "task": "Digits9Rare",
+      "arm": "uniform",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.06017157752432336,
+      "mean_native_joint_kl": 135.08526621487698
+    },
+    {
+      "task": "Digits9Rare",
+      "arm": "shuffled",
+      "complete": 10,
+      "train_test_feasible": 10,
+      "mean_test_nll": 0.06033532516983923,
+      "mean_native_joint_kl": 135.15892944719218
+    }
+  ],
+  "contrasts": [
+    {
+      "task": "Spambase",
+      "control": "uniform",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 5,
+      "median_tv": 0.04316263200776188,
+      "matched_quality": 10,
+      "useful_kl": 7,
+      "useful_connections": 0,
+      "paired_medians": {
+        "delta_kl": -0.12011862995545641,
+        "delta_test_nll": -0.00014683337553851594,
+        "delta_expected": 0.3875963928407131,
+        "delta_physical": 4
+      },
+      "p_holm_nominal": 1,
+      "max_abs_test_nll_gap": 0.0020341929547397775
+    },
+    {
+      "task": "Spambase",
+      "control": "shuffled",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 5,
+      "median_tv": 0.04312713566989109,
+      "matched_quality": 10,
+      "useful_kl": 6,
+      "useful_connections": 1,
+      "paired_medians": {
+        "delta_kl": -0.324247915449007,
+        "delta_test_nll": -0.00004191623268380573,
+        "delta_expected": 0.21150857438171755,
+        "delta_physical": 6.5
+      },
+      "p_holm_nominal": 1,
+      "max_abs_test_nll_gap": 0.0032183899203171717
+    },
+    {
+      "task": "BreastCancer",
+      "control": "uniform",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 10,
+      "median_tv": 0.1892945943686866,
+      "matched_quality": 10,
+      "useful_kl": 10,
+      "useful_connections": 0,
+      "paired_medians": {
+        "delta_kl": -1.0576461916035669,
+        "delta_test_nll": 0.0002708237233973003,
+        "delta_expected": 3.7960821323960587,
+        "delta_physical": 39
+      },
+      "p_holm_nominal": 0.005859375,
+      "max_abs_test_nll_gap": 0.001595907958545223
+    },
+    {
+      "task": "BreastCancer",
+      "control": "shuffled",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 9,
+      "median_tv": 0.20941148233090462,
+      "matched_quality": 10,
+      "useful_kl": 10,
+      "useful_connections": 0,
+      "paired_medians": {
+        "delta_kl": -1.2560182089594143,
+        "delta_test_nll": 0.0002379278756074188,
+        "delta_expected": 3.99882650664458,
+        "delta_physical": 28.5
+      },
+      "p_holm_nominal": 0.04296875,
+      "max_abs_test_nll_gap": 0.0019625646707439187
+    },
+    {
+      "task": "Digits9Rare",
+      "control": "uniform",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 9,
+      "median_tv": 0.18179254667485584,
+      "matched_quality": 10,
+      "useful_kl": 9,
+      "useful_connections": 0,
+      "paired_medians": {
+        "delta_kl": -1.3124405979995686,
+        "delta_test_nll": 0.00011717080503011526,
+        "delta_expected": 1.9664132478002472,
+        "delta_physical": 8
+      },
+      "p_holm_nominal": 0.04296875,
+      "max_abs_test_nll_gap": 0.002156770523855059
+    },
+    {
+      "task": "Digits9Rare",
+      "control": "shuffled",
+      "registered": 10,
+      "observed": 10,
+      "tv_gt_005": 10,
+      "median_tv": 0.18554032367793638,
+      "matched_quality": 10,
+      "useful_kl": 9,
+      "useful_connections": 0,
+      "paired_medians": {
+        "delta_kl": -0.8551924174954877,
+        "delta_test_nll": -0.0001093998952560668,
+        "delta_expected": 1.8852140342097528,
+        "delta_physical": 7.5
+      },
+      "p_holm_nominal": 0.005859375,
+      "max_abs_test_nll_gap": 0.0024648557319668363
+    }
+  ],
+  "verification": "Downloaded and verified provider SHA-256 of aggregate and data-cache ZIPs; audited all 90 endpoints, 33 cache entries and 99 partition hashes, disjoint exhaustive split indices, law shape and normalization, native KL sum, paired data identity, feasibility and risk summaries; independently recalculated six TV/quality/KL/connection contrasts, nominal binomial and Holm p-values. Did not independently replay raw training trajectories or reconstruct original raw data from source."
+}
