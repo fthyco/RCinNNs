@@ -1,5 +1,5 @@
 {
-  "scope": "Tracked blobs after documentation cleanup and restoration of original recorded evidence; audit entry points and reproduction guide excluded.",
+  "scope": "Tracked blobs after documentation cleanup and restoration of original recorded evidence; audit entry points and reproduction guide excluded. Nine superseded cumulative summaries intentionally retired; see experiments/CLEANUP.md for original blob identities and immutable base snapshot.",
   "pre_cleanup_commit": "ac1f66213ff6f7abba213538f490e42e82195fe0",
   "pre_rename_commit": "01db76599613b381e9433ce0512b87634edb9237",
   "protected_blobs": {
@@ -37,7 +37,7 @@
     "experiments/CONFIRMATION_LEDGER.md": "4a3da212df5620105d467f97a180eeb9c614421f",
     "experiments/EVIDENCE_MAP.md": "fe69453de4d3b0c31610b36e928e332805d81e80",
     "experiments/FOLLOWUP_EVIDENCE.md": "2e5da45226c06d2a0bf73bdba728418702777495",
-    "experiments/README.md": "2bf023dc6a7979a8cfe0d9a8da7f9917e0224acf",
+    "experiments/README.md": "d404ae49bdc190a90b7b1bbfc6db3d8baa59e288",
     "experiments/awn_comparison/EVIDENCE.md": "1c0868ca75e4bc436082b663aefcd6f197e98b1f",
     "experiments/awn_comparison/README.md": "1449acce46d4d9ccb033efe55ebe78dfffa762d7",
     "experiments/awn_comparison/adapter/source/layout.py": "29c0e37bef50dab1b9228ae953c8d1d8367b573d",
@@ -834,9 +834,6 @@
     "experiments/component_ablation/results/batch_seed42.json": "8de89bdd0a9c325c904f53d0254946a230bdf299",
     "experiments/component_ablation/results/batch_seed456.json": "705f9a69f531901a4ccc5cffae9e9a9caff9096a",
     "experiments/component_ablation/results/batch_seed789.json": "a7f302ad73728061eae2722fffd286ad92db3012",
-    "experiments/component_ablation/results/cumulative_seeds42_123.json": "8e117eb532dd787382e013971b5cebb170925c21",
-    "experiments/component_ablation/results/cumulative_seeds42_123_456.json": "a5f0904349220d17f6870b2799ae3419a6288d34",
-    "experiments/component_ablation/results/cumulative_seeds42_123_456_789.json": "e2ac5da3208e96f45b6c0319dc03fbb93e3ec257",
     "experiments/component_ablation/results/final.md": "8c249d626fa1aca2c223ff515c22512b0b0c674e",
     "experiments/component_ablation/results/final_summary.json": "509626f886d42deb2d6b42af52421956d787ad87",
     "experiments/component_ablation/worker.py": "5f43624b8fb2b513a12c9817a0c9d1c110392ed0",
@@ -987,9 +984,6 @@
     "experiments/predictive_controller/results/batch_seed42.json": "4f8e514edbdbe09726d7c7e695c985c5a5f66617",
     "experiments/predictive_controller/results/batch_seed456.json": "108ece8b397069757d8fa8b39b924f189957e84c",
     "experiments/predictive_controller/results/batch_seed789.json": "d398a928effa201c8b727951b1b5082d481ac0b8",
-    "experiments/predictive_controller/results/cumulative_seeds42_123.json": "ae3fb59568ac15535006ff49991bde9da4a52d40",
-    "experiments/predictive_controller/results/cumulative_seeds42_123_456.json": "495da923f7a071496c5e1ca7040eff245d824aaa",
-    "experiments/predictive_controller/results/cumulative_seeds42_123_456_789.json": "519694476fbce791b68d728e97957c6d06c8886d",
     "experiments/predictive_controller/results/final.md": "2c626b1c688368826e292e0683f5f87a857d339a",
     "experiments/predictive_controller/results/final_summary.json": "191fd3f366484d4dd8e4bffd1db38a073fe2500d",
     "experiments/predictive_controller/worker.py": "ac144d308858e5807900185913785c739d32e595",
@@ -1003,9 +997,6 @@
     "experiments/predictive_sufficiency/results/batch_seed42.json": "3b8e8afc2476e7746651c5c8056895f3ade8e243",
     "experiments/predictive_sufficiency/results/batch_seed456.json": "9bfb1f665f8777aec56dd54fcbe0080aeb63a868",
     "experiments/predictive_sufficiency/results/batch_seed789.json": "b229c6df9900a5d0b5d7c762da73907363361f32",
-    "experiments/predictive_sufficiency/results/cumulative_seeds42_123.json": "6d1a27d849426edf8a41dfef120120b414001cfe",
-    "experiments/predictive_sufficiency/results/cumulative_seeds42_123_456.json": "9aa9924e2dc27ace7e49efa3d74217d25de87222",
-    "experiments/predictive_sufficiency/results/cumulative_seeds42_123_456_789.json": "c28d5af4f07190362db4a51104f1be33d17313ef",
     "experiments/predictive_sufficiency/results/final.md": "9901618a6d2dd917e995992e4201c06a48bf9fb2",
     "experiments/predictive_sufficiency/results/final_summary.json": "0bcfa2e7b0860cab3467d807fe0bb7d76d610948",
     "experiments/real_data_tuning/PROTOCOL.md": "dda48ed298978383f269344bdfdef774d3c80ea6",
@@ -1043,5 +1034,64 @@
     "source_manifest.json": "ec82af3f96d7c14176174f816f35c1890aaaaeb2",
     "tests/test_risk_repair.py": "f86136b7db0584baba2cff5d0cab08d842c79b16",
     "verify.py": "e541709ea5b6d220f03880f4385932b926264a05"
+  },
+  "retired_snapshots": {
+    "base_commit": "f8f1f968b330e5d3059c485dda884b0c48e98147",
+    "files": [
+      {
+        "path": "experiments/component_ablation/results/cumulative_seeds42_123.json",
+        "blob": "8e117eb532dd787382e013971b5cebb170925c21",
+        "canonical": "experiments/component_ablation/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/component_ablation/results/cumulative_seeds42_123.json"
+      },
+      {
+        "path": "experiments/component_ablation/results/cumulative_seeds42_123_456.json",
+        "blob": "a5f0904349220d17f6870b2799ae3419a6288d34",
+        "canonical": "experiments/component_ablation/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/component_ablation/results/cumulative_seeds42_123_456.json"
+      },
+      {
+        "path": "experiments/component_ablation/results/cumulative_seeds42_123_456_789.json",
+        "blob": "e2ac5da3208e96f45b6c0319dc03fbb93e3ec257",
+        "canonical": "experiments/component_ablation/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/component_ablation/results/cumulative_seeds42_123_456_789.json"
+      },
+      {
+        "path": "experiments/predictive_controller/results/cumulative_seeds42_123.json",
+        "blob": "ae3fb59568ac15535006ff49991bde9da4a52d40",
+        "canonical": "experiments/predictive_controller/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_controller/results/cumulative_seeds42_123.json"
+      },
+      {
+        "path": "experiments/predictive_controller/results/cumulative_seeds42_123_456.json",
+        "blob": "495da923f7a071496c5e1ca7040eff245d824aaa",
+        "canonical": "experiments/predictive_controller/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_controller/results/cumulative_seeds42_123_456.json"
+      },
+      {
+        "path": "experiments/predictive_controller/results/cumulative_seeds42_123_456_789.json",
+        "blob": "519694476fbce791b68d728e97957c6d06c8886d",
+        "canonical": "experiments/predictive_controller/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_controller/results/cumulative_seeds42_123_456_789.json"
+      },
+      {
+        "path": "experiments/predictive_sufficiency/results/cumulative_seeds42_123.json",
+        "blob": "6d1a27d849426edf8a41dfef120120b414001cfe",
+        "canonical": "experiments/predictive_sufficiency/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_sufficiency/results/cumulative_seeds42_123.json"
+      },
+      {
+        "path": "experiments/predictive_sufficiency/results/cumulative_seeds42_123_456.json",
+        "blob": "9aa9924e2dc27ace7e49efa3d74217d25de87222",
+        "canonical": "experiments/predictive_sufficiency/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_sufficiency/results/cumulative_seeds42_123_456.json"
+      },
+      {
+        "path": "experiments/predictive_sufficiency/results/cumulative_seeds42_123_456_789.json",
+        "blob": "c28d5af4f07190362db4a51104f1be33d17313ef",
+        "canonical": "experiments/predictive_sufficiency/results/final_summary.json",
+        "historical_url": "https://github.com/fthyco/RCinNNs/blob/f8f1f968b330e5d3059c485dda884b0c48e98147/experiments/predictive_sufficiency/results/cumulative_seeds42_123_456_789.json"
+      }
+    ]
   }
 }

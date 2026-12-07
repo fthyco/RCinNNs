@@ -1,5 +1,10 @@
 # Experimental evidence
 
+## Current study
+
+- [Emergence — D1–D7](title_defense/) (execution branch retains its historical name until D1 review)
+- [Evidence cleanup and historical snapshots](CLEANUP.md)
+
 ## Confirmatory follow-up
 
 - [Contribution isolation](contribution_isolation/) — P1
