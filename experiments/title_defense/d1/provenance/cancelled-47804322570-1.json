@@ -1,0 +1,285 @@
+{
+  "run_id": 47804322570,
+  "attempt": 1,
+  "commit": "03ba560d640025586a28689075da088d6a4f9030",
+  "classification": "superseded development; cancelled at author direction",
+  "confirmatory_count": 0,
+  "source": "GitHub Actions job and artifact metadata only; ZIP contents not verified",
+  "jobs": [
+    {
+      "id": 146578172054,
+      "name": "smoke",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006769"
+    },
+    {
+      "id": 146579267346,
+      "name": "confirmation (DoubleMoon, 11008)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006773"
+    },
+    {
+      "id": 146579267361,
+      "name": "confirmation (SpiralHard, 11001)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006780"
+    },
+    {
+      "id": 146579267407,
+      "name": "confirmation (DoubleMoon, 11002)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006771"
+    },
+    {
+      "id": 146579267411,
+      "name": "confirmation (DoubleMoon, 11001)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006770"
+    },
+    {
+      "id": 146579267419,
+      "name": "confirmation (DoubleMoon, 11003)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006772"
+    },
+    {
+      "id": 146579267443,
+      "name": "confirmation (SpiralHard, 11004)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006783"
+    },
+    {
+      "id": 146579267444,
+      "name": "confirmation (DoubleMoon, 11007)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006775"
+    },
+    {
+      "id": 146579267447,
+      "name": "confirmation (SpiralHard, 11002)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006781"
+    },
+    {
+      "id": 146579267459,
+      "name": "confirmation (DoubleMoon, 11005)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006777"
+    },
+    {
+      "id": 146579267484,
+      "name": "confirmation (DoubleMoon, 11010)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006778"
+    },
+    {
+      "id": 146579267490,
+      "name": "confirmation (SpiralHard, 11010)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006794"
+    },
+    {
+      "id": 146579267493,
+      "name": "confirmation (DoubleMoon, 11009)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006774"
+    },
+    {
+      "id": 146579267494,
+      "name": "confirmation (SpiralHard, 11009)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006788"
+    },
+    {
+      "id": 146579267496,
+      "name": "confirmation (SpiralHard, 11005)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006784"
+    },
+    {
+      "id": 146579267501,
+      "name": "confirmation (SpiralHard, 11008)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006787"
+    },
+    {
+      "id": 146579267502,
+      "name": "confirmation (DoubleMoon, 11004)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006779"
+    },
+    {
+      "id": 146579267528,
+      "name": "confirmation (SpiralHard, 11007)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006786"
+    },
+    {
+      "id": 146579267533,
+      "name": "confirmation (DoubleMoon, 11006)",
+      "conclusion": "success",
+      "runner_name": "GitHub Actions 1000006776"
+    },
+    {
+      "id": 146579267541,
+      "name": "confirmation (SpiralHard, 11006)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006785"
+    },
+    {
+      "id": 146579267631,
+      "name": "confirmation (SpiralHard, 11003)",
+      "conclusion": "cancelled",
+      "runner_name": "GitHub Actions 1000006782"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16054595309,
+      "name": "d1-gradient-DoubleMoon-11008-1",
+      "digest": "sha256:7230312dfee4dc1a10feff6087afbd6c62db55ba29d96b1d9b1ff63b2bd52099",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 961766
+    },
+    {
+      "id": 16054516184,
+      "name": "d1-gradient-SpiralHard-11010-1",
+      "digest": "sha256:495e6f933b31c134451604e0c1fcb166ddbcbae3872786a227490db0b6e586c8",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 275946
+    },
+    {
+      "id": 16054425011,
+      "name": "d1-gradient-DoubleMoon-11001-1",
+      "digest": "sha256:056fd4670ca85682c9a0def3b9f89fea0457401ab2dda6c18f9d5e11b67eb2e8",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1160402
+    },
+    {
+      "id": 16054228259,
+      "name": "d1-gradient-SpiralHard-11002-1",
+      "digest": "sha256:be0b27e593417adc9fe75fa37f855f019d4915a8d6c18f086054a25f940a7ab9",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 869835
+    },
+    {
+      "id": 16054100671,
+      "name": "d1-gradient-DoubleMoon-11003-1",
+      "digest": "sha256:45dd93e5f2cefeee2e5fcb4e9869608a84392d1c5e2ce11f0c272d6fda376209",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1139682
+    },
+    {
+      "id": 16054078616,
+      "name": "d1-gradient-SpiralHard-11007-1",
+      "digest": "sha256:393ca40c285bf66f389c683edc4f5a26752036ceae3ee2f2b2bb03cc1c68f421",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 771195
+    },
+    {
+      "id": 16054071844,
+      "name": "d1-gradient-SpiralHard-11009-1",
+      "digest": "sha256:ee17ce5b2aee79b9d20677ed1ccf367f57644f9ce1c39a6a36d8a08efd58c206",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 599958
+    },
+    {
+      "id": 16053820997,
+      "name": "d1-gradient-DoubleMoon-11002-1",
+      "digest": "sha256:9765751f7ebe4d6436fb805e7d4824a7be616be4e552ce2865fb405f816f6966",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1232117
+    },
+    {
+      "id": 16053752273,
+      "name": "d1-gradient-SpiralHard-11003-1",
+      "digest": "sha256:409a49cc4e0fa5ac9aea67dd56f26e51f7521dfb021d6d151c4999401572aed4",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 878270
+    },
+    {
+      "id": 16053702648,
+      "name": "d1-gradient-SpiralHard-11006-1",
+      "digest": "sha256:f21dc7b47641a1d53fde9ece3a45c9f3a0376af400a969ad961c467d734f7b27",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 553752
+    },
+    {
+      "id": 16053687962,
+      "name": "d1-gradient-SpiralHard-11008-1",
+      "digest": "sha256:9c4dab6787c9dea1f062b2408cb046efdeb20d09a7cefea333d0da5aabf3d34d",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 667308
+    },
+    {
+      "id": 16053295776,
+      "name": "d1-smoke",
+      "digest": "sha256:4e3c8ab954593ddfa27489ddbb2fd75e58f57a657844b00350f531a6a8384aff",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 134341
+    },
+    {
+      "id": 16053007371,
+      "name": "d1-gradient-DoubleMoon-11004-1",
+      "digest": "sha256:2d653df3c69e44d6949ecd4ba7a9411d617edc73e9cf536b4c9059b01d73c9f6",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1130721
+    },
+    {
+      "id": 16052969178,
+      "name": "d1-gradient-SpiralHard-11005-1",
+      "digest": "sha256:8f5cef2f6e5889e22af0b0a27fc3cf8da0829454c9f49096e1658929f0a34508",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 927942
+    },
+    {
+      "id": 16052813092,
+      "name": "d1-gradient-DoubleMoon-11006-1",
+      "digest": "sha256:db639b9e7747a1ead25cc87ad6adc081ba4cac956243905d268f5e3d7611cf11",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1055423
+    },
+    {
+      "id": 16052578714,
+      "name": "d1-gradient-DoubleMoon-11007-1",
+      "digest": "sha256:a5c6b4db0b4511f069dafe22d5897dd4326f1459091f20e8cef8b31a8d7ebf57",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1075233
+    },
+    {
+      "id": 16052559292,
+      "name": "d1-gradient-SpiralHard-11004-1",
+      "digest": "sha256:517988ca282678f630b4bb32e844c491ad7d49d906bf8b146c9a4aa0f7ef53d3",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 785295
+    },
+    {
+      "id": 16052428771,
+      "name": "d1-gradient-DoubleMoon-11005-1",
+      "digest": "sha256:38b72745be616b2726bc9e7a9e9420a3c35f280a00c275990ceaa70d6dce9ded",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1148914
+    },
+    {
+      "id": 16052414836,
+      "name": "d1-gradient-SpiralHard-11001-1",
+      "digest": "sha256:f9a0142e9080698a5ba6b7f64380e8b23243297b5ec092224bac5b5787733ec0",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 791110
+    },
+    {
+      "id": 16052244076,
+      "name": "d1-gradient-DoubleMoon-11010-1",
+      "digest": "sha256:9288a40eccda59e5c7e3151f527983d95bc318a688f9cd691f918932e064b970",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 924624
+    },
+    {
+      "id": 16052119863,
+      "name": "d1-gradient-DoubleMoon-11009-1",
+      "digest": "sha256:40cf83124ba95a8e843593f9749cb0456dba6f95b26d46f5cbd5f78ff6448522",
+      "expires_at": "2027-03-07T10:51:45Z",
+      "size_in_bytes": 1234338
+    }
+  ]
+}
