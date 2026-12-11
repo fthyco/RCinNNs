@@ -1,0 +1,941 @@
+{
+  "block": 3,
+  "arm": "native",
+  "steps": 32000,
+  "switch": 16000,
+  "hashes": {
+    "train_sha256": "458513c5c071b9c1dd02b7ffbe4308b0e0800cf9cd20e56dc0bc167db54889b5",
+    "validation_sha256": "ec66f60cfeea2f4a85f4eb591c2884c4239e6ee52991e8c23bfcc782c3df72f7",
+    "evaluation_sha256": "634072d86f71c8b1d150172ff14617ed76461cba0d9d387e1cb66f707455e031"
+  },
+  "max_risk": 0.007818365466476629,
+  "transfer_max_kl_error": 0.0,
+  "trace": [
+    {
+      "step": 16000,
+      "joint_kl": 665.6652281740279,
+      "structural_kl": 11.9702429359984,
+      "weight_kl": 653.6949852380295,
+      "risk": 0.00021879049300721487,
+      "train": {
+        "conditional_nll": 0.14213075457392063,
+        "upper95": 0.14563172379856176,
+        "marginal_nll": 0.12967217342846363,
+        "accuracy": 0.947265625
+      },
+      "val": {
+        "conditional_nll": 0.17986165492369133,
+        "upper95": 0.1846738497974257,
+        "marginal_nll": 0.1631714054224054,
+        "accuracy": 0.916015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 16400,
+      "joint_kl": 656.4954623216906,
+      "structural_kl": 11.79488971907685,
+      "weight_kl": 644.7005726026139,
+      "risk": 6.352928144537362e-05,
+      "train": {
+        "conditional_nll": 0.1374809549816052,
+        "upper95": 0.1404372678644874,
+        "marginal_nll": 0.1257538162454871,
+        "accuracy": 0.93896484375
+      },
+      "val": {
+        "conditional_nll": 0.1832840183123914,
+        "upper95": 0.18814861146118983,
+        "marginal_nll": 0.16351970467195293,
+        "accuracy": 0.9033203125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 16800,
+      "joint_kl": 639.689918684917,
+      "structural_kl": 11.639102071557327,
+      "weight_kl": 628.0508166133596,
+      "risk": 1.2449389630297958e-07,
+      "train": {
+        "conditional_nll": 0.14769704819434548,
+        "upper95": 0.15154997320489513,
+        "marginal_nll": 0.13253042896127298,
+        "accuracy": 0.9462890625
+      },
+      "val": {
+        "conditional_nll": 0.1898244056246216,
+        "upper95": 0.19553440983978554,
+        "marginal_nll": 0.1685112000774255,
+        "accuracy": 0.91015625
+      },
+      "feasible": false,
+      "draws": 128
+    },
+    {
+      "step": 17200,
+      "joint_kl": 642.5663464756365,
+      "structural_kl": 12.176977314111053,
+      "weight_kl": 630.3893691615255,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.14583567091281707,
+        "upper95": 0.14855048411424987,
+        "marginal_nll": 0.13437905362436112,
+        "accuracy": 0.908203125
+      },
+      "val": {
+        "conditional_nll": 0.1749169376496984,
+        "upper95": 0.178664021436153,
+        "marginal_nll": 0.15978566948681522,
+        "accuracy": 0.8974609375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 17600,
+      "joint_kl": 643.0966145168077,
+      "structural_kl": 12.481279841077196,
+      "weight_kl": 630.6153346757304,
+      "risk": 0.0007775877658546815,
+      "train": {
+        "conditional_nll": 0.13971693833538762,
+        "upper95": 0.14332580173676082,
+        "marginal_nll": 0.12827187866690684,
+        "accuracy": 0.93212890625
+      },
+      "val": {
+        "conditional_nll": 0.18150275427314935,
+        "upper95": 0.1858849518115978,
+        "marginal_nll": 0.164363529974068,
+        "accuracy": 0.8896484375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 18000,
+      "joint_kl": 635.1807611586225,
+      "structural_kl": 12.206651831764836,
+      "weight_kl": 622.9741093268577,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.14548186877594643,
+        "upper95": 0.1487409178653691,
+        "marginal_nll": 0.13327080723611512,
+        "accuracy": 0.94677734375
+      },
+      "val": {
+        "conditional_nll": 0.18288159535135204,
+        "upper95": 0.1895730485455205,
+        "marginal_nll": 0.16292826035895597,
+        "accuracy": 0.91796875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 18400,
+      "joint_kl": 628.9048431370545,
+      "structural_kl": 11.720493130611652,
+      "weight_kl": 617.1843500064429,
+      "risk": 0.00017943096197192698,
+      "train": {
+        "conditional_nll": 0.1403097158535519,
+        "upper95": 0.14303202116806227,
+        "marginal_nll": 0.13023413578625417,
+        "accuracy": 0.9208984375
+      },
+      "val": {
+        "conditional_nll": 0.18408252901754407,
+        "upper95": 0.19006226986255317,
+        "marginal_nll": 0.1660628296879329,
+        "accuracy": 0.890625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 18800,
+      "joint_kl": 620.8387476693151,
+      "structural_kl": 11.692921474244393,
+      "weight_kl": 609.1458261950708,
+      "risk": 0.0002212728488126814,
+      "train": {
+        "conditional_nll": 0.13803660851926886,
+        "upper95": 0.14177672171432618,
+        "marginal_nll": 0.12588763275368536,
+        "accuracy": 0.9462890625
+      },
+      "val": {
+        "conditional_nll": 0.18314393326422923,
+        "upper95": 0.18941281298373014,
+        "marginal_nll": 0.1653633822093472,
+        "accuracy": 0.9130859375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 19200,
+      "joint_kl": 612.113102352916,
+      "structural_kl": 11.72577788617699,
+      "weight_kl": 600.387324466739,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.13719568808591132,
+        "upper95": 0.1404700143350142,
+        "marginal_nll": 0.12577177531450523,
+        "accuracy": 0.9423828125
+      },
+      "val": {
+        "conditional_nll": 0.17785411428795306,
+        "upper95": 0.18474364468027615,
+        "marginal_nll": 0.15982464168190744,
+        "accuracy": 0.91015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 19600,
+      "joint_kl": 612.4545303731988,
+      "structural_kl": 11.94085368224499,
+      "weight_kl": 600.5136766909538,
+      "risk": 0.001626387845167221,
+      "train": {
+        "conditional_nll": 0.13868934753527173,
+        "upper95": 0.14142667240113405,
+        "marginal_nll": 0.12728618015003193,
+        "accuracy": 0.93701171875
+      },
+      "val": {
+        "conditional_nll": 0.1825703333516886,
+        "upper95": 0.18856925467847957,
+        "marginal_nll": 0.1619235909086927,
+        "accuracy": 0.9013671875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 20000,
+      "joint_kl": 617.0855711523678,
+      "structural_kl": 12.14746985163458,
+      "weight_kl": 604.9381013007333,
+      "risk": 0.0016593800391674352,
+      "train": {
+        "conditional_nll": 0.138850046041907,
+        "upper95": 0.14242895958723564,
+        "marginal_nll": 0.12627630102700238,
+        "accuracy": 0.94677734375
+      },
+      "val": {
+        "conditional_nll": 0.18759369295151795,
+        "upper95": 0.19387171853544588,
+        "marginal_nll": 0.16553359766981135,
+        "accuracy": 0.9150390625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 20400,
+      "joint_kl": 610.2997092143291,
+      "structural_kl": 11.918705194584136,
+      "weight_kl": 598.381004019745,
+      "risk": 0.0004392080728472525,
+      "train": {
+        "conditional_nll": 0.13865024114169522,
+        "upper95": 0.14239802128221588,
+        "marginal_nll": 0.12730025312970983,
+        "accuracy": 0.9423828125
+      },
+      "val": {
+        "conditional_nll": 0.17582516994277766,
+        "upper95": 0.17951400794313616,
+        "marginal_nll": 0.15879609601986938,
+        "accuracy": 0.91015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 20800,
+      "joint_kl": 594.5478409183811,
+      "structural_kl": 12.04047448958022,
+      "weight_kl": 582.5073664288009,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.1460997196021803,
+        "upper95": 0.15110133221343627,
+        "marginal_nll": 0.13105522535326453,
+        "accuracy": 0.93896484375
+      },
+      "val": {
+        "conditional_nll": 0.18366286262931983,
+        "upper95": 0.1886594898776596,
+        "marginal_nll": 0.16179010655812043,
+        "accuracy": 0.9072265625
+      },
+      "feasible": false,
+      "draws": 128
+    },
+    {
+      "step": 21200,
+      "joint_kl": 592.8249575844793,
+      "structural_kl": 12.050884334133084,
+      "weight_kl": 580.7740732503463,
+      "risk": 0.0016303152668392107,
+      "train": {
+        "conditional_nll": 0.13949777451619,
+        "upper95": 0.14320932386236743,
+        "marginal_nll": 0.12731222096287878,
+        "accuracy": 0.94921875
+      },
+      "val": {
+        "conditional_nll": 0.18440075621493596,
+        "upper95": 0.19012965383925745,
+        "marginal_nll": 0.1666209986878014,
+        "accuracy": 0.9189453125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 21600,
+      "joint_kl": 592.9891941073673,
+      "structural_kl": 12.427046040490454,
+      "weight_kl": 580.5621480668768,
+      "risk": 0.0003466037838171232,
+      "train": {
+        "conditional_nll": 0.133161045337376,
+        "upper95": 0.1366389519759796,
+        "marginal_nll": 0.12327084025613344,
+        "accuracy": 0.94775390625
+      },
+      "val": {
+        "conditional_nll": 0.1731190914221643,
+        "upper95": 0.17672895756508464,
+        "marginal_nll": 0.1581817927894513,
+        "accuracy": 0.9169921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 22000,
+      "joint_kl": 587.2906592805331,
+      "structural_kl": 12.304738391399795,
+      "weight_kl": 574.9859208891334,
+      "risk": 0.004183729271674874,
+      "train": {
+        "conditional_nll": 0.1342959427106814,
+        "upper95": 0.1377099385592323,
+        "marginal_nll": 0.12327083116953984,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.18192784542537416,
+        "upper95": 0.18626051884946027,
+        "marginal_nll": 0.16536985000327373,
+        "accuracy": 0.9150390625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 22400,
+      "joint_kl": 580.743613131448,
+      "structural_kl": 12.19511805458164,
+      "weight_kl": 568.5484950768664,
+      "risk": 0.0014152694671021315,
+      "train": {
+        "conditional_nll": 0.1313943518681308,
+        "upper95": 0.13451649264987156,
+        "marginal_nll": 0.1212304213256788,
+        "accuracy": 0.94921875
+      },
+      "val": {
+        "conditional_nll": 0.17260396436334266,
+        "upper95": 0.17717177601147063,
+        "marginal_nll": 0.15548364941725823,
+        "accuracy": 0.916015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 22800,
+      "joint_kl": 585.9614837358139,
+      "structural_kl": 12.168705516154656,
+      "weight_kl": 573.7927782196592,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.13655283014477052,
+        "upper95": 0.14094163993318048,
+        "marginal_nll": 0.12416703201754734,
+        "accuracy": 0.9462890625
+      },
+      "val": {
+        "conditional_nll": 0.17584462887041735,
+        "upper95": 0.17990426320129949,
+        "marginal_nll": 0.15723297397695835,
+        "accuracy": 0.9169921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 23200,
+      "joint_kl": 584.0398889634621,
+      "structural_kl": 12.299483479135219,
+      "weight_kl": 571.7404054843269,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.13493718473747496,
+        "upper95": 0.13770537025873555,
+        "marginal_nll": 0.12436648410087779,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.18166198611920287,
+        "upper95": 0.18887311113334382,
+        "marginal_nll": 0.16113160028259838,
+        "accuracy": 0.9169921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 23600,
+      "joint_kl": 588.1229391629728,
+      "structural_kl": 12.688338297337975,
+      "weight_kl": 575.4346008656348,
+      "risk": 0.0015404285272422324,
+      "train": {
+        "conditional_nll": 0.13433725285949494,
+        "upper95": 0.13741049503628336,
+        "marginal_nll": 0.12485412197338416,
+        "accuracy": 0.94921875
+      },
+      "val": {
+        "conditional_nll": 0.17110335010540856,
+        "upper95": 0.17553542708836006,
+        "marginal_nll": 0.1566144168532937,
+        "accuracy": 0.91796875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 24000,
+      "joint_kl": 586.8698531871285,
+      "structural_kl": 12.837319034365345,
+      "weight_kl": 574.0325341527631,
+      "risk": 8.112193342391105e-05,
+      "train": {
+        "conditional_nll": 0.1337892617484618,
+        "upper95": 0.13696984033754503,
+        "marginal_nll": 0.1239010820121757,
+        "accuracy": 0.94873046875
+      },
+      "val": {
+        "conditional_nll": 0.17229962553739103,
+        "upper95": 0.17709010925393215,
+        "marginal_nll": 0.15638913617727845,
+        "accuracy": 0.919921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 24400,
+      "joint_kl": 576.0022540077887,
+      "structural_kl": 12.683031005529035,
+      "weight_kl": 563.3192230022596,
+      "risk": 0.0009546131742368402,
+      "train": {
+        "conditional_nll": 0.13082922669104152,
+        "upper95": 0.13386352932555093,
+        "marginal_nll": 0.12035180163315264,
+        "accuracy": 0.94970703125
+      },
+      "val": {
+        "conditional_nll": 0.1795126930841584,
+        "upper95": 0.18380864405734013,
+        "marginal_nll": 0.1611869654482878,
+        "accuracy": 0.9169921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 24800,
+      "joint_kl": 580.158019151231,
+      "structural_kl": 12.266126484701116,
+      "weight_kl": 567.8918926665299,
+      "risk": 0.00024341927989435241,
+      "train": {
+        "conditional_nll": 0.1369894817694919,
+        "upper95": 0.14014227495224021,
+        "marginal_nll": 0.12565319165745398,
+        "accuracy": 0.9365234375
+      },
+      "val": {
+        "conditional_nll": 0.1718365675619054,
+        "upper95": 0.1747847972225117,
+        "marginal_nll": 0.15478645191274593,
+        "accuracy": 0.91015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 25200,
+      "joint_kl": 580.1912898288433,
+      "structural_kl": 12.535391870981364,
+      "weight_kl": 567.655897957862,
+      "risk": 0.00017157492201069768,
+      "train": {
+        "conditional_nll": 0.127634696324211,
+        "upper95": 0.1312067604356083,
+        "marginal_nll": 0.11716383647319567,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.16935335472001867,
+        "upper95": 0.1727172271169034,
+        "marginal_nll": 0.15352349654749337,
+        "accuracy": 0.9189453125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 25600,
+      "joint_kl": 582.7600629294027,
+      "structural_kl": 12.679285078717772,
+      "weight_kl": 570.080777850685,
+      "risk": 0.0024459934863590993,
+      "train": {
+        "conditional_nll": 0.12969238912589048,
+        "upper95": 0.1323805405639598,
+        "marginal_nll": 0.11883555812070005,
+        "accuracy": 0.9443359375
+      },
+      "val": {
+        "conditional_nll": 0.17370164905575103,
+        "upper95": 0.17839028268978102,
+        "marginal_nll": 0.15521383994028923,
+        "accuracy": 0.9140625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 26000,
+      "joint_kl": 579.8470749534481,
+      "structural_kl": 12.91995674433187,
+      "weight_kl": 566.9271182091162,
+      "risk": 0.0007680593895845744,
+      "train": {
+        "conditional_nll": 0.14097271589840582,
+        "upper95": 0.14541149973406853,
+        "marginal_nll": 0.12404723156550052,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.1796133657437441,
+        "upper95": 0.18451821003696517,
+        "marginal_nll": 0.1578712973128135,
+        "accuracy": 0.9169921875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 26400,
+      "joint_kl": 581.458755547643,
+      "structural_kl": 12.838162504742817,
+      "weight_kl": 568.6205930429002,
+      "risk": 0.0010610653641579537,
+      "train": {
+        "conditional_nll": 0.1294044079691365,
+        "upper95": 0.1322574878438599,
+        "marginal_nll": 0.11846568007895578,
+        "accuracy": 0.9501953125
+      },
+      "val": {
+        "conditional_nll": 0.16999161332854534,
+        "upper95": 0.17442223277498978,
+        "marginal_nll": 0.15066708443980428,
+        "accuracy": 0.9189453125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 26800,
+      "joint_kl": 578.2968199685171,
+      "structural_kl": 13.024307091995023,
+      "weight_kl": 565.2725128765221,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.13176472896733438,
+        "upper95": 0.13597914967721222,
+        "marginal_nll": 0.11845834472482851,
+        "accuracy": 0.94775390625
+      },
+      "val": {
+        "conditional_nll": 0.17460190464827963,
+        "upper95": 0.17896106701673842,
+        "marginal_nll": 0.15486233395063007,
+        "accuracy": 0.9208984375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 27200,
+      "joint_kl": 580.4565883787724,
+      "structural_kl": 12.975744278029953,
+      "weight_kl": 567.4808441007424,
+      "risk": 0.0002591184730217355,
+      "train": {
+        "conditional_nll": 0.13167058555410355,
+        "upper95": 0.13422070438596775,
+        "marginal_nll": 0.12089196379042194,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.1803633873426781,
+        "upper95": 0.18472266590446204,
+        "marginal_nll": 0.1630371186873228,
+        "accuracy": 0.91796875
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 27600,
+      "joint_kl": 575.2004572655369,
+      "structural_kl": 12.742578243225724,
+      "weight_kl": 562.4578790223112,
+      "risk": 8.977873596072161e-05,
+      "train": {
+        "conditional_nll": 0.12584476823005614,
+        "upper95": 0.12960212692409712,
+        "marginal_nll": 0.11475982229506475,
+        "accuracy": 0.94775390625
+      },
+      "val": {
+        "conditional_nll": 0.16974194852271957,
+        "upper95": 0.1731123205163516,
+        "marginal_nll": 0.1526030743396504,
+        "accuracy": 0.9140625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 28000,
+      "joint_kl": 574.622561395283,
+      "structural_kl": 12.273124595019949,
+      "weight_kl": 562.3494368002631,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.12542459701322725,
+        "upper95": 0.12801062168897787,
+        "marginal_nll": 0.1152794105198954,
+        "accuracy": 0.9482421875
+      },
+      "val": {
+        "conditional_nll": 0.16516949855847515,
+        "upper95": 0.1693391644122143,
+        "marginal_nll": 0.1480863825693716,
+        "accuracy": 0.916015625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 28400,
+      "joint_kl": 575.7953361436953,
+      "structural_kl": 12.132668998359119,
+      "weight_kl": 563.6626671453362,
+      "risk": 4.3525623449891526e-07,
+      "train": {
+        "conditional_nll": 0.1383182283210275,
+        "upper95": 0.14941096653544797,
+        "marginal_nll": 0.11635025916888886,
+        "accuracy": 0.9453125
+      },
+      "val": {
+        "conditional_nll": 0.1921999316699874,
+        "upper95": 0.21128306303255295,
+        "marginal_nll": 0.15112560679511206,
+        "accuracy": 0.9150390625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 28800,
+      "joint_kl": 577.6460667814991,
+      "structural_kl": 11.99312466471071,
+      "weight_kl": 565.6529421167885,
+      "risk": 7.038337809239792e-07,
+      "train": {
+        "conditional_nll": 0.12341576154713935,
+        "upper95": 0.12651673547297293,
+        "marginal_nll": 0.11098007576051756,
+        "accuracy": 0.95263671875
+      },
+      "val": {
+        "conditional_nll": 0.16786093888713557,
+        "upper95": 0.17348687114112663,
+        "marginal_nll": 0.145447068319657,
+        "accuracy": 0.9208984375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 29200,
+      "joint_kl": 569.4679641234968,
+      "structural_kl": 12.337321840778248,
+      "weight_kl": 557.1306422827186,
+      "risk": 0.0022070368206192903,
+      "train": {
+        "conditional_nll": 0.10834107300754481,
+        "upper95": 0.110521021342896,
+        "marginal_nll": 0.09946950752705716,
+        "accuracy": 0.94921875
+      },
+      "val": {
+        "conditional_nll": 0.14958686501818663,
+        "upper95": 0.15317462809000215,
+        "marginal_nll": 0.13521685181185578,
+        "accuracy": 0.9189453125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 29600,
+      "joint_kl": 582.7088111413216,
+      "structural_kl": 12.86924550518458,
+      "weight_kl": 569.8395656361371,
+      "risk": 0.0,
+      "train": {
+        "conditional_nll": 0.11454587621746204,
+        "upper95": 0.11807737063086353,
+        "marginal_nll": 0.10222561775236988,
+        "accuracy": 0.97265625
+      },
+      "val": {
+        "conditional_nll": 0.15120231243263782,
+        "upper95": 0.15679429934308042,
+        "marginal_nll": 0.1310724854550769,
+        "accuracy": 0.9609375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 30000,
+      "joint_kl": 575.8137206250793,
+      "structural_kl": 12.814231156743936,
+      "weight_kl": 562.9994894683355,
+      "risk": 0.00324412395975604,
+      "train": {
+        "conditional_nll": 0.10537620148703898,
+        "upper95": 0.10854824706876716,
+        "marginal_nll": 0.0928272112103071,
+        "accuracy": 0.95458984375
+      },
+      "val": {
+        "conditional_nll": 0.150421006479124,
+        "upper95": 0.1555960506979226,
+        "marginal_nll": 0.12859716711860028,
+        "accuracy": 0.9384765625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 30400,
+      "joint_kl": 578.6002785444944,
+      "structural_kl": 12.74691923216022,
+      "weight_kl": 565.8533593123341,
+      "risk": 0.004080235123493758,
+      "train": {
+        "conditional_nll": 0.09608203785768987,
+        "upper95": 0.09978424690086556,
+        "marginal_nll": 0.083745892861813,
+        "accuracy": 0.9716796875
+      },
+      "val": {
+        "conditional_nll": 0.11962526710445875,
+        "upper95": 0.1231534610086819,
+        "marginal_nll": 0.10508261120812425,
+        "accuracy": 0.9677734375
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 30800,
+      "joint_kl": 571.5965775192617,
+      "structural_kl": 12.801317641174581,
+      "weight_kl": 558.7952598780871,
+      "risk": 0.0029188536640747387,
+      "train": {
+        "conditional_nll": 0.0969335704025299,
+        "upper95": 0.1000236939871888,
+        "marginal_nll": 0.08403234079762165,
+        "accuracy": 0.97412109375
+      },
+      "val": {
+        "conditional_nll": 0.11952243001238992,
+        "upper95": 0.12395035095413491,
+        "marginal_nll": 0.10038238233744812,
+        "accuracy": 0.9736328125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 31200,
+      "joint_kl": 568.3505666527742,
+      "structural_kl": 12.757264461309635,
+      "weight_kl": 555.5933021914645,
+      "risk": 0.0031174735896633,
+      "train": {
+        "conditional_nll": 0.09005069018451776,
+        "upper95": 0.09363929815375856,
+        "marginal_nll": 0.07932746723664456,
+        "accuracy": 0.97265625
+      },
+      "val": {
+        "conditional_nll": 0.11306772750370561,
+        "upper95": 0.1156963641636354,
+        "marginal_nll": 0.09930947687685343,
+        "accuracy": 0.970703125
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 31600,
+      "joint_kl": 564.3329604083823,
+      "structural_kl": 12.78778046477862,
+      "weight_kl": 551.5451799436037,
+      "risk": 0.003878033780142065,
+      "train": {
+        "conditional_nll": 0.09093152840699298,
+        "upper95": 0.09383218549253025,
+        "marginal_nll": 0.08012212439718494,
+        "accuracy": 0.9736328125
+      },
+      "val": {
+        "conditional_nll": 0.11452218818487984,
+        "upper95": 0.11818294545659778,
+        "marginal_nll": 0.09966869080212862,
+        "accuracy": 0.97265625
+      },
+      "feasible": true,
+      "draws": 128
+    },
+    {
+      "step": 32000,
+      "joint_kl": 561.3729812328053,
+      "structural_kl": 12.814740517239784,
+      "weight_kl": 548.5582407155655,
+      "risk": 3.1151414559005275e-08,
+      "train": {
+        "conditional_nll": 0.09096570385210445,
+        "upper95": 0.09478096794364813,
+        "marginal_nll": 0.07858652800270997,
+        "accuracy": 0.97265625
+      },
+      "val": {
+        "conditional_nll": 0.11311511482872892,
+        "upper95": 0.11613948915652156,
+        "marginal_nll": 0.09902924581794302,
+        "accuracy": 0.9677734375
+      },
+      "feasible": true,
+      "draws": 128
+    }
+  ],
+  "selected_step": 32000,
+  "terminal": {
+    "joint_kl": 561.3729812328053,
+    "structural_kl": 12.814740517239784,
+    "weight_kl": 548.5582407155655,
+    "risk": 3.1151414559005275e-08,
+    "train": {
+      "conditional_nll": 0.09130260658237632,
+      "upper95": 0.09214908419304844,
+      "marginal_nll": 0.07950313494191377,
+      "accuracy": 0.97265625
+    },
+    "val": {
+      "conditional_nll": 0.11398418651034789,
+      "upper95": 0.11495552988695906,
+      "marginal_nll": 0.09921815330732603,
+      "accuracy": 0.9677734375
+    },
+    "feasible": true,
+    "draws": 2048
+  },
+  "selected": {
+    "joint_kl": 561.3729812328053,
+    "structural_kl": 12.814740517239784,
+    "weight_kl": 548.5582407155655,
+    "risk": 3.1151414559005275e-08,
+    "train": {
+      "conditional_nll": 0.09130260658237632,
+      "upper95": 0.09214908419304844,
+      "marginal_nll": 0.07950313494191377,
+      "accuracy": 0.97265625
+    },
+    "val": {
+      "conditional_nll": 0.11398418651034789,
+      "upper95": 0.11495552988695906,
+      "marginal_nll": 0.09921815330732603,
+      "accuracy": 0.9677734375
+    },
+    "feasible": true,
+    "draws": 2048
+  },
+  "details": {
+    "train": {
+      "nll": 0.07978376588840252,
+      "accuracy": 0.97314453125,
+      "conditional_nll": 0.09266627968648632,
+      "brier": 0.020932623194019433,
+      "ece10": 0.02588982553748983,
+      "balanced_accuracy": 0.97314453125
+    },
+    "step_checks": 32079,
+    "step_violations": 0,
+    "max_risk": 0.007818365466476629,
+    "proposals": 79,
+    "accepted": 9,
+    "mc_counters": {
+      "forward_draws": 256000,
+      "pathwise_draws": 256000,
+      "score_draws": 256000,
+      "aux_draws": 40312,
+      "main_backward_proxy": 4534820864,
+      "aux_backward_proxy": 812226688
+    }
+  },
+  "test_scored": false
+}

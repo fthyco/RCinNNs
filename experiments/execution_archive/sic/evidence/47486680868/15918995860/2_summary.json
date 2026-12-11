@@ -1,0 +1,72 @@
+{
+  "policy": "local_moments",
+  "seed": 456,
+  "steps": 8000,
+  "train": {
+    "nll": 0.1250324987672995,
+    "accuracy": 0.9340277777777778,
+    "conditional_nll": 0.12580060095000276,
+    "brier": 0.04251655624832584,
+    "ece10": 0.00900389885515633,
+    "balanced_accuracy": 0.9340277777777778
+  },
+  "validation": {
+    "nll": 0.12997915635203594,
+    "accuracy": 0.93125,
+    "conditional_nll": 0.13060919130495957,
+    "brier": 0.043794156691639025,
+    "ece10": 0.011460798379321386,
+    "balanced_accuracy": 0.93125
+  },
+  "test": {
+    "nll": 0.13761268149803968,
+    "accuracy": 0.9275,
+    "conditional_nll": 0.1383336056819513,
+    "brier": 0.046769853003156184,
+    "ece10": 0.010101359223570763,
+    "balanced_accuracy": 0.9275
+  },
+  "widths": [
+    15,
+    19,
+    30
+  ],
+  "expected_connections": 808.5151796484618,
+  "physical_connections": 915,
+  "joint_kl": 1735.4544222440195,
+  "constraint_met": true,
+  "risk_violations": 0,
+  "max_risk": 0.006780746549057248,
+  "accepted": 3,
+  "proposals": 19,
+  "proposal_work": 1415547264,
+  "training_work": 2079651584,
+  "wall_seconds": 51.70580239000002,
+  "audit_seconds": 4.7747552860000155,
+  "screening_seconds": 1.3158140010000352,
+  "build": [
+    {
+      "seed": 456,
+      "stage": 128,
+      "points": 48,
+      "bytes": 1536,
+      "seconds": 0.3988749390000095,
+      "match_calibration_seconds": 0.0
+    },
+    {
+      "seed": 456,
+      "stage": 512,
+      "points": 287,
+      "bytes": 9184,
+      "seconds": 0.39251438400000893,
+      "match_calibration_seconds": 0.0
+    }
+  ],
+  "screen_points": 48,
+  "screen_bytes": 1536,
+  "confirmation_points": 287,
+  "confirmation_bytes": 9184,
+  "full_reference_ranks": 6,
+  "full_reference_matches": 5,
+  "full_reference_mean_regret": 0.00031633671736324326
+}

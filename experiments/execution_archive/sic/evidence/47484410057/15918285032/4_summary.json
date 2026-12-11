@@ -1,0 +1,10 @@
+{
+  "events": 15,
+  "ranks": 30,
+  "ranking_matches": 18,
+  "mean_regret": 0.0002280209490679197,
+  "max_regret": 0.0018532945919814692,
+  "confirmation_winner_changes": 4,
+  "applicable_events": 12,
+  "confirmation_accept_changes": 4
+}

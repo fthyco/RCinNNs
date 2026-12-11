@@ -1,0 +1,38 @@
+{
+  "workers": 2,
+  "registered": 2,
+  "rows": [
+    {
+      "seed": 42,
+      "mode": "adaptive-frontier",
+      "status": "completed",
+      "nll": 0.6886984242481387,
+      "accuracy": 0.5325,
+      "joint_objective": 4969.394599958055,
+      "joint_kl": 45.04670831317274,
+      "physical_connections": 27,
+      "expected_connections": 15.10636539351163,
+      "accepted": 0,
+      "search_count": 3,
+      "total_forward_proxy": 92234880,
+      "training_backward_proxy": 51391616,
+      "risk_checks": 1684
+    },
+    {
+      "seed": 42,
+      "mode": "adaptive-search",
+      "status": "completed",
+      "nll": 0.6886984242481387,
+      "accuracy": 0.5325,
+      "joint_objective": 4969.394599958055,
+      "joint_kl": 45.04670831317274,
+      "physical_connections": 27,
+      "expected_connections": 15.10636539351163,
+      "accepted": 0,
+      "search_count": 2,
+      "total_forward_proxy": 87771264,
+      "training_backward_proxy": 51391616,
+      "risk_checks": 1683
+    }
+  ]
+}

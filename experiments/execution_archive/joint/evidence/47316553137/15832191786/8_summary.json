@@ -1,0 +1,16 @@
+{
+  "workers": 1,
+  "registered": 1,
+  "rows": [
+    {
+      "seed": 42,
+      "status": "completed",
+      "nll": 0.6938806818596259,
+      "accuracy": 0.5,
+      "joint_objective": 5051.719616874071,
+      "kl": 47.090951393742536,
+      "connections": 27,
+      "total_updates": 80
+    }
+  ]
+}

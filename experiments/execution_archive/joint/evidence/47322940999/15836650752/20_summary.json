@@ -1,0 +1,52 @@
+{
+  "phase": "neural",
+  "workers": 3,
+  "registered": 3,
+  "rows": [
+    {
+      "seed": 42,
+      "start_width": 8,
+      "status": "completed",
+      "objective": 5251.410490090853,
+      "objective_mean": 5249.871887595084,
+      "objective_mc_se": 1.3073259577399092,
+      "nll": 0.6911122569673447,
+      "accuracy": 0.53875,
+      "kl": 282.102256724615,
+      "physical": 200,
+      "expected": 134.17374147679854,
+      "forward_proxy": 2200064,
+      "backward_proxy": 2200064
+    },
+    {
+      "seed": 42,
+      "start_width": 16,
+      "status": "completed",
+      "objective": 5755.132950817341,
+      "objective_mean": 5753.5122004490895,
+      "objective_mc_se": 1.8787218871567872,
+      "nll": 0.688588509503503,
+      "accuracy": 0.53875,
+      "kl": 796.8580977490253,
+      "physical": 629,
+      "expected": 409.220760347551,
+      "forward_proxy": 8225024,
+      "backward_proxy": 8225024
+    },
+    {
+      "seed": 42,
+      "start_width": 24,
+      "status": "completed",
+      "objective": 6510.094402410647,
+      "objective_mean": 6510.562158392697,
+      "objective_mc_se": 2.6130706579684015,
+      "nll": 0.6879232960070161,
+      "accuracy": 0.5325,
+      "kl": 1542.7897780999654,
+      "physical": 1275,
+      "expected": 815.8683829836588,
+      "forward_proxy": 18432000,
+      "backward_proxy": 18432000
+    }
+  ]
+}

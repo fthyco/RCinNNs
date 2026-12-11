@@ -1,0 +1,72 @@
+{
+  "uniform": {
+    "events": 15,
+    "ranks": 30,
+    "matches": 18,
+    "mean_regret": 0.0002280209490679234,
+    "max_regret": 0.0018532945919814692,
+    "applicable": 12,
+    "accept_changes": 4,
+    "winner_changes": 4,
+    "screen_points": 128,
+    "screen_bytes": 3072,
+    "confirm_points": 512,
+    "confirm_bytes": 12288
+  },
+  "stratified": {
+    "events": 15,
+    "ranks": 30,
+    "matches": 22,
+    "mean_regret": 3.9816774265048295e-05,
+    "max_regret": 0.00037188041993918564,
+    "applicable": 12,
+    "accept_changes": 0,
+    "winner_changes": 1,
+    "screen_points": 96.0,
+    "screen_bytes": 3072.0,
+    "confirm_points": 384.0,
+    "confirm_bytes": 12288.0
+  },
+  "local_moments": {
+    "events": 15,
+    "ranks": 30,
+    "matches": 22,
+    "mean_regret": 6.921806817095829e-05,
+    "max_regret": 0.0007611770718282673,
+    "applicable": 12,
+    "accept_changes": 1,
+    "winner_changes": 0,
+    "screen_points": 48.0,
+    "screen_bytes": 1536.0,
+    "confirm_points": 287.0,
+    "confirm_bytes": 9184.0
+  },
+  "giga_moments": {
+    "events": 15,
+    "ranks": 30,
+    "matches": 10,
+    "mean_regret": 0.0029009185475513195,
+    "max_regret": 0.02117363602885658,
+    "applicable": 12,
+    "accept_changes": 5,
+    "winner_changes": 1,
+    "screen_points": 79.66666666666667,
+    "screen_bytes": 2549.3333333333335,
+    "confirm_points": 176.0,
+    "confirm_bytes": 5632.0
+  },
+  "packed_polynomial": {
+    "events": 15,
+    "ranks": 30,
+    "matches": 17,
+    "mean_regret": 0.03313103043348003,
+    "max_regret": 0.23731746238531376,
+    "applicable": 12,
+    "accept_changes": 0,
+    "winner_changes": 2,
+    "screen_points": 128.0,
+    "screen_bytes": 496.0,
+    "confirm_points": 512.0,
+    "confirm_bytes": 1968.0
+  }
+}

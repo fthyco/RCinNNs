@@ -1,0 +1,112 @@
+{
+  "block": 1,
+  "arm": "pi_adam",
+  "steps": 800,
+  "switch": 400,
+  "hashes": {
+    "train_sha256": "28e8ddb256ae7761855f276da8a305b42abc7333395f41101ea3ec8ef7ace888",
+    "validation_sha256": "4f9e4944100d047fbfbea4aa685e2c3ca716e79207242b7ee43eaf7305610d30",
+    "evaluation_sha256": "c2b568472aa6afe1ea716f6b4c25d4baf6ab43b298f6ae55c59099ab41523b17"
+  },
+  "initial": {
+    "joint_kl": 50.154342961795976,
+    "structural_kl": 6.934213427065107,
+    "weight_kl": 43.22012953473087,
+    "risk": 8.453508126837761e-08,
+    "train": {
+      "conditional_nll": 0.6863006509664021,
+      "upper95": 0.6866967488776898,
+      "marginal_nll": 0.6846622924868828,
+      "accuracy": 0.556640625
+    },
+    "val": {
+      "conditional_nll": 0.6911710105083895,
+      "upper95": 0.6916583634782686,
+      "marginal_nll": 0.6895545050808056,
+      "accuracy": 0.54296875
+    },
+    "feasible": false,
+    "draws": 128
+  },
+  "trace": [
+    {
+      "step": 400,
+      "joint_kl": 50.154342961795976,
+      "structural_kl": 6.934213427065107,
+      "weight_kl": 43.22012953473087,
+      "risk": 8.453508126837761e-08,
+      "train": {
+        "conditional_nll": 0.6863006509664021,
+        "upper95": 0.6866967488776898,
+        "marginal_nll": 0.6846622924868828,
+        "accuracy": 0.556640625
+      },
+      "val": {
+        "conditional_nll": 0.6911710105083895,
+        "upper95": 0.6916583634782686,
+        "marginal_nll": 0.6895545050808056,
+        "accuracy": 0.54296875
+      },
+      "feasible": false,
+      "draws": 128
+    },
+    {
+      "step": 800,
+      "ema": 0.686927348038239,
+      "lambda_effective": 25.068906946917707,
+      "widths": [
+        7,
+        8,
+        8
+      ],
+      "joint_kl": 58.12378070799316,
+      "structural_kl": 5.646913310708917,
+      "weight_kl": 52.476867397284245,
+      "risk": 4.242697574674548e-05,
+      "train": {
+        "conditional_nll": 0.6818388893236244,
+        "upper95": 0.6821026495155829,
+        "marginal_nll": 0.6808559131799187,
+        "accuracy": 0.55419921875
+      },
+      "val": {
+        "conditional_nll": 0.6872336753609567,
+        "upper95": 0.6874533566602441,
+        "marginal_nll": 0.6861434554880308,
+        "accuracy": 0.5380859375
+      },
+      "feasible": false,
+      "draws": 128
+    }
+  ],
+  "selected_step": null,
+  "terminal": {
+    "joint_kl": 58.12378070799316,
+    "structural_kl": 5.646913310708917,
+    "weight_kl": 52.476867397284245,
+    "risk": 4.242697574674548e-05,
+    "train": {
+      "conditional_nll": 0.6820728449820731,
+      "upper95": 0.6821502964956314,
+      "marginal_nll": 0.681020589515554,
+      "accuracy": 0.56201171875
+    },
+    "val": {
+      "conditional_nll": 0.6873520994462299,
+      "upper95": 0.6874170023957942,
+      "marginal_nll": 0.6862523670998448,
+      "accuracy": 0.537109375
+    },
+    "feasible": false,
+    "draws": 2048
+  },
+  "selected": null,
+  "max_risk": 4.242697574674548e-05,
+  "forward_mac": 49684096,
+  "backward_mac_proxy": 21811200,
+  "natural_steps": 0,
+  "allocation_events": [],
+  "cap_repairs": 0,
+  "seconds": 6.423079036001582,
+  "test_scored": false
+}

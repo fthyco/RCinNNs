@@ -1,0 +1,103 @@
+{
+  "block": 1,
+  "arm": "native",
+  "steps": 800,
+  "switch": 400,
+  "hashes": {
+    "train_sha256": "28e8ddb256ae7761855f276da8a305b42abc7333395f41101ea3ec8ef7ace888",
+    "validation_sha256": "4f9e4944100d047fbfbea4aa685e2c3ca716e79207242b7ee43eaf7305610d30",
+    "evaluation_sha256": "c2b568472aa6afe1ea716f6b4c25d4baf6ab43b298f6ae55c59099ab41523b17"
+  },
+  "max_risk": 0.00018017569753581153,
+  "transfer_max_kl_error": 0.0,
+  "trace": [
+    {
+      "step": 400,
+      "joint_kl": 50.154342961795976,
+      "structural_kl": 6.934213427065107,
+      "weight_kl": 43.22012953473087,
+      "risk": 8.453508126837761e-08,
+      "train": {
+        "conditional_nll": 0.6863006509664021,
+        "upper95": 0.6866967488776898,
+        "marginal_nll": 0.6846622924868828,
+        "accuracy": 0.556640625
+      },
+      "val": {
+        "conditional_nll": 0.6911710105083895,
+        "upper95": 0.6916583634782686,
+        "marginal_nll": 0.6895545050808056,
+        "accuracy": 0.54296875
+      },
+      "feasible": false,
+      "draws": 128
+    },
+    {
+      "step": 800,
+      "joint_kl": 64.56102343494635,
+      "structural_kl": 6.0306862476668295,
+      "weight_kl": 58.53033718727952,
+      "risk": 1.0080433326953298e-06,
+      "train": {
+        "conditional_nll": 0.6792266862974389,
+        "upper95": 0.67946734387103,
+        "marginal_nll": 0.678121590320408,
+        "accuracy": 0.5546875
+      },
+      "val": {
+        "conditional_nll": 0.6873519169306048,
+        "upper95": 0.6876095703288128,
+        "marginal_nll": 0.6861520259713172,
+        "accuracy": 0.5361328125
+      },
+      "feasible": false,
+      "draws": 128
+    }
+  ],
+  "selected_step": null,
+  "terminal": {
+    "joint_kl": 64.56102343494635,
+    "structural_kl": 6.0306862476668295,
+    "weight_kl": 58.53033718727952,
+    "risk": 1.0080433326953298e-06,
+    "train": {
+      "conditional_nll": 0.6792978823533962,
+      "upper95": 0.6793595469872784,
+      "marginal_nll": 0.6781043568917541,
+      "accuracy": 0.55810546875
+    },
+    "val": {
+      "conditional_nll": 0.6874416595327697,
+      "upper95": 0.6875116367303895,
+      "marginal_nll": 0.6862107491219331,
+      "accuracy": 0.537109375
+    },
+    "feasible": false,
+    "draws": 2048
+  },
+  "selected": null,
+  "details": {
+    "train": {
+      "nll": 0.6782444730960273,
+      "accuracy": 0.55908203125,
+      "conditional_nll": 0.6792355943077197,
+      "brier": 0.24270709302322915,
+      "ece10": 0.013961825578041036,
+      "balanced_accuracy": 0.55908203125
+    },
+    "step_checks": 801,
+    "step_violations": 0,
+    "max_risk": 0.00018017569753581153,
+    "proposals": 1,
+    "accepted": 0,
+    "mc_counters": {
+      "forward_draws": 6400,
+      "pathwise_draws": 6400,
+      "score_draws": 6400,
+      "aux_draws": 3200,
+      "main_backward_proxy": 21533440,
+      "aux_backward_proxy": 10766720
+    }
+  },
+  "test_scored": false
+}

@@ -1,0 +1,56 @@
+{
+  "workers": 4,
+  "registered": 5,
+  "rows": [
+    {
+      "seed": 42,
+      "status": "completed",
+      "nll": 0.3422248452876875,
+      "accuracy": 0.7925,
+      "joint_objective": 2944.924954973042,
+      "kl": 497.3911468365293,
+      "connections": 908,
+      "total_updates": 32000
+    },
+    {
+      "seed": 123,
+      "status": "completed",
+      "nll": 0.3365864583399007,
+      "accuracy": 0.79625,
+      "joint_objective": 2894.408309304872,
+      "kl": 508.26223346989207,
+      "connections": 1673,
+      "total_updates": 32000
+    },
+    {
+      "seed": 456,
+      "status": "completed",
+      "nll": 0.5591809457277889,
+      "accuracy": 0.55875,
+      "joint_objective": 4468.519506005572,
+      "kl": 432.41614514441653,
+      "connections": 1277,
+      "total_updates": 32000
+    },
+    {
+      "seed": 789,
+      "status": "completed",
+      "nll": 0.2782834753691139,
+      "accuracy": 0.83625,
+      "joint_objective": 2447.3829567271596,
+      "kl": 553.699760787364,
+      "connections": 935,
+      "total_updates": 32000
+    },
+    {
+      "seed": 1000,
+      "status": "completed",
+      "nll": 0.25111400585845706,
+      "accuracy": 0.8625,
+      "joint_objective": 2602.741685208742,
+      "kl": 772.734705962774,
+      "connections": 2408,
+      "total_updates": 32000
+    }
+  ]
+}

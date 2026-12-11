@@ -1,0 +1,72 @@
+{
+  "policy": "stratified_matched",
+  "seed": 456,
+  "steps": 8000,
+  "train": {
+    "nll": 0.12630804076369148,
+    "accuracy": 0.9275,
+    "conditional_nll": 0.12701263098241888,
+    "brier": 0.04330287641078004,
+    "ece10": 0.01613929688903911,
+    "balanced_accuracy": 0.9275
+  },
+  "validation": {
+    "nll": 0.13293246675300013,
+    "accuracy": 0.9275,
+    "conditional_nll": 0.13378212974562975,
+    "brier": 0.04511988948777528,
+    "ece10": 0.01476747431455655,
+    "balanced_accuracy": 0.9275
+  },
+  "test": {
+    "nll": 0.1437568879813045,
+    "accuracy": 0.9205,
+    "conditional_nll": 0.14533816045441125,
+    "brier": 0.04926832984961116,
+    "ece10": 0.0201204701732064,
+    "balanced_accuracy": 0.9205
+  },
+  "widths": [
+    12,
+    12,
+    36
+  ],
+  "expected_connections": 596.3929045093392,
+  "physical_connections": 636,
+  "joint_kl": 1536.5432417911102,
+  "constraint_met": true,
+  "risk_violations": 0,
+  "max_risk": 0.006443086431049405,
+  "accepted": 2,
+  "proposals": 19,
+  "proposal_work": 1180774848,
+  "training_work": 1703036288,
+  "wall_seconds": 50.507144311999994,
+  "audit_seconds": 3.585812911000062,
+  "screening_seconds": 1.4840164850000548,
+  "build": [
+    {
+      "seed": 456,
+      "stage": 128,
+      "points": 48,
+      "bytes": 1536,
+      "seconds": 0.18863350599998796,
+      "match_calibration_seconds": 0.4057862720000003
+    },
+    {
+      "seed": 456,
+      "stage": 512,
+      "points": 287,
+      "bytes": 9184,
+      "seconds": 0.1897292380000124,
+      "match_calibration_seconds": 0.3991813429999951
+    }
+  ],
+  "screen_points": 48,
+  "screen_bytes": 1536,
+  "confirmation_points": 287,
+  "confirmation_bytes": 9184,
+  "full_reference_ranks": 6,
+  "full_reference_matches": 5,
+  "full_reference_mean_regret": 3.7148659772038664e-06
+}

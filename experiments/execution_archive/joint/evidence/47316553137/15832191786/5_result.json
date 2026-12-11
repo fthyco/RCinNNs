@@ -1,0 +1,1242 @@
+{
+  "seed": 789,
+  "hashes": {
+    "train_sha256": "aa16e2cc6616a1d5c07c53621e8d1c2ed8b089cfc485fa8c0ae6516dd0c66c06",
+    "validation_sha256": "1f1caf3a322114f3125fd8596efd1f142e070b81c08c46aabbc17e448771ebd7",
+    "evaluation_sha256": "3a3502d4b7dfbf749aa15a8d17906c91618b889e0efdb12a93d44285961d0545"
+  },
+  "initial": {
+    "median_widths": [
+      2,
+      2,
+      2
+    ],
+    "joint_kl": 48.025053897043954,
+    "risk": 1.49298559612987e-05,
+    "widths": [
+      3,
+      3,
+      3
+    ],
+    "expected_widths": [
+      2.0023919329510305,
+      2.0023919329510305,
+      2.0023919329510305
+    ],
+    "tail": [
+      4.976643420750992e-06,
+      4.976643420750992e-06,
+      4.976643420750992e-06
+    ],
+    "kl": [
+      9.304192639295987,
+      1.8388350929940454,
+      36.882026164753924
+    ],
+    "width_entropy": [
+      0.10062013506153876,
+      0.10062013506153876,
+      0.10062013506153876
+    ],
+    "parameter_count": 80,
+    "physical_connections": 27,
+    "expected_connections": 14.02632270514782,
+    "memory": {
+      "parameters": 640,
+      "optimizer": 0,
+      "archive": 0
+    }
+  },
+  "final": {
+    "step": 8000,
+    "train": {
+      "nll": 0.25687230103094066,
+      "accuracy": 0.8598611111111111,
+      "conditional_nll": 0.26301155499163825,
+      "brier": 0.0867965971270459,
+      "ece10": 0.016911992019353228,
+      "balanced_accuracy": 0.8598611111111112
+    },
+    "validation": {
+      "nll": 0.2782834753691139,
+      "accuracy": 0.83625,
+      "conditional_nll": 0.2861668167811067,
+      "brier": 0.09555233387949748,
+      "ece10": 0.02422305469717572,
+      "balanced_accuracy": 0.8362499999999999
+    },
+    "joint_kl": 553.699760787364,
+    "common_objective": 2447.3829567271596,
+    "risk": 0.00577510029422279,
+    "widths": [
+      15,
+      22,
+      25
+    ],
+    "expected_widths": [
+      12.30773215426563,
+      18.649729095990104,
+      20.20088522341578
+    ],
+    "tail": [
+      0.0012104140860297874,
+      0.002354892539975506,
+      0.0022205546922183794
+    ],
+    "kl": [
+      8.127862967273941,
+      2.881240250746736,
+      542.6906575693433
+    ],
+    "width_entropy": [
+      1.39019683963358,
+      1.6537129683703364,
+      1.9333390955037513
+    ],
+    "parameter_count": 2002,
+    "physical_connections": 935,
+    "expected_connections": 651.0932569109016,
+    "memory": {
+      "parameters": 16016,
+      "optimizer": 48048,
+      "archive": 8232
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "selected": "candidate-1",
+      "arms": [
+        {
+          "name": "incumbent",
+          "requested_widths": null,
+          "screen_objective": 4984.184351581616,
+          "updates": 2000,
+          "forward_proxy": 13824000,
+          "backward_proxy": 13824000,
+          "risk_checks": 2002,
+          "max_risk": 0.0015444267800353018,
+          "peak_connections": 27,
+          "median_widths": [
+            2,
+            2,
+            2
+          ],
+          "joint_kl": 42.017037173184825,
+          "risk": 0.0009125407791500395,
+          "widths": [
+            3,
+            3,
+            3
+          ],
+          "expected_widths": [
+            2.0662805381806275,
+            2.0965931961685653,
+            2.0242685499472177
+          ],
+          "tail": [
+            0.00022973358023431478,
+            0.0005779233239339154,
+            0.00010510151538645207
+          ],
+          "kl": [
+            7.892645457571883,
+            2.9391791903536073,
+            31.185212525259335
+          ],
+          "width_entropy": [
+            0.255167781855817,
+            0.32609305390935805,
+            0.19207464677898056
+          ],
+          "parameter_count": 80,
+          "physical_connections": 27,
+          "expected_connections": 14.733047013070843,
+          "memory": {
+            "parameters": 640,
+            "optimizer": 1920,
+            "archive": 0
+          }
+        },
+        {
+          "name": "candidate-1",
+          "requested_widths": [
+            8,
+            8,
+            8
+          ],
+          "screen_objective": 4975.875855844921,
+          "updates": 2000,
+          "forward_proxy": 117760000,
+          "backward_proxy": 117760000,
+          "risk_checks": 2002,
+          "max_risk": 0.0029932691518221866,
+          "peak_connections": 230,
+          "median_widths": [
+            7,
+            7,
+            7
+          ],
+          "joint_kl": 145.58191086398722,
+          "risk": 0.0029932691518221866,
+          "widths": [
+            9,
+            8,
+            9
+          ],
+          "expected_widths": [
+            7.390981525115388,
+            7.078720187905597,
+            7.203639585477431
+          ],
+          "tail": [
+            0.0003309204332981319,
+            0.0018995546957876197,
+            0.0007651287438721899
+          ],
+          "kl": [
+            5.698430786537521,
+            2.8992398729290345,
+            136.98424020452066
+          ],
+          "width_entropy": [
+            0.9175252476707685,
+            0.7426914844984523,
+            1.0320433429098685
+          ],
+          "parameter_count": 402,
+          "physical_connections": 171,
+          "expected_connections": 125.29684172609481,
+          "memory": {
+            "parameters": 3216,
+            "optimizer": 9648,
+            "archive": 1512
+          }
+        },
+        {
+          "name": "candidate-2",
+          "requested_widths": [
+            16,
+            16,
+            16
+          ],
+          "screen_objective": 4993.456468608873,
+          "updates": 2000,
+          "forward_proxy": 442465024,
+          "backward_proxy": 442465024,
+          "risk_checks": 2002,
+          "max_risk": 0.009593226179106074,
+          "peak_connections": 881,
+          "median_widths": [
+            16,
+            14,
+            12
+          ],
+          "joint_kl": 243.39858359785472,
+          "risk": 0.00427007366874621,
+          "widths": [
+            18,
+            16,
+            15
+          ],
+          "expected_widths": [
+            15.87133194850999,
+            13.599604228603152,
+            12.075434278508522
+          ],
+          "tail": [
+            0.0015683979183891972,
+            0.0020960803334363898,
+            0.0006111203330712023
+          ],
+          "kl": [
+            7.7588314663762645,
+            2.9139351808892417,
+            232.7258169505892
+          ],
+          "width_entropy": [
+            1.2765497925027507,
+            1.3722725579826913,
+            1.3871027307369683
+          ],
+          "parameter_count": 1264,
+          "physical_connections": 579,
+          "expected_connections": 423.8830583322732,
+          "memory": {
+            "parameters": 10112,
+            "optimizer": 30336,
+            "archive": 7536
+          }
+        },
+        {
+          "name": "candidate-3",
+          "requested_widths": [
+            24,
+            24,
+            24
+          ],
+          "screen_objective": 4998.849522543576,
+          "updates": 2000,
+          "forward_proxy": 1035016960,
+          "backward_proxy": 1035016960,
+          "risk_checks": 2002,
+          "max_risk": 0.005720300963492964,
+          "peak_connections": 2048,
+          "median_widths": [
+            17,
+            15,
+            21
+          ],
+          "joint_kl": 301.52109130613036,
+          "risk": 0.005460895238237451,
+          "widths": [
+            20,
+            19,
+            28
+          ],
+          "expected_widths": [
+            16.878688866299633,
+            14.76150440534255,
+            21.257545078674504
+          ],
+          "tail": [
+            0.00166531639791484,
+            0.0008533296790300127,
+            0.00295109880492761
+          ],
+          "kl": [
+            7.859932466937597,
+            2.888086674291171,
+            290.7730721649016
+          ],
+          "width_entropy": [
+            1.5574832052642384,
+            1.706936991813938,
+            2.239720630065386
+          ],
+          "parameter_count": 2102,
+          "physical_connections": 980,
+          "expected_connections": 617.9631081931835,
+          "memory": {
+            "parameters": 16816,
+            "optimizer": 50448,
+            "archive": 26280
+          }
+        }
+      ],
+      "confirmation": {
+        "challenger": "candidate-1",
+        "gain_per_example": 0.004552301423385537,
+        "paired_mc_se": 0.0007017270665215451,
+        "accepted": true,
+        "incumbent_objective": 4964.721001883169,
+        "candidate_objective": 4931.944431634793,
+        "samples": 128
+      },
+      "validation": {
+        "nll": 0.6656001784263219,
+        "accuracy": 0.5375,
+        "conditional_nll": 0.6719707827075623,
+        "brier": 0.23718714214970732,
+        "ece10": 0.06929228571498441,
+        "balanced_accuracy": 0.5375
+      },
+      "selected_state": {
+        "median_widths": [
+          7,
+          7,
+          7
+        ],
+        "joint_kl": 145.58191086398722,
+        "risk": 0.0029932691518221866,
+        "widths": [
+          9,
+          8,
+          9
+        ],
+        "expected_widths": [
+          7.390981525115388,
+          7.078720187905597,
+          7.203639585477431
+        ],
+        "tail": [
+          0.0003309204332981319,
+          0.0018995546957876197,
+          0.0007651287438721899
+        ],
+        "kl": [
+          5.698430786537521,
+          2.8992398729290345,
+          136.98424020452066
+        ],
+        "width_entropy": [
+          0.9175252476707685,
+          0.7426914844984523,
+          1.0320433429098685
+        ],
+        "parameter_count": 402,
+        "physical_connections": 171,
+        "expected_connections": 125.29684172609481,
+        "memory": {
+          "parameters": 3216,
+          "optimizer": 9648,
+          "archive": 1512
+        }
+      }
+    },
+    {
+      "round": 2,
+      "selected": "incumbent",
+      "arms": [
+        {
+          "name": "incumbent",
+          "requested_widths": null,
+          "screen_objective": 4298.129218524302,
+          "updates": 2000,
+          "forward_proxy": 87961600,
+          "backward_proxy": 87961600,
+          "risk_checks": 2002,
+          "max_risk": 0.0055772600427027585,
+          "peak_connections": 181,
+          "median_widths": [
+            8,
+            7,
+            7
+          ],
+          "joint_kl": 220.91970957838936,
+          "risk": 8.49853190743044e-05,
+          "widths": [
+            10,
+            8,
+            9
+          ],
+          "expected_widths": [
+            8.07462712642259,
+            6.787865691981834,
+            6.7088927278238915
+          ],
+          "tail": [
+            1.371099930280728e-05,
+            3.5568726214352253e-07,
+            7.091963499017417e-05
+          ],
+          "kl": [
+            6.1411638573256155,
+            3.1097901393998946,
+            211.66875558166385
+          ],
+          "width_entropy": [
+            0.8530826258213929,
+            0.5820449826108464,
+            1.008482287455133
+          ],
+          "parameter_count": 424,
+          "physical_connections": 181,
+          "expected_connections": 123.20669420604104,
+          "memory": {
+            "parameters": 3392,
+            "optimizer": 10176,
+            "archive": 1248
+          }
+        },
+        {
+          "name": "candidate-1",
+          "requested_widths": [
+            11,
+            11,
+            11
+          ],
+          "screen_objective": 4336.001860071461,
+          "updates": 2000,
+          "forward_proxy": 223667200,
+          "backward_proxy": 223667200,
+          "risk_checks": 2002,
+          "max_risk": 0.004315045749957891,
+          "peak_connections": 449,
+          "median_widths": [
+            9,
+            8,
+            9
+          ],
+          "joint_kl": 242.00300737015326,
+          "risk": 0.0014313777311548703,
+          "widths": [
+            11,
+            10,
+            12
+          ],
+          "expected_widths": [
+            9.141551816824244,
+            8.077471813498292,
+            9.26593329446841
+          ],
+          "tail": [
+            9.904143084599193e-05,
+            6.062612327784045e-05,
+            0.0012719192581288064
+          ],
+          "kl": [
+            6.038510637167316,
+            3.1072375942799595,
+            232.85725913870598
+          ],
+          "width_entropy": [
+            0.9484444038241693,
+            0.926770498358797,
+            1.3668933051825691
+          ],
+          "parameter_count": 602,
+          "physical_connections": 264,
+          "expected_connections": 176.23497907197276,
+          "memory": {
+            "parameters": 4816,
+            "optimizer": 14448,
+            "archive": 4680
+          }
+        },
+        {
+          "name": "candidate-2",
+          "requested_widths": [
+            4,
+            4,
+            4
+          ],
+          "screen_objective": 4639.126763763773,
+          "updates": 2000,
+          "forward_proxy": 33280000,
+          "backward_proxy": 33280000,
+          "risk_checks": 2002,
+          "max_risk": 0.0005761247769292543,
+          "peak_connections": 65,
+          "median_widths": [
+            4,
+            4,
+            4
+          ],
+          "joint_kl": 114.71740223244437,
+          "risk": 0.0004087453309097322,
+          "widths": [
+            5,
+            5,
+            5
+          ],
+          "expected_widths": [
+            4.083848399457572,
+            4.102417150560298,
+            4.462345117282018
+          ],
+          "tail": [
+            4.879023061676868e-07,
+            2.1623690262206896e-05,
+            0.0003866422981645412
+          ],
+          "kl": [
+            6.185023455295353,
+            3.1645901212267407,
+            105.36778865592228
+          ],
+          "width_entropy": [
+            0.2909918719697098,
+            0.3625415132352372,
+            0.6903727900974506
+          ],
+          "parameter_count": 168,
+          "physical_connections": 65,
+          "expected_connections": 47.69009277127689,
+          "memory": {
+            "parameters": 1344,
+            "optimizer": 4032,
+            "archive": 4320
+          }
+        },
+        {
+          "name": "candidate-3",
+          "requested_widths": [
+            7,
+            11,
+            7
+          ],
+          "screen_objective": 4331.467195108812,
+          "updates": 2000,
+          "forward_proxy": 143806464,
+          "backward_proxy": 143806464,
+          "risk_checks": 2002,
+          "max_risk": 0.003271934939843568,
+          "peak_connections": 295,
+          "median_widths": [
+            8,
+            8,
+            6
+          ],
+          "joint_kl": 221.93656694439477,
+          "risk": 0.0005848426792384176,
+          "widths": [
+            9,
+            10,
+            8
+          ],
+          "expected_widths": [
+            7.915114108790313,
+            8.050667281585891,
+            6.298297556000441
+          ],
+          "tail": [
+            0.0005345531132186498,
+            4.460859765986758e-05,
+            5.708119812930512e-06
+          ],
+          "kl": [
+            6.222161061112807,
+            3.11875210041542,
+            212.59565378286655
+          ],
+          "width_entropy": [
+            0.7591304565181912,
+            0.9189027472520815,
+            0.7303607585489483
+          ],
+          "parameter_count": 454,
+          "physical_connections": 196,
+          "expected_connections": 136.55597402302325,
+          "memory": {
+            "parameters": 3632,
+            "optimizer": 10896,
+            "archive": 2808
+          }
+        }
+      ],
+      "confirmation": {
+        "challenger": "candidate-3",
+        "gain_per_example": -0.006925788185259618,
+        "paired_mc_se": 0.0004988290685713197,
+        "accepted": false,
+        "incumbent_objective": 4269.772796122722,
+        "candidate_objective": 4319.638471056591,
+        "samples": 128
+      },
+      "validation": {
+        "nll": 0.5598842591349759,
+        "accuracy": 0.61625,
+        "conditional_nll": 0.5632344447602277,
+        "brier": 0.20011091966876227,
+        "ece10": 0.025661040100494407,
+        "balanced_accuracy": 0.61625
+      },
+      "selected_state": {
+        "median_widths": [
+          8,
+          7,
+          7
+        ],
+        "joint_kl": 220.91970957838936,
+        "risk": 8.49853190743044e-05,
+        "widths": [
+          10,
+          8,
+          9
+        ],
+        "expected_widths": [
+          8.07462712642259,
+          6.787865691981834,
+          6.7088927278238915
+        ],
+        "tail": [
+          1.371099930280728e-05,
+          3.5568726214352253e-07,
+          7.091963499017417e-05
+        ],
+        "kl": [
+          6.1411638573256155,
+          3.1097901393998946,
+          211.66875558166385
+        ],
+        "width_entropy": [
+          0.8530826258213929,
+          0.5820449826108464,
+          1.008482287455133
+        ],
+        "parameter_count": 424,
+        "physical_connections": 181,
+        "expected_connections": 123.20669420604104,
+        "memory": {
+          "parameters": 3392,
+          "optimizer": 10176,
+          "archive": 1248
+        }
+      }
+    },
+    {
+      "round": 3,
+      "selected": "candidate-1",
+      "arms": [
+        {
+          "name": "incumbent",
+          "requested_widths": null,
+          "screen_objective": 3678.464548430457,
+          "updates": 2000,
+          "forward_proxy": 94114816,
+          "backward_proxy": 94114816,
+          "risk_checks": 2002,
+          "max_risk": 0.006270169608006526,
+          "peak_connections": 200,
+          "median_widths": [
+            9,
+            6,
+            7
+          ],
+          "joint_kl": 255.66820484720077,
+          "risk": 0.001442190669710408,
+          "widths": [
+            10,
+            6,
+            9
+          ],
+          "expected_widths": [
+            8.625320480862158,
+            5.714185870640664,
+            6.731646106467685
+          ],
+          "tail": [
+            2.7445876523701784e-06,
+            0.0002201061293635176,
+            0.0012196123475444187
+          ],
+          "kl": [
+            6.402793217961252,
+            3.1802829341193806,
+            246.08512869512015
+          ],
+          "width_entropy": [
+            0.7275252503996357,
+            0.5983611168076298,
+            1.192033473485618
+          ],
+          "parameter_count": 344,
+          "physical_connections": 143,
+          "expected_connections": 111.73484855741296,
+          "memory": {
+            "parameters": 2752,
+            "optimizer": 8256,
+            "archive": 2472
+          }
+        },
+        {
+          "name": "candidate-1",
+          "requested_widths": [
+            12,
+            11,
+            11
+          ],
+          "screen_objective": 3182.8751234104225,
+          "updates": 2000,
+          "forward_proxy": 234775040,
+          "backward_proxy": 234775040,
+          "risk_checks": 2002,
+          "max_risk": 0.004617086448716834,
+          "peak_connections": 511,
+          "median_widths": [
+            10,
+            12,
+            13
+          ],
+          "joint_kl": 424.67683330125965,
+          "risk": 0.001986428018519004,
+          "widths": [
+            13,
+            14,
+            16
+          ],
+          "expected_widths": [
+            10.382138176710024,
+            11.83414772252512,
+            13.081913071297132
+          ],
+          "tail": [
+            0.0015184732101085063,
+            2.595489442697163e-05,
+            0.00044272306228670955
+          ],
+          "kl": [
+            7.082145597265393,
+            3.077190752860658,
+            414.5174969511336
+          ],
+          "width_entropy": [
+            1.3706134966350958,
+            0.9992717768138251,
+            1.3700499196660636
+          ],
+          "parameter_count": 990,
+          "physical_connections": 448,
+          "expected_connections": 311.5232380625338,
+          "memory": {
+            "parameters": 7920,
+            "optimizer": 23760,
+            "archive": 1584
+          }
+        },
+        {
+          "name": "candidate-2",
+          "requested_widths": [
+            5,
+            4,
+            4
+          ],
+          "screen_objective": 4270.8076935213085,
+          "updates": 2000,
+          "forward_proxy": 36864000,
+          "backward_proxy": 36864000,
+          "risk_checks": 2002,
+          "max_risk": 0.00028807808492237186,
+          "peak_connections": 72,
+          "median_widths": [
+            4,
+            4,
+            4
+          ],
+          "joint_kl": 159.62733827392321,
+          "risk": 0.00017269132247554886,
+          "widths": [
+            6,
+            5,
+            5
+          ],
+          "expected_widths": [
+            4.439644536694669,
+            4.107320411721203,
+            4.309696256639639
+          ],
+          "tail": [
+            2.1501364405596135e-06,
+            5.135440391823565e-07,
+            0.00017002809600041857
+          ],
+          "kl": [
+            5.986694312319175,
+            3.2426336502915287,
+            150.3980103113125
+          ],
+          "width_entropy": [
+            0.7120586394991931,
+            0.3418113522729822,
+            0.6197642544189654
+          ],
+          "parameter_count": 184,
+          "physical_connections": 72,
+          "expected_connections": 49.12533135959597,
+          "memory": {
+            "parameters": 1472,
+            "optimizer": 4416,
+            "archive": 4128
+          }
+        },
+        {
+          "name": "candidate-3",
+          "requested_widths": [
+            8,
+            7,
+            11
+          ],
+          "screen_objective": 3307.1220185545403,
+          "updates": 2000,
+          "forward_proxy": 131281920,
+          "backward_proxy": 131281920,
+          "risk_checks": 2002,
+          "max_risk": 0.004877019425400753,
+          "peak_connections": 292,
+          "median_widths": [
+            8,
+            6,
+            14
+          ],
+          "joint_kl": 334.6140134659428,
+          "risk": 0.004877019425400753,
+          "widths": [
+            10,
+            8,
+            16
+          ],
+          "expected_widths": [
+            8.487742438204776,
+            6.293923983580008,
+            13.689662480938383
+          ],
+          "tail": [
+            0.0018776371367373867,
+            0.0004565783299786963,
+            0.002549610401394453
+          ],
+          "kl": [
+            6.193855612706653,
+            3.3990670792418354,
+            325.0210907739943
+          ],
+          "width_entropy": [
+            1.02720800545015,
+            0.9430675699693766,
+            1.3656122593599513
+          ],
+          "parameter_count": 564,
+          "physical_connections": 244,
+          "expected_connections": 170.24804807150832,
+          "memory": {
+            "parameters": 4512,
+            "optimizer": 13536,
+            "archive": 1728
+          }
+        }
+      ],
+      "confirmation": {
+        "challenger": "candidate-1",
+        "gain_per_example": 0.06831034130881652,
+        "paired_mc_se": 0.0009944628509400187,
+        "accepted": true,
+        "incumbent_objective": 3654.319891959309,
+        "candidate_objective": 3162.4854345358303,
+        "samples": 128
+      },
+      "validation": {
+        "nll": 0.36793155263745947,
+        "accuracy": 0.77625,
+        "conditional_nll": 0.37409656525354223,
+        "brier": 0.12732325005455475,
+        "ece10": 0.02452440691448569,
+        "balanced_accuracy": 0.77625
+      },
+      "selected_state": {
+        "median_widths": [
+          10,
+          12,
+          13
+        ],
+        "joint_kl": 424.67683330125965,
+        "risk": 0.001986428018519004,
+        "widths": [
+          13,
+          14,
+          16
+        ],
+        "expected_widths": [
+          10.382138176710024,
+          11.83414772252512,
+          13.081913071297132
+        ],
+        "tail": [
+          0.0015184732101085063,
+          2.595489442697163e-05,
+          0.00044272306228670955
+        ],
+        "kl": [
+          7.082145597265393,
+          3.077190752860658,
+          414.5174969511336
+        ],
+        "width_entropy": [
+          1.3706134966350958,
+          0.9992717768138251,
+          1.3700499196660636
+        ],
+        "parameter_count": 990,
+        "physical_connections": 448,
+        "expected_connections": 311.5232380625338,
+        "memory": {
+          "parameters": 7920,
+          "optimizer": 23760,
+          "archive": 1584
+        }
+      }
+    },
+    {
+      "round": 4,
+      "selected": "candidate-1",
+      "arms": [
+        {
+          "name": "incumbent",
+          "requested_widths": null,
+          "screen_objective": 2922.313727793696,
+          "updates": 2000,
+          "forward_proxy": 230809600,
+          "backward_proxy": 230809600,
+          "risk_checks": 2002,
+          "max_risk": 0.0037836938937652054,
+          "peak_connections": 464,
+          "median_widths": [
+            9,
+            11,
+            13
+          ],
+          "joint_kl": 430.931829859447,
+          "risk": 0.001196522051295168,
+          "widths": [
+            12,
+            13,
+            15
+          ],
+          "expected_widths": [
+            9.45241230310205,
+            11.464643433977624,
+            12.585141695000472
+          ],
+          "tail": [
+            0.0001133662571523586,
+            1.190479311963255e-05,
+            0.0010713865628991237
+          ],
+          "kl": [
+            7.37840099400353,
+            2.956836657106139,
+            420.59659220833737
+          ],
+          "width_entropy": [
+            1.1479836140850395,
+            0.799487624850225,
+            1.3083211585100092
+          ],
+          "parameter_count": 868,
+          "physical_connections": 390,
+          "expected_connections": 284.142665046478,
+          "memory": {
+            "parameters": 6944,
+            "optimizer": 20832,
+            "archive": 3048
+          }
+        },
+        {
+          "name": "candidate-1",
+          "requested_widths": [
+            15,
+            18,
+            20
+          ],
+          "screen_objective": 2523.163523037991,
+          "updates": 2000,
+          "forward_proxy": 577625088,
+          "backward_proxy": 577625088,
+          "risk_checks": 2002,
+          "max_risk": 0.008679133423726393,
+          "peak_connections": 1267,
+          "median_widths": [
+            12,
+            19,
+            20
+          ],
+          "joint_kl": 553.699760787364,
+          "risk": 0.00577510029422279,
+          "widths": [
+            15,
+            22,
+            25
+          ],
+          "expected_widths": [
+            12.30773215426563,
+            18.649729095990104,
+            20.20088522341578
+          ],
+          "tail": [
+            0.0012104140860297874,
+            0.002354892539975506,
+            0.0022205546922183794
+          ],
+          "kl": [
+            8.127862967273941,
+            2.881240250746736,
+            542.6906575693433
+          ],
+          "width_entropy": [
+            1.39019683963358,
+            1.6537129683703364,
+            1.9333390955037513
+          ],
+          "parameter_count": 2002,
+          "physical_connections": 935,
+          "expected_connections": 651.0932569109016,
+          "memory": {
+            "parameters": 16016,
+            "optimizer": 48048,
+            "archive": 8232
+          }
+        },
+        {
+          "name": "candidate-2",
+          "requested_widths": [
+            6,
+            8,
+            8
+          ],
+          "screen_objective": 3738.00297886459,
+          "updates": 2000,
+          "forward_proxy": 101539840,
+          "backward_proxy": 101539840,
+          "risk_checks": 2002,
+          "max_risk": 0.006541399651193824,
+          "peak_connections": 230,
+          "median_widths": [
+            8,
+            6,
+            8
+          ],
+          "joint_kl": 279.9847339518319,
+          "risk": 0.001691246274428182,
+          "widths": [
+            10,
+            8,
+            10
+          ],
+          "expected_widths": [
+            8.484297745178402,
+            6.35644517970642,
+            7.926305517845727
+          ],
+          "tail": [
+            2.3662107373478847e-05,
+            0.00026890674584051366,
+            0.0013990931062779488
+          ],
+          "kl": [
+            5.788439590466719,
+            3.1821854435481813,
+            271.014108917817
+          ],
+          "width_entropy": [
+            0.798450280148208,
+            0.891987593849091,
+            1.1779662993501123
+          ],
+          "parameter_count": 444,
+          "physical_connections": 190,
+          "expected_connections": 129.20800101552672,
+          "memory": {
+            "parameters": 3552,
+            "optimizer": 10656,
+            "archive": 8136
+          }
+        },
+        {
+          "name": "candidate-3",
+          "requested_widths": [
+            15,
+            12,
+            13
+          ],
+          "screen_objective": 2936.205283077081,
+          "updates": 2000,
+          "forward_proxy": 309567488,
+          "backward_proxy": 309567488,
+          "risk_checks": 2002,
+          "max_risk": 0.006964682650713372,
+          "peak_connections": 648,
+          "median_widths": [
+            11,
+            12,
+            13
+          ],
+          "joint_kl": 443.86358127779584,
+          "risk": 0.0034576777519217394,
+          "widths": [
+            14,
+            14,
+            17
+          ],
+          "expected_widths": [
+            11.103171228794068,
+            11.940597639478847,
+            13.543172307163221
+          ],
+          "tail": [
+            0.0022808920661598897,
+            0.000532387587207972,
+            0.0006474330411893048
+          ],
+          "kl": [
+            6.82965302542619,
+            2.9678280783585276,
+            434.0661001740111
+          ],
+          "width_entropy": [
+            1.4874137009707302,
+            1.1451911184101529,
+            1.5233375521920243
+          ],
+          "parameter_count": 1056,
+          "physical_connections": 479,
+          "expected_connections": 330.0415862119877,
+          "memory": {
+            "parameters": 8448,
+            "optimizer": 25344,
+            "archive": 4248
+          }
+        }
+      ],
+      "confirmation": {
+        "challenger": "candidate-1",
+        "gain_per_example": 0.06743495976474484,
+        "paired_mc_se": 0.0013019902685392748,
+        "accepted": true,
+        "incumbent_objective": 2918.2915014842424,
+        "candidate_objective": 2432.7597911780795,
+        "samples": 128
+      },
+      "validation": {
+        "nll": 0.2783550397804643,
+        "accuracy": 0.8375,
+        "conditional_nll": 0.28359370164176423,
+        "brier": 0.09549119267772595,
+        "ece10": 0.026222979358683715,
+        "balanced_accuracy": 0.8375
+      },
+      "selected_state": {
+        "median_widths": [
+          12,
+          19,
+          20
+        ],
+        "joint_kl": 553.699760787364,
+        "risk": 0.00577510029422279,
+        "widths": [
+          15,
+          22,
+          25
+        ],
+        "expected_widths": [
+          12.30773215426563,
+          18.649729095990104,
+          20.20088522341578
+        ],
+        "tail": [
+          0.0012104140860297874,
+          0.002354892539975506,
+          0.0022205546922183794
+        ],
+        "kl": [
+          8.127862967273941,
+          2.881240250746736,
+          542.6906575693433
+        ],
+        "width_entropy": [
+          1.39019683963358,
+          1.6537129683703364,
+          1.9333390955037513
+        ],
+        "parameter_count": 2002,
+        "physical_connections": 935,
+        "expected_connections": 651.0932569109016,
+        "memory": {
+          "parameters": 16016,
+          "optimizer": 48048,
+          "archive": 8232
+        }
+      }
+    }
+  ],
+  "selected_path_updates": 8000,
+  "total_updates": 32000,
+  "forward_proxy": 3814359040,
+  "backward_proxy": 3814359040,
+  "search_evaluation_proxy": 2647240704,
+  "risk_checks": 32032,
+  "risk_violations": 0,
+  "predictive_target": null,
+  "test_scored": false,
+  "wall_seconds": 263.4077998270004,
+  "torch_version": "2.14.0+cu130"
+}

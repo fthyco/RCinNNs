@@ -1,0 +1,996 @@
+{
+  "block": 2,
+  "steps": 32000,
+  "commit": "01db76599613b381e9433ce0512b87634edb9237",
+  "hashes": {
+    "train_sha256": "33ad68e9b5364da67ae66f12d0a5caf135dd042a62ebcd15990d69042b505e93",
+    "validation_sha256": "df61a948adbb4007703fb1e1310b85bdae4bc2b30e9f383ff3ce5da76783e47b",
+    "evaluation_sha256": "6902b5152f8fbeefc7bc974829087f3606bafd124157a8b011d18d335935d913"
+  },
+  "rows": [
+    {
+      "step": 400,
+      "nll": 0.6796697119504578,
+      "accuracy": 0.5751953125,
+      "widths": [
+        7,
+        7,
+        9
+      ],
+      "connections": 135,
+      "hidden_connections": 126
+    },
+    {
+      "step": 800,
+      "nll": 0.6772002299967178,
+      "accuracy": 0.5546875,
+      "widths": [
+        7,
+        7,
+        9
+      ],
+      "connections": 135,
+      "hidden_connections": 126
+    },
+    {
+      "step": 1200,
+      "nll": 0.6770693993611188,
+      "accuracy": 0.5576171875,
+      "widths": [
+        7,
+        7,
+        9
+      ],
+      "connections": 135,
+      "hidden_connections": 126
+    },
+    {
+      "step": 1600,
+      "nll": 0.6755418695394578,
+      "accuracy": 0.5556640625,
+      "widths": [
+        7,
+        7,
+        9
+      ],
+      "connections": 135,
+      "hidden_connections": 126
+    },
+    {
+      "step": 2000,
+      "nll": 0.6698009111434972,
+      "accuracy": 0.5693359375,
+      "widths": [
+        8,
+        8,
+        10
+      ],
+      "connections": 170,
+      "hidden_connections": 160
+    },
+    {
+      "step": 2400,
+      "nll": 0.6602534716981248,
+      "accuracy": 0.5595703125,
+      "widths": [
+        13,
+        13,
+        17
+      ],
+      "connections": 433,
+      "hidden_connections": 416
+    },
+    {
+      "step": 2800,
+      "nll": 0.5858549563611282,
+      "accuracy": 0.63671875,
+      "widths": [
+        17,
+        13,
+        17
+      ],
+      "connections": 493,
+      "hidden_connections": 476
+    },
+    {
+      "step": 3200,
+      "nll": 0.45764712524039836,
+      "accuracy": 0.69140625,
+      "widths": [
+        17,
+        13,
+        17
+      ],
+      "connections": 493,
+      "hidden_connections": 476
+    },
+    {
+      "step": 3600,
+      "nll": 0.3592474896476035,
+      "accuracy": 0.7958984375,
+      "widths": [
+        22,
+        17,
+        22
+      ],
+      "connections": 814,
+      "hidden_connections": 792
+    },
+    {
+      "step": 4000,
+      "nll": 0.3014503363600849,
+      "accuracy": 0.8291015625,
+      "widths": [
+        23,
+        17,
+        21
+      ],
+      "connections": 815,
+      "hidden_connections": 794
+    },
+    {
+      "step": 4400,
+      "nll": 0.25709283084318135,
+      "accuracy": 0.8466796875,
+      "widths": [
+        24,
+        22,
+        24
+      ],
+      "connections": 1128,
+      "hidden_connections": 1104
+    },
+    {
+      "step": 4800,
+      "nll": 0.23137253668528376,
+      "accuracy": 0.8330078125,
+      "widths": [
+        24,
+        22,
+        24
+      ],
+      "connections": 1128,
+      "hidden_connections": 1104
+    },
+    {
+      "step": 5200,
+      "nll": 0.22596056822840363,
+      "accuracy": 0.8544921875,
+      "widths": [
+        24,
+        24,
+        25
+      ],
+      "connections": 1249,
+      "hidden_connections": 1224
+    },
+    {
+      "step": 5600,
+      "nll": 0.1851473674102041,
+      "accuracy": 0.9033203125,
+      "widths": [
+        23,
+        26,
+        25
+      ],
+      "connections": 1319,
+      "hidden_connections": 1294
+    },
+    {
+      "step": 6000,
+      "nll": 0.1967659513640392,
+      "accuracy": 0.8935546875,
+      "widths": [
+        24,
+        26,
+        25
+      ],
+      "connections": 1347,
+      "hidden_connections": 1322
+    },
+    {
+      "step": 6400,
+      "nll": 0.1852956171276945,
+      "accuracy": 0.91796875,
+      "widths": [
+        23,
+        26,
+        25
+      ],
+      "connections": 1319,
+      "hidden_connections": 1294
+    },
+    {
+      "step": 6800,
+      "nll": 0.1859239125515329,
+      "accuracy": 0.876953125,
+      "widths": [
+        20,
+        26,
+        24
+      ],
+      "connections": 1208,
+      "hidden_connections": 1184
+    },
+    {
+      "step": 7200,
+      "nll": 0.15356313005725525,
+      "accuracy": 0.9091796875,
+      "widths": [
+        20,
+        24,
+        24
+      ],
+      "connections": 1120,
+      "hidden_connections": 1096
+    },
+    {
+      "step": 7600,
+      "nll": 0.15021181820573198,
+      "accuracy": 0.9208984375,
+      "widths": [
+        16,
+        23,
+        19
+      ],
+      "connections": 856,
+      "hidden_connections": 837
+    },
+    {
+      "step": 8000,
+      "nll": 0.25617533993317165,
+      "accuracy": 0.8916015625,
+      "widths": [
+        18,
+        23,
+        20
+      ],
+      "connections": 930,
+      "hidden_connections": 910
+    },
+    {
+      "step": 8400,
+      "nll": 0.14953671012104253,
+      "accuracy": 0.9228515625,
+      "widths": [
+        16,
+        21,
+        22
+      ],
+      "connections": 852,
+      "hidden_connections": 830
+    },
+    {
+      "step": 8800,
+      "nll": 0.150103012349082,
+      "accuracy": 0.91796875,
+      "widths": [
+        16,
+        21,
+        22
+      ],
+      "connections": 852,
+      "hidden_connections": 830
+    },
+    {
+      "step": 9200,
+      "nll": 0.14172587474632883,
+      "accuracy": 0.9169921875,
+      "widths": [
+        17,
+        21,
+        22
+      ],
+      "connections": 875,
+      "hidden_connections": 853
+    },
+    {
+      "step": 9600,
+      "nll": 0.1400891679571274,
+      "accuracy": 0.9189453125,
+      "widths": [
+        16,
+        22,
+        22
+      ],
+      "connections": 890,
+      "hidden_connections": 868
+    },
+    {
+      "step": 10000,
+      "nll": 0.137907083052441,
+      "accuracy": 0.91796875,
+      "widths": [
+        17,
+        22,
+        23
+      ],
+      "connections": 937,
+      "hidden_connections": 914
+    },
+    {
+      "step": 10400,
+      "nll": 0.13853781278157803,
+      "accuracy": 0.9208984375,
+      "widths": [
+        11,
+        21,
+        20
+      ],
+      "connections": 693,
+      "hidden_connections": 673
+    },
+    {
+      "step": 10800,
+      "nll": 0.13887786756350545,
+      "accuracy": 0.9169921875,
+      "widths": [
+        11,
+        20,
+        20
+      ],
+      "connections": 662,
+      "hidden_connections": 642
+    },
+    {
+      "step": 11200,
+      "nll": 0.1393052032260566,
+      "accuracy": 0.9189453125,
+      "widths": [
+        11,
+        19,
+        20
+      ],
+      "connections": 631,
+      "hidden_connections": 611
+    },
+    {
+      "step": 11600,
+      "nll": 0.1942083150822145,
+      "accuracy": 0.9072265625,
+      "widths": [
+        12,
+        20,
+        19
+      ],
+      "connections": 663,
+      "hidden_connections": 644
+    },
+    {
+      "step": 12000,
+      "nll": 0.15752370288304895,
+      "accuracy": 0.9189453125,
+      "widths": [
+        13,
+        21,
+        16
+      ],
+      "connections": 651,
+      "hidden_connections": 635
+    },
+    {
+      "step": 12400,
+      "nll": 0.156051812541028,
+      "accuracy": 0.9189453125,
+      "widths": [
+        15,
+        24,
+        19
+      ],
+      "connections": 865,
+      "hidden_connections": 846
+    },
+    {
+      "step": 12800,
+      "nll": 0.16747842891519366,
+      "accuracy": 0.8984375,
+      "widths": [
+        13,
+        24,
+        14
+      ],
+      "connections": 688,
+      "hidden_connections": 674
+    },
+    {
+      "step": 13200,
+      "nll": 0.15487305474036078,
+      "accuracy": 0.9208984375,
+      "widths": [
+        11,
+        21,
+        13
+      ],
+      "connections": 539,
+      "hidden_connections": 526
+    },
+    {
+      "step": 13600,
+      "nll": 0.1556328976657083,
+      "accuracy": 0.919921875,
+      "widths": [
+        13,
+        22,
+        14
+      ],
+      "connections": 634,
+      "hidden_connections": 620
+    },
+    {
+      "step": 14000,
+      "nll": 0.15984501685701588,
+      "accuracy": 0.921875,
+      "widths": [
+        10,
+        19,
+        13
+      ],
+      "connections": 470,
+      "hidden_connections": 457
+    },
+    {
+      "step": 14400,
+      "nll": 0.16321578699855294,
+      "accuracy": 0.919921875,
+      "widths": [
+        17,
+        24,
+        18
+      ],
+      "connections": 892,
+      "hidden_connections": 874
+    },
+    {
+      "step": 14800,
+      "nll": 0.1690179969029228,
+      "accuracy": 0.919921875,
+      "widths": [
+        17,
+        24,
+        18
+      ],
+      "connections": 892,
+      "hidden_connections": 874
+    },
+    {
+      "step": 15200,
+      "nll": 0.1584873620440815,
+      "accuracy": 0.919921875,
+      "widths": [
+        17,
+        24,
+        17
+      ],
+      "connections": 867,
+      "hidden_connections": 850
+    },
+    {
+      "step": 15600,
+      "nll": 0.15027057095033286,
+      "accuracy": 0.9208984375,
+      "widths": [
+        10,
+        19,
+        12
+      ],
+      "connections": 450,
+      "hidden_connections": 438
+    },
+    {
+      "step": 16000,
+      "nll": 0.16396624005400234,
+      "accuracy": 0.896484375,
+      "widths": [
+        13,
+        20,
+        14
+      ],
+      "connections": 580,
+      "hidden_connections": 566
+    },
+    {
+      "step": 16400,
+      "nll": 0.14688504773502478,
+      "accuracy": 0.9208984375,
+      "widths": [
+        10,
+        17,
+        12
+      ],
+      "connections": 406,
+      "hidden_connections": 394
+    },
+    {
+      "step": 16800,
+      "nll": 0.15509134891431456,
+      "accuracy": 0.9189453125,
+      "widths": [
+        10,
+        20,
+        13
+      ],
+      "connections": 493,
+      "hidden_connections": 480
+    },
+    {
+      "step": 17200,
+      "nll": 0.14777398431815741,
+      "accuracy": 0.9189453125,
+      "widths": [
+        10,
+        20,
+        13
+      ],
+      "connections": 493,
+      "hidden_connections": 480
+    },
+    {
+      "step": 17600,
+      "nll": 0.14548635695810336,
+      "accuracy": 0.91796875,
+      "widths": [
+        10,
+        20,
+        12
+      ],
+      "connections": 472,
+      "hidden_connections": 460
+    },
+    {
+      "step": 18000,
+      "nll": 0.15100648153332383,
+      "accuracy": 0.919921875,
+      "widths": [
+        10,
+        20,
+        12
+      ],
+      "connections": 472,
+      "hidden_connections": 460
+    },
+    {
+      "step": 18400,
+      "nll": 0.1489938952831084,
+      "accuracy": 0.9208984375,
+      "widths": [
+        11,
+        20,
+        14
+      ],
+      "connections": 536,
+      "hidden_connections": 522
+    },
+    {
+      "step": 18800,
+      "nll": 0.15789473974129126,
+      "accuracy": 0.921875,
+      "widths": [
+        15,
+        24,
+        17
+      ],
+      "connections": 815,
+      "hidden_connections": 798
+    },
+    {
+      "step": 19200,
+      "nll": 0.14674904371559516,
+      "accuracy": 0.9267578125,
+      "widths": [
+        10,
+        19,
+        13
+      ],
+      "connections": 470,
+      "hidden_connections": 457
+    },
+    {
+      "step": 19600,
+      "nll": 0.1486741461450508,
+      "accuracy": 0.9052734375,
+      "widths": [
+        15,
+        24,
+        18
+      ],
+      "connections": 840,
+      "hidden_connections": 822
+    },
+    {
+      "step": 20000,
+      "nll": 0.16408630687987252,
+      "accuracy": 0.91796875,
+      "widths": [
+        10,
+        19,
+        14
+      ],
+      "connections": 490,
+      "hidden_connections": 476
+    },
+    {
+      "step": 20400,
+      "nll": 0.1400083671897284,
+      "accuracy": 0.9267578125,
+      "widths": [
+        10,
+        20,
+        13
+      ],
+      "connections": 493,
+      "hidden_connections": 480
+    },
+    {
+      "step": 20800,
+      "nll": 0.14624761068024106,
+      "accuracy": 0.919921875,
+      "widths": [
+        17,
+        24,
+        19
+      ],
+      "connections": 917,
+      "hidden_connections": 898
+    },
+    {
+      "step": 21200,
+      "nll": 0.1471973515563015,
+      "accuracy": 0.9296875,
+      "widths": [
+        10,
+        19,
+        12
+      ],
+      "connections": 450,
+      "hidden_connections": 438
+    },
+    {
+      "step": 21600,
+      "nll": 0.14307588520315717,
+      "accuracy": 0.9248046875,
+      "widths": [
+        10,
+        19,
+        12
+      ],
+      "connections": 450,
+      "hidden_connections": 438
+    },
+    {
+      "step": 22000,
+      "nll": 0.14111516770668756,
+      "accuracy": 0.9287109375,
+      "widths": [
+        17,
+        24,
+        18
+      ],
+      "connections": 892,
+      "hidden_connections": 874
+    },
+    {
+      "step": 22400,
+      "nll": 0.14323063519330126,
+      "accuracy": 0.9306640625,
+      "widths": [
+        14,
+        24,
+        17
+      ],
+      "connections": 789,
+      "hidden_connections": 772
+    },
+    {
+      "step": 22800,
+      "nll": 0.13922475117868247,
+      "accuracy": 0.931640625,
+      "widths": [
+        14,
+        21,
+        15
+      ],
+      "connections": 652,
+      "hidden_connections": 637
+    },
+    {
+      "step": 23200,
+      "nll": 0.14665978690621273,
+      "accuracy": 0.9248046875,
+      "widths": [
+        16,
+        22,
+        18
+      ],
+      "connections": 798,
+      "hidden_connections": 780
+    },
+    {
+      "step": 23600,
+      "nll": 0.1459007637250478,
+      "accuracy": 0.9296875,
+      "widths": [
+        14,
+        20,
+        15
+      ],
+      "connections": 623,
+      "hidden_connections": 608
+    },
+    {
+      "step": 24000,
+      "nll": 0.13499455480551747,
+      "accuracy": 0.939453125,
+      "widths": [
+        11,
+        19,
+        12
+      ],
+      "connections": 471,
+      "hidden_connections": 459
+    },
+    {
+      "step": 24400,
+      "nll": 0.13775627837036583,
+      "accuracy": 0.9287109375,
+      "widths": [
+        11,
+        19,
+        12
+      ],
+      "connections": 471,
+      "hidden_connections": 459
+    },
+    {
+      "step": 24800,
+      "nll": 0.141968331623327,
+      "accuracy": 0.9306640625,
+      "widths": [
+        12,
+        19,
+        11
+      ],
+      "connections": 472,
+      "hidden_connections": 461
+    },
+    {
+      "step": 25200,
+      "nll": 0.153268199236463,
+      "accuracy": 0.9296875,
+      "widths": [
+        11,
+        19,
+        10
+      ],
+      "connections": 431,
+      "hidden_connections": 421
+    },
+    {
+      "step": 25600,
+      "nll": 0.14107559677706438,
+      "accuracy": 0.9365234375,
+      "widths": [
+        11,
+        20,
+        12
+      ],
+      "connections": 494,
+      "hidden_connections": 482
+    },
+    {
+      "step": 26000,
+      "nll": 0.13678872297738778,
+      "accuracy": 0.93359375,
+      "widths": [
+        13,
+        22,
+        14
+      ],
+      "connections": 634,
+      "hidden_connections": 620
+    },
+    {
+      "step": 26400,
+      "nll": 0.1408468869832967,
+      "accuracy": 0.9306640625,
+      "widths": [
+        11,
+        20,
+        10
+      ],
+      "connections": 452,
+      "hidden_connections": 442
+    },
+    {
+      "step": 26800,
+      "nll": 0.14299395592067615,
+      "accuracy": 0.9306640625,
+      "widths": [
+        11,
+        20,
+        10
+      ],
+      "connections": 452,
+      "hidden_connections": 442
+    },
+    {
+      "step": 27200,
+      "nll": 0.14312672241518137,
+      "accuracy": 0.9296875,
+      "widths": [
+        11,
+        19,
+        10
+      ],
+      "connections": 431,
+      "hidden_connections": 421
+    },
+    {
+      "step": 27600,
+      "nll": 0.14227116324169714,
+      "accuracy": 0.9453125,
+      "widths": [
+        15,
+        24,
+        15
+      ],
+      "connections": 765,
+      "hidden_connections": 750
+    },
+    {
+      "step": 28000,
+      "nll": 0.1454659109430405,
+      "accuracy": 0.9326171875,
+      "widths": [
+        13,
+        20,
+        13
+      ],
+      "connections": 559,
+      "hidden_connections": 546
+    },
+    {
+      "step": 28400,
+      "nll": 0.1492026794195958,
+      "accuracy": 0.93359375,
+      "widths": [
+        12,
+        21,
+        12
+      ],
+      "connections": 540,
+      "hidden_connections": 528
+    },
+    {
+      "step": 28800,
+      "nll": 0.1306093996940849,
+      "accuracy": 0.94140625,
+      "widths": [
+        10,
+        18,
+        11
+      ],
+      "connections": 409,
+      "hidden_connections": 398
+    },
+    {
+      "step": 29200,
+      "nll": 0.14647690051185389,
+      "accuracy": 0.9306640625,
+      "widths": [
+        10,
+        22,
+        11
+      ],
+      "connections": 493,
+      "hidden_connections": 482
+    },
+    {
+      "step": 29600,
+      "nll": 0.13846870216056678,
+      "accuracy": 0.935546875,
+      "widths": [
+        10,
+        22,
+        11
+      ],
+      "connections": 493,
+      "hidden_connections": 482
+    },
+    {
+      "step": 30000,
+      "nll": 0.13643284437653952,
+      "accuracy": 0.947265625,
+      "widths": [
+        12,
+        23,
+        13
+      ],
+      "connections": 612,
+      "hidden_connections": 599
+    },
+    {
+      "step": 30400,
+      "nll": 0.14635437121101966,
+      "accuracy": 0.931640625,
+      "widths": [
+        14,
+        24,
+        17
+      ],
+      "connections": 789,
+      "hidden_connections": 772
+    },
+    {
+      "step": 30800,
+      "nll": 0.13435961942521657,
+      "accuracy": 0.9453125,
+      "widths": [
+        14,
+        25,
+        15
+      ],
+      "connections": 768,
+      "hidden_connections": 753
+    },
+    {
+      "step": 31200,
+      "nll": 0.15723218080964585,
+      "accuracy": 0.923828125,
+      "widths": [
+        10,
+        19,
+        11
+      ],
+      "connections": 430,
+      "hidden_connections": 419
+    },
+    {
+      "step": 31600,
+      "nll": 0.13926765636134444,
+      "accuracy": 0.93359375,
+      "widths": [
+        9,
+        21,
+        11
+      ],
+      "connections": 449,
+      "hidden_connections": 438
+    },
+    {
+      "step": 32000,
+      "nll": 0.1354703769557318,
+      "accuracy": 0.9375,
+      "widths": [
+        12,
+        24,
+        15
+      ],
+      "connections": 687,
+      "hidden_connections": 672
+    }
+  ],
+  "details": {
+    "train": {
+      "nll": 0.12946743855686693,
+      "accuracy": 0.955078125,
+      "conditional_nll": 0.13981698544288862,
+      "brier": 0.03868064763009064,
+      "ece10": 0.04063035141144074,
+      "balanced_accuracy": 0.955078125
+    },
+    "step_checks": 32079,
+    "step_violations": 0,
+    "max_risk": 0.006338017463669576,
+    "proposals": 79,
+    "accepted": 14,
+    "mc_counters": {
+      "forward_draws": 256000,
+      "pathwise_draws": 256000,
+      "score_draws": 256000,
+      "aux_draws": 69364,
+      "main_backward_proxy": 5148998656,
+      "aux_backward_proxy": 1430508032
+    }
+  },
+  "test_scored": false
+}

@@ -1,0 +1,51 @@
+{
+  "workers": 3,
+  "registered": 3,
+  "rows": [
+    {
+      "seed": 42,
+      "mode": "no-exposure",
+      "status": "completed",
+      "nll": 0.6893645463034034,
+      "accuracy": 0.53625,
+      "joint_objective": 4975.036679364089,
+      "joint_kl": 46.5082831762797,
+      "physical_connections": 230,
+      "expected_connections": 14.137814542793077,
+      "accepted": 0,
+      "total_forward_proxy": 57956096,
+      "training_backward_proxy": 18867968,
+      "risk_checks": 842
+    },
+    {
+      "seed": 42,
+      "mode": "no-search",
+      "status": "completed",
+      "nll": 0.6894623947372969,
+      "accuracy": 0.535,
+      "joint_objective": 4975.9932915528625,
+      "joint_kl": 47.06058111161196,
+      "physical_connections": 230,
+      "expected_connections": 14.128743098205572,
+      "accepted": 0,
+      "total_forward_proxy": 28355712,
+      "training_backward_proxy": 28355712,
+      "risk_checks": 841
+    },
+    {
+      "seed": 42,
+      "mode": "s2",
+      "status": "completed",
+      "nll": 0.6894623947372969,
+      "accuracy": 0.535,
+      "joint_objective": 4975.9932915528625,
+      "joint_kl": 47.06058111161196,
+      "physical_connections": 230,
+      "expected_connections": 14.128743098205572,
+      "accepted": 0,
+      "total_forward_proxy": 67443840,
+      "training_backward_proxy": 28355712,
+      "risk_checks": 842
+    }
+  ]
+}
