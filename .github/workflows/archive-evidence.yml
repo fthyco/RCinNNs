@@ -1,0 +1,39 @@
+name: Archive experimental evidence
+on:
+  push:
+    branches: [experiment]
+    paths: ['.github/workflows/archive-evidence.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: rcinnns-evidence-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment
+          fetch-depth: 0
+      - name: Recover missing SIC and joint-optimality evidence
+        run: |
+          python3 experiments/archive_frozen_evidence.py --phase priority --out "$RUNNER_TEMP/rcinnns-zips"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiments/execution_archive
+          git diff --cached --quiet || git commit -m "Archive verified SIC and joint-optimality results"
+          git pull --rebase origin experiment
+          git push origin HEAD:experiment
+      - name: Preserve all original Actions ZIPs permanently
+        run: |
+          python3 experiments/archive_frozen_evidence.py --phase full --out "$RUNNER_TEMP/rcinnns-zips"
+          git add experiments/execution_archive/durable_artifact_manifest.json
+          git commit -m "Index verified permanent experimental evidence archive"
+          git pull --rebase origin experiment
+          git push origin HEAD:experiment
