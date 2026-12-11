@@ -1,0 +1,48 @@
+name: S5 frozen cross-task generalization
+on:
+  push:
+    branches: [joint-optimality]
+    paths:
+      - '.github/workflows/joint-optimality.yml'
+      - 'generalization.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: joint-optimality-v1
+  cancel-in-progress: true
+env:
+  RCL_PYTHON: '/home/malik/repos/rand/.venv.bak.py312/bin/python'
+  PYTHONNOUSERSITE: '1'
+  CUDA_VISIBLE_DEVICES: ''
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  s5:
+    runs-on: [self-hosted, linux, x64, rclinnns]
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify environment
+        run: |
+          set -euo pipefail
+          test -x "$RCL_PYTHON"
+          mkdir -p runs
+          "$RCL_PYTHON" -c 'import sys,torch; assert sys.version_info[:2]==(3,12); assert torch.__version__=="2.14.0+cu130"; print(sys.version,torch.__version__)' | tee runs/environment.log
+          git diff --exit-code 1ae83d23e84233614364504fc6a49de0267b0645 -- adaptive_exploration.py shared_exploration.py optimality_reference.py candidate_reoptimization.py joint_optimality.py objective_switch.py code
+      - name: Numerical checks
+        run: |
+          set -euo pipefail
+          "$RCL_PYTHON" -m unittest discover -s tests -v 2>&1 | tee runs/unit-tests.log
+          "$RCL_PYTHON" adaptive_exploration.py --check 2>&1 | tee runs/s5-checks.log
+      - name: Frozen cross-task generalization (four workers)
+        run: |
+          "$RCL_PYTHON" generalization.py --tasks xor radial DoubleMoon Spiral --seeds 42 123 456 789 1000 --steps 8000 --workers 4 --out runs/s5-development
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s5-frozen-generalization
+          path: runs/

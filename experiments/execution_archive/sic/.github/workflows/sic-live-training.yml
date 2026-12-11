@@ -1,0 +1,94 @@
+name: SIC S3 live training
+on:
+  push:
+    branches: [sic-integration]
+    paths:
+      - sic_live_training.py
+      - .github/workflows/sic-live-training.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    name: ${{ matrix.policy }} / ${{ matrix.seed }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        policy: [uniform, full, stratified, local_moments, stratified_matched]
+        seed: [42, 123, 456, 789, 1000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install reference dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Verify unchanged Stable source
+        run: python verify.py
+      - name: Live policy training
+        run: python sic_live_training.py --policy ${{ matrix.policy }} --seed ${{ matrix.seed }} --steps 8000 --out s3_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sic-s3-${{ matrix.policy }}-${{ matrix.seed }}
+          path: s3_output/
+  aggregate:
+    if: always()
+    needs: train
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sic-s3-*
+          path: collected
+      - name: Aggregate completed runs and report missing jobs
+        run: |
+          python - <<'PY'
+          import json, csv, statistics as st
+          from pathlib import Path
+          policies=['uniform','full','stratified','local_moments','stratified_matched']
+          seeds=[42,123,456,789,1000]
+          records=[json.loads(p.read_text()) for p in Path('collected').glob('*/summary.json')]
+          by={(r['policy'],r['seed']):r for r in records}
+          missing=[(p,s) for p in policies for s in seeds if (p,s) not in by]
+          fields=['train_conditional_nll','validation_nll','test_nll','test_accuracy','expected_connections','physical_connections','joint_kl','proposal_work','training_work','screen_bytes','confirmation_bytes','wall_seconds','audit_seconds','full_reference_mean_regret']
+          flat=[]
+          for r in records:
+              v={k:r[k] for k in ['policy','seed','constraint_met','risk_violations','max_risk','accepted','proposals','expected_connections','physical_connections','joint_kl','proposal_work','training_work','screen_bytes','confirmation_bytes','wall_seconds','audit_seconds','full_reference_mean_regret','full_reference_ranks','full_reference_matches']}
+              v.update(train_conditional_nll=r['train']['conditional_nll'],validation_nll=r['validation']['nll'],test_nll=r['test']['nll'],test_accuracy=r['test']['accuracy'])
+              v['non_audit_wall_seconds']=r['wall_seconds']-r['audit_seconds']
+              flat.append(v)
+          summaries={}
+          for p in policies:
+              rr=[r for r in flat if r['policy']==p]
+              if not rr: continue
+              vals={k:st.mean(r[k] for r in rr if r[k] is not None) for k in fields if any(r[k] is not None for r in rr)}
+              vals.update(n=len(rr),constraint_met=sum(r['constraint_met'] for r in rr),risk_violations=sum(r['risk_violations'] for r in rr),
+                          full_reference_matches=sum(r['full_reference_matches'] for r in rr),full_reference_ranks=sum(r['full_reference_ranks'] for r in rr))
+              summaries[p]=vals
+          paired=[]
+          for p in policies[1:]:
+              for s in seeds:
+                  if (p,s) not in by or ('uniform',s) not in by: continue
+                  a,b=by[p,s],by['uniform',s]
+                  paired.append(dict(policy=p,seed=s,test_nll_delta=a['test']['nll']-b['test']['nll'],
+                                     test_accuracy_delta=a['test']['accuracy']-b['test']['accuracy'],
+                                     expected_connections_delta=a['expected_connections']-b['expected_connections'],
+                                     proposal_work_ratio=a['proposal_work']/b['proposal_work']))
+          out=Path('aggregate');out.mkdir()
+          report=dict(completed=len(records),expected=len(policies)*len(seeds),missing=missing,means=summaries,paired_vs_uniform=paired)
+          (out/'summary.json').write_text(json.dumps(report,indent=2))
+          if flat:
+              with (out/'runs.csv').open('w',newline='') as f:
+                  w=csv.DictWriter(f,fieldnames=list(flat[0]));w.writeheader();w.writerows(flat)
+          print('SIC_S3_AGGREGATE',json.dumps(report))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sic-s3-aggregate
+          path: aggregate/

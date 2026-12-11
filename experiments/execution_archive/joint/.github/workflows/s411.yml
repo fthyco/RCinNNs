@@ -1,0 +1,91 @@
+name: S4.11 native discovery and constrained refinement
+on:
+  push:
+    branches: [s4-11-self-hosted]
+    paths: ['campaign/s411.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s411-self-hosted
+  cancel-in-progress: false
+jobs:
+  campaign:
+    runs-on: self-hosted
+    timeout-minutes: 2880
+    env:
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHON: /home/malik/repos/rand/.venv.bak.py312/bin/python
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 01db76599613b381e9433ce0512b87634edb9237
+          path: native-pinned
+          persist-credentials: false
+      - name: Verify runtime and prepare isolated cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x "$PYTHON"
+          "$PYTHON" -c 'import torch, numpy, scipy, sklearn, numba; print(torch.__version__)'
+          ZIP="$GITHUB_WORKSPACE/campaign/s410_runtime.zip"
+          test "$(sha256sum "$ZIP" | cut -d ' ' -f 1)" = 94f16b215503aab6d0683606aa2e84f265cc52f9db324fefdfae6de10c325e41
+          SCRIPT="$GITHUB_WORKSPACE/campaign/s411.py"
+          test "$(sha256sum "$SCRIPT" | cut -d ' ' -f 1)" = e733764ee881ca9b74f143c61f9388561ab9fc9eb32b408d6d7314a3d779c111
+          STORE="$HOME/.cache/rcl-s411/$(sha256sum "$SCRIPT" | cut -d ' ' -f 1)"
+          mkdir -p "$STORE/package" "$STORE/smoke" "$STORE/results"
+          "$PYTHON" -m zipfile -e "$ZIP" "$STORE/package"
+          cp "$SCRIPT" "$STORE/package/s411.py"
+          cp "$GITHUB_WORKSPACE/campaign/S4_11_protocol.md" "$STORE/S4_11_protocol.md"
+          echo "STORE=$STORE" >> "$GITHUB_ENV"
+      - name: Native transfer and refinement smoke test
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$STORE/package"
+          "$PYTHON" -u s411.py native --repo "$GITHUB_WORKSPACE/native-pinned" --out "$STORE/smoke" --steps 800 --switch 400 --blocks 1
+          "$PYTHON" -u s411.py refine --out "$STORE/smoke" --steps 800 --switch 400 --blocks 1 --workers 3
+      - name: Native discovery and continuation — 5 x 32000
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$STORE/package"
+          "$PYTHON" -u s411.py native --repo "$GITHUB_WORKSPACE/native-pinned" --out "$STORE/results" 2>&1 | tee "$STORE/native.log"
+      - name: Matched refinements — 15 x 16000
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$STORE/package"
+          "$PYTHON" -u s411.py refine --out "$STORE/results" --workers 4 2>&1 | tee "$STORE/refine.log"
+      - name: Verify all matched records
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$PYTHON" - <<'PY'
+          import os,json
+          from pathlib import Path
+          p=Path(os.environ['STORE'])/'results'
+          for b in range(1,6):
+              rows=[json.loads((p/f'b{b}'/(a+'.json')).read_text()) for a in ['native','log_adam','pi_adam','pi_natural']]
+              assert all(r['steps']==32000 and r['switch']==16000 and not r['test_scored'] and r['max_risk']<=.010000000001 for r in rows)
+              assert all(r['hashes']==rows[0]['hashes'] for r in rows)
+              for r in rows[1:]:
+                  assert abs(r['initial']['joint_kl']-rows[0]['trace'][0]['joint_kl'])<1e-9
+                  assert r['initial']['train']==rows[0]['trace'][0]['train']
+          print('20/20 paired paths verified, 400000 executed main updates')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always() && env.STORE != ''
+        with:
+          name: s411-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.STORE }}/results/
+            ${{ env.STORE }}/smoke/
+            ${{ env.STORE }}/*.log
+            ${{ env.STORE }}/S4_11_protocol.md
+          if-no-files-found: warn

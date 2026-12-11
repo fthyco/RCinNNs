@@ -1,0 +1,58 @@
+name: D7 adaptive birth scale development
+on:
+  push:
+    branches: [emergence]
+    paths:
+      - 'emergence/d7_adaptive_birth.py'
+      - 'emergence/D7_ADAPTIVE_BIRTH.md'
+      - '.github/workflows/d7-adaptive-birth.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: emergence-d7-adaptive-birth
+  cancel-in-progress: false
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  CUDA_VISIBLE_DEVICES: ''
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        family: [CNN, Attention]
+        scale: ['0.1', '0.5']
+        arm: [full, uniform, shuffled]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          test "$(git rev-parse HEAD:code)" = 6ae9c0ea661a029c1859417bce5e11af20c0dec6
+          test "$(git hash-object emergence/d7_transfer.py)" = 2f858314adb45e67172d85c8def8d95dbb4cd986
+          test "$(git hash-object emergence/d7_development.py)" = 6a49172e97e2b02a9086b85a104f6fdeaf731f18
+          test "$(git hash-object emergence/d7_attention_development.py)" = 9253d92dff0a9a719c3f81ef079ea18efc4feb3c
+          test "$(git hash-object title_defense/d1_intervention.py)" = 0c2425a8a36e1c33ae2c0b922bdd348b1ec1b017
+          test "$(git hash-object requirements.txt)" = 7abfe7e3beefcbebcbde10933682253de0aebdf2
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m py_compile emergence/d7_adaptive_birth.py
+      - name: Prepare original D6 data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python emergence/d7_transfer.py prepare --out cache
+      - name: Adaptive development, validation only
+        run: python emergence/d7_adaptive_birth.py --family ${{ matrix.family }} --scale ${{ matrix.scale }} --arm ${{ matrix.arm }} --cache cache --out probe
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d7-adaptive-birth-${{ matrix.family }}-${{ matrix.scale }}-${{ matrix.arm }}
+          path: probe
+          if-no-files-found: warn

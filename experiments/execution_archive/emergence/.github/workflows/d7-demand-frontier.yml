@@ -1,0 +1,55 @@
+name: D7 harder predictive demand frontier
+on:
+  push:
+    branches: [emergence]
+    paths:
+      - 'emergence/d7_demand_frontier.py'
+      - 'emergence/D7_DEMAND_FRONTIER.md'
+      - '.github/workflows/d7-demand-frontier.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: emergence-d7-demand-frontier
+  cancel-in-progress: false
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  CUDA_VISIBLE_DEVICES: ''
+  PYTHONUNBUFFERED: '1'
+jobs:
+  frontier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        task: [Digits9Strict, DigitsParity]
+        family: [CNN, Attention]
+        width: [1, 2, 4, 8]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          test "$(git rev-parse HEAD:code)" = 6ae9c0ea661a029c1859417bce5e11af20c0dec6
+          test "$(git hash-object emergence/d7_birth_probe.py)" = e812114439e602969db4c8509f75f3a3e45a46b6
+          test "$(git hash-object emergence/d7_development.py)" = 6a49172e97e2b02a9086b85a104f6fdeaf731f18
+          test "$(git hash-object emergence/d7_attention_development.py)" = 9253d92dff0a9a719c3f81ef079ea18efc4feb3c
+          test "$(git hash-object requirements.txt)" = 7abfe7e3beefcbebcbde10933682253de0aebdf2
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m py_compile emergence/d7_demand_frontier.py
+      - name: Fixed capacity development
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python emergence/d7_demand_frontier.py --task ${{ matrix.task }} --family ${{ matrix.family }} --width ${{ matrix.width }} --out frontier
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d7-demand-${{ matrix.task }}-${{ matrix.family }}-${{ matrix.width }}
+          path: frontier
+          if-no-files-found: warn

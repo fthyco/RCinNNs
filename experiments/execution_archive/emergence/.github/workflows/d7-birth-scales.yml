@@ -1,0 +1,51 @@
+name: D7 intermediate birth scales
+on:
+  push:
+    branches: [emergence]
+    paths:
+      - 'emergence/d7_birth_scales.py'
+      - 'emergence/D7_BIRTH_SCALES.md'
+      - '.github/workflows/d7-birth-scales.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: emergence-d7-birth-scales
+  cancel-in-progress: false
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  CUDA_VISIBLE_DEVICES: ''
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [CNN, Attention]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          test "$(git rev-parse HEAD:code)" = 6ae9c0ea661a029c1859417bce5e11af20c0dec6
+          test "$(git hash-object emergence/d7_birth_probe.py)" = e812114439e602969db4c8509f75f3a3e45a46b6
+          test "$(git hash-object emergence/d7_development.py)" = 6a49172e97e2b02a9086b85a104f6fdeaf731f18
+          test "$(git hash-object requirements.txt)" = 7abfe7e3beefcbebcbde10933682253de0aebdf2
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m py_compile emergence/d7_birth_scales.py
+      - name: Reproduce anchor and test intermediate scales
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python emergence/d7_birth_scales.py --family ${{ matrix.family }} --out probe
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d7-birth-scales-${{ matrix.family }}
+          path: probe
+          if-no-files-found: warn

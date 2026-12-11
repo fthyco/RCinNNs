@@ -1,0 +1,61 @@
+name: D7 demand repeated blocks
+on:
+  push:
+    branches: [emergence]
+    paths:
+      - 'emergence/d7_demand_repeated.py'
+      - 'emergence/D7_DEMAND_REPEATED.md'
+      - '.github/workflows/d7-demand-repeated.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: emergence-d7-demand-repeated
+  cancel-in-progress: false
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  CUDA_VISIBLE_DEVICES: ''
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        case: [A, B]
+        block: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        scale: ['0.1', '0.5']
+        arm: [full, uniform, shuffled]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          test "$(git rev-parse HEAD:code)" = 6ae9c0ea661a029c1859417bce5e11af20c0dec6
+          test "$(git hash-object emergence/d7_transfer.py)" = 2f858314adb45e67172d85c8def8d95dbb4cd986
+          test "$(git hash-object emergence/d7_development.py)" = 6a49172e97e2b02a9086b85a104f6fdeaf731f18
+          test "$(git hash-object emergence/d7_attention_development.py)" = 9253d92dff0a9a719c3f81ef079ea18efc4feb3c
+          test "$(git hash-object title_defense/d1_intervention.py)" = 0c2425a8a36e1c33ae2c0b922bdd348b1ec1b017
+          test "$(git hash-object requirements.txt)" = 7abfe7e3beefcbebcbde10933682253de0aebdf2
+          test "$(git hash-object emergence/d7_adaptive_birth.py)" = 109f3c8daaf89dd71e537767ccce1dd1c75a52e4
+          test "$(git hash-object emergence/d7_demand_frontier.py)" = 42c6128582fd838f097e938ed0f3880f9819eeef
+          test "$(git hash-object emergence/d7_birth_probe.py)" = e812114439e602969db4c8509f75f3a3e45a46b6
+          test "$(git hash-object emergence/d7_adaptive_demand.py)" = 204198021f1bda78b86e8ab577b52a19662a42b3
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m py_compile emergence/d7_demand_repeated.py
+      - name: Locked repeated block, final test only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python emergence/d7_demand_repeated.py --case ${{ matrix.case }} --block ${{ matrix.block }} --scale ${{ matrix.scale }} --arm ${{ matrix.arm }} --out probe
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d7-demand-repeated-${{ matrix.case }}-${{ matrix.block }}-${{ matrix.scale }}-${{ matrix.arm }}
+          path: probe
+          if-no-files-found: warn

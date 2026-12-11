@@ -1,0 +1,89 @@
+name: S4.10 long dynamic optimization
+on:
+  push:
+    branches: [s4-10-self-hosted]
+    paths: ['campaign/s410_runtime.zip']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s410-self-hosted
+  cancel-in-progress: false
+jobs:
+  campaign:
+    runs-on: self-hosted
+    timeout-minutes: 2880
+    env:
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHON: /home/malik/repos/rand/.venv.bak.py312/bin/python
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 01db76599613b381e9433ce0512b87634edb9237
+          path: native-pinned
+          persist-credentials: false
+      - name: Verify environment and extract exact campaign
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x "$PYTHON"
+          "$PYTHON" -c 'import torch, numpy, scipy, sklearn, numba; print(torch.__version__); print(torch.get_num_threads())'
+          ZIP="$GITHUB_WORKSPACE/campaign/s410_runtime.zip"
+          test -f "$ZIP"
+          HASH=$(sha256sum "$ZIP" | cut -d ' ' -f 1)
+          test "$HASH" = 94f16b215503aab6d0683606aa2e84f265cc52f9db324fefdfae6de10c325e41
+          STORE="$HOME/.cache/rcl-s410/$HASH"
+          mkdir -p "$STORE/package" "$STORE/long_results" "$STORE/native_results"
+          "$PYTHON" -m zipfile -e "$ZIP" "$STORE/package"
+          echo "STORE=$STORE" >> "$GITHUB_ENV"
+          echo "Campaign sha256: $HASH"
+      - name: Diagnostic arms — 20 runs x 32000 steps
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$STORE/package"
+          "$PYTHON" -u s410_long.py --steps 32000 --workers 4 --out "$STORE/long_results" 2>&1 | tee "$STORE/diagnostic.log"
+      - name: Native reference — 5 runs x 32000 steps
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$STORE/package"
+          status=0
+          for b in 1 2 3 4 5; do
+            dest="$STORE/native_results/b$b"
+            if test -f "$dest/record.json"; then continue; fi
+            if test -e "$dest"; then mv "$dest" "$dest.failed-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"; fi
+            "$PYTHON" -u native_reference.py --repo "$GITHUB_WORKSPACE/native-pinned" --block "$b" --steps 32000 --out "$dest" 2>&1 | tee "$STORE/native-$b.log" || status=1
+          done
+          exit "$status"
+      - name: Verify all run records
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$PYTHON" - <<'PY'
+          import os,json
+          from pathlib import Path
+          p=Path(os.environ['STORE'])
+          arms=['log_score','integrated_narrow','integrated_broad','integrated_phased']
+          for b in range(1,6):
+              for arm in arms:
+                  r=json.loads((p/'long_results'/f'b{b}_cold_{arm}.json').read_text())
+                  assert r['steps']==32000 and r['max_risk']<=.010000000001
+              r=json.loads((p/'native_results'/f'b{b}'/'record.json').read_text())
+              assert r['steps']==32000 and r['commit']=='01db76599613b381e9433ce0512b87634edb9237'
+          print('25/25 run records verified')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always() && env.STORE != ''
+        with:
+          name: s410-long-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.STORE }}/long_results/
+            ${{ env.STORE }}/native_results/
+            ${{ env.STORE }}/*.log
+          if-no-files-found: warn

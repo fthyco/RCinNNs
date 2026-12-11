@@ -1,0 +1,106 @@
+name: D6 real-world mechanism confirmation
+on:
+  push:
+    branches: [emergence]
+    paths:
+      - 'emergence/d6_real.py'
+      - 'emergence/D6_PROTOCOL.md'
+      - '.github/workflows/d6-real.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: emergence-d6-real-v1
+  cancel-in-progress: false
+env:
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  CUDA_VISIBLE_DEVICES: ''
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          test "$(git rev-parse HEAD:code)" = 6ae9c0ea661a029c1859417bce5e11af20c0dec6
+          test "$(git hash-object title_defense/d1_intervention.py)" = 0c2425a8a36e1c33ae2c0b922bdd348b1ec1b017
+          test "$(git hash-object requirements.txt)" = 7abfe7e3beefcbebcbde10933682253de0aebdf2
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m py_compile emergence/d6_real.py
+      - name: Verify historical raw dataset fingerprints and prepare split cache
+        run: python emergence/d6_real.py prepare --out data-cache
+      - name: Gradient parity and nine smoke trajectories
+        run: python emergence/d6_real.py preflight --cache data-cache --out smoke
+      - uses: actions/upload-artifact@v5
+        with:
+          name: d6-data-cache
+          path: data-cache
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d6-smoke
+          path: smoke
+          if-no-files-found: warn
+  confirm:
+    needs: preflight
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        task: [Spambase, BreastCancer, Digits9Rare]
+        block: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v5
+        with:
+          name: d6-data-cache
+          path: data-cache
+      - run: python emergence/d6_real.py run --task ${{ matrix.task }} --block ${{ matrix.block }} --cache data-cache --out records
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d6-records-${{ matrix.task }}-${{ matrix.block }}
+          path: records
+          if-no-files-found: warn
+  summarize:
+    if: always() && needs.preflight.result == 'success'
+    needs: [preflight, confirm]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v5
+        with:
+          name: d6-data-cache
+          path: data-cache
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: d6-records-*
+          path: all-records
+      - run: python emergence/d6_real.py summarize --cache data-cache --new all-records --out summary
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: d6-summary
+          path: summary
+          if-no-files-found: warn

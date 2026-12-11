@@ -1,0 +1,2 @@
+# S4.10 self-hosted campaign
+Runtime archive contains 16 files byte-identical to the original launch package (all Python source, protocol, README, JSON metadata); historical and smoke-run binary artifacts are omitted because they are not required by cold-start training. SHA256: `94f16b215503aab6d0683606aa2e84f265cc52f9db324fefdfae6de10c325e41`. Push of the runtime archive triggers the workflow. Stable and experiment remain unchanged.

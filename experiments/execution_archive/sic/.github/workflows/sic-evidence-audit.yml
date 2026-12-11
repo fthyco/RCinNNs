@@ -1,0 +1,32 @@
+name: SIC evidence audit
+on:
+  push:
+    branches: [sic-integration]
+    paths:
+      - sic_audit.py
+      - .github/workflows/sic-evidence-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install reference dependencies
+        run: |
+          python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Verify unchanged stable source
+        run: python verify.py
+      - name: Paired full-data screening audit
+        run: python sic_audit.py --seeds 42 123 456 --steps 2400 --out sic_audit_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sic-evidence-audit
+          path: sic_audit_output/
